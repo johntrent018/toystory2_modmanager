@@ -20,6 +20,13 @@ from typing import Any
 from app.app_paths import resource_path
 
 RESOURCES_FILE = "assets/game_resources.json"
+# Extension du fichier QUE L'UTILISATEUR FOURNIT, quand elle diffère de celle du fichier du jeu.
+# Les cinématiques du jeu sont des vidéos MPG cachées derrière l'extension .dll : l'utilisateur fournit
+# un .mpg, et l'appli l'installe sous le nom .dll attendu (le renommage se fait à l'installation).
+UPLOAD_EXTENSIONS = {"cutscenes": ".mpg"}
+
+# Catégories présentes dans le JSON mais pas (encore) proposées dans l'interface.
+HIDDEN_CATEGORIES = {"screens/levels_loading"}
 
 
 @dataclass(frozen=True, order=True)
@@ -53,10 +60,10 @@ class Resource:
 
     @property
     def extension(self) -> str:
-        """Extension attendue pour le fichier d'un mod, en minuscules (ex. ".ngn", ".bmp").
-        Extension the mod's file must have, lowercase.
+        """Extension du fichier que l'utilisateur fournit, en minuscules (ex. ".ngn", ".bmp", ".mpg").
+        C'est celle du fichier du jeu, sauf exception (UPLOAD_EXTENSIONS : cinématiques .mpg → .dll).
         """
-        return self.game_path.suffix.lower()
+        return UPLOAD_EXTENSIONS.get(self.category[0], self.game_path.suffix.lower())
 
     @property
     def archive_member(self) -> str:
@@ -118,6 +125,14 @@ class ResourceTable:
         wanted = tuple(category.split("/"))
         found = [r for (cat, _key), r in self._resources.items() if cat == wanted]
         return sorted(found, key=lambda r: int(r.key)) if category == "levels" else found
+
+    def in_group(self, top: str) -> list[Resource]:
+        """Ressources d'un TYPE (première partie de la catégorie : "bgm" → bgm/levels + bgm/others),
+        dans l'ordre du JSON (niveaux : par numéro), sans les catégories masquées.
+        """
+        found = [r for (cat, _key), r in self._resources.items()
+                 if cat[0] == top and "/".join(cat) not in HIDDEN_CATEGORIES]
+        return sorted(found, key=lambda r: int(r.key)) if top == "levels" else found
 
     # ----------------------------------------------------------------- niveaux
 

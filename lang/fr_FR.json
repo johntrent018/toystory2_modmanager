@@ -154,7 +154,9 @@
     "no_item_selected": "Aucun élément sélectionné.",
     "already_added": "Cet élément a déjà un fichier.",
     "no_resource": "Ajoutez au moins une ressource modifiée (avec son fichier).",
-    "bad_resource_path": "Archive « {file} » invalide : la ressource {resource} pointe vers « {member} » au lieu de « {expected} »."
+    "bad_resource_path": "Archive « {file} » invalide : la ressource {resource} pointe vers « {member} » au lieu de « {expected} ».",
+    "wrong_content": "« {file} » n'a pas le format attendu ({extension}).",
+    "file_too_large": "« {file} » est trop volumineux (maximum {max} Mo)."
   },
   "levels": {
     "1": "La maison d'Andy",
@@ -214,18 +216,76 @@
     "bgm": "Musiques",
     "sfx": "Effets sonores",
     "screens": "Écrans",
-    "cutscenes": "Cinématiques"
+    "cutscenes": "Cinématiques",
+    "dialogues": "Dialogues"
+  },
+  "resource_groups": {
+    "bgm": {
+      "levels": "Niveaux",
+      "others": "Autres musiques"
+    },
+    "cutscenes": {
+      "intro": "Introduction",
+      "movie_bits": "Extraits du film"
+    },
+    "screens": {
+      "misc": "Écrans divers",
+      "levels_loading": "Chargement des niveaux"
+    }
   },
   "resource_item": {
     "levels": "Niveau",
-    "screens": "Écran"
+    "screens": "Écran",
+    "bgm": "Musique",
+    "cutscenes": "Cinématique"
   },
   "screens": {
-    "intro_choose_resolution": "Lancement du jeu - Choix de la résolution",
-    "bonus_movie_awarded": "Film bonus débloqué",
-    "boss_defeated": "Boss vaincu",
-    "congrats_50tokens": "Félicitations pour les 50 jetons",
-    "game_won": "Jeu fini",
-    "loading": "Chargement"
+    "misc": {
+      "intro_choose_resolution": "Lancement du jeu - Choix de la résolution",
+      "bonus_movie_awarded": "Film bonus débloqué",
+      "boss_defeated": "Boss vaincu",
+      "congrats_50tokens": "Félicitations pour les 50 jetons",
+      "game_won": "Jeu fini",
+      "loading": "Chargement"
+    }
+  },
+  "bgm": {
+    "others": {
+      "credits": "Crédits",
+      "level_complete": "Niveau terminé",
+      "miniboss": "Mini-boss",
+      "race": "Course",
+      "gameover": "Game over",
+      "titlescreen": "Écran titre",
+      "menus": "Menus"
+    }
+  },
+  "cutscenes": {
+    "intro": {
+      "logo_activision": "Logo Activision",
+      "logo_disney_interactive": "Logo Disney Interactive",
+      "travellers_tales": "Logo Travellers Tales",
+      "pixar_aliens_ts2": "Premier trailer (Pixar, aliens, Toy Story 2)"
+    },
+    "movie_bits": {
+      "al_stealing_woody": "Al vole Woody",
+      "toy_gang_leaves_house": "La bande de jouets quitte la maison",
+      "rex_playing_game": "Rex joue à un jeu",
+      "toy_gang_across_street_night": "La bande de jouets traverse la rue de nuit",
+      "woody_meets_jesse": "Woody rencontre Jessie",
+      "road_accident": "Accident de la route",
+      "toy_gang_enters_atb": "La bande de jouets entre dans la ferme aux jouets d'Al",
+      "buzz_meets_buzz": "Buzz rencontre Buzz",
+      "buzz_leaves_atb_zurg": "Buzz quitte la ferme aux jouets (Zurg)",
+      "toy_gang_climb_elevator": "La bande de jouets monte dans l'ascenseur",
+      "woody_playing_with_jesse": "Woody joue avec Jessie",
+      "buzz_drives_car": "Buzz conduit la voiture",
+      "zurg_confronts_buzz": "Zurg affronte Buzz",
+      "toy_gang_enters_airport": "La bande de jouets entre dans l'aéroport",
+      "saving_jesse": "Sauver Jessie",
+      "stinky_pete_defeated": "Le Prospecteur est vaincu",
+      "jumping_off_plane": "Saut de l'avion",
+      "happy_ending": "Fin heureuse"
+    }
   }
 }

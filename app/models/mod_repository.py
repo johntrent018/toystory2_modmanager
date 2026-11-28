@@ -5,6 +5,7 @@ import json
 import os
 import shutil
 import zipfile
+import time
 from pathlib import Path
 
 from app.models.errors import ModError
@@ -299,7 +300,7 @@ class ModRepository:
                     for code, language_texts in language_files.items():
                         archive.writestr(f"{I18N_DIR}/{code}.json", as_json(language_texts.to_dict()))
                     for rid, member in members.items():
-                        archive.writestr(member, resource_sources[rid].read(old_archive))
+                        self._write_stream(archive, member, resource_sources[rid], old_archive)
                     for source, member in zip(image_sources, images):
                         archive.writestr(member, source.read(old_archive))
                     if logo_source and logo:
@@ -316,6 +317,17 @@ class ModRepository:
             raise ModError("errors.write_failed", path=str(archive_path), reason=str(err)) from err
 
         return self.read_mod(archive_path)
+
+    @staticmethod
+    def _write_stream(archive: zipfile.ZipFile, member: str, source: FileSource,
+                      old_archive: zipfile.ZipFile | None) -> None:
+        """Écrit un fichier de ressource dans l'archive PAR BLOCS (pas de chargement complet en mémoire).
+        Les vidéos MPG sont déjà compressées : on les stocke telles quelles. zip64 évite la limite de 2 Go.
+        """
+        info = zipfile.ZipInfo(member, date_time=time.localtime()[:6])
+        info.compress_type = zipfile.ZIP_STORED if member.lower().endswith(".mpg") else zipfile.ZIP_DEFLATED
+        with archive.open(info, "w", force_zip64=True) as output:
+            source.copy_to(output, old_archive)
 
     @staticmethod
     def _allocate_image_names(names: list[str], reserved: list[str]) -> list[str]:

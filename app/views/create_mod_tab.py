@@ -25,7 +25,7 @@ class CreateModTab(ttk.Frame):
     sont dans le contrôleur ; la vue ne fait qu'afficher et relayer les clics.
     """
 
-    SUPPORTED_CATEGORIES = {"levels", "screens"}  # types de ressources déjà gérés (les autres : « bientôt »)
+    SUPPORTED_CATEGORIES = {"levels", "bgm", "screens", "cutscenes"}  # types de ressources déjà gérés (les autres : « bientôt »)
 
     def __init__(self, parent: tk.Misc, controller: CreateModController, lang: LanguageManager,
                  bus: EventBus) -> None:

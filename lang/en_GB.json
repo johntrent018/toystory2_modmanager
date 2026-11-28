@@ -1,232 +1,291 @@
 {
-  "_meta": {
-    "language_name": "English (UK)"
-  },
-  "app_data": {
-    "title": "Mod Manager – Toy Story 2 PC",
-    "tabs": {
-      "mod_list": "Mod list",
-      "create_mod": "Create a mod",
-      "settings": "Settings",
-      "help": "Help",
-      "about": "About"
-    }
-  },
-  "common": {
-    "error": "Error",
-    "success": "Success",
-    "browse": "Browse…"
-  },
-  "mod_list": {
-    "refresh": "Refresh the list",
-    "empty": "No mods found.\nCreate one, import a .zip archive, or drop it into the “mods” folder and then click ↻.",
-    "select_prompt": "Select a mod in the list on the left.",
-    "by_author": "by {author}",
-    "enable": "Enable",
-    "disable": "Disable",
-    "game_path_required": "First set the game installation folder in the “Settings” tab so that you can enable or disable a mod.",
-    "description": "Description",
-    "no_description": "No description.",
-    "gallery": "Gallery",
-    "no_images": "No images.",
-    "conflict": {
-      "title": "Mod conflict",
-      "intro": "Warning: to enable “{name}”, you must first disable the following active mod(s), because they also modify some of its resources:",
-      "entry": "• {name} ({author})\n   Affected resources: {resources}",
-      "question": "Do you want to completely disable the active mod(s)?"
-    },
-    "import": "Import a mod",
-    "import_dialog": "Choose one or more mod .zip archives to import",
-    "zip_files": "Zip archives",
-    "export": "Export",
-    "export_dialog": "Export the mod",
-    "exported": "Mod exported: {path}",
-    "edit": "Edit the mod",
-    "delete": "Delete the mod",
-    "delete_title": "Delete the mod",
-    "delete_confirm": "Do you really want to delete the mod “{name}” ({author})?\n\nIts .zip archive will be permanently deleted.",
-    "delete_confirm_active": "This mod is active: it will be disabled first (original files restored).",
-    "version": "Version {version}",
-    "warning": "Author's warning",
-    "drag_handle": "Drag to reorder",
-    "import_report": {
-      "title": "Import result",
-      "success_header": "Mods imported ({count}):",
-      "success_entry": "• {name}",
-      "failure_header": "Failures ({count}):",
-      "failure_entry": "• {file}: {reason}"
-    },
-    "search": "Search:",
-    "no_results": "No mod matches your search.",
-    "affected_resources": "Affected resources",
-    "search_help": "Search by name. Tips: “by:author” filters on the author, “version:1.2” on the version."
-  },
-  "create_mod": {
-    "info": "Information",
-    "name": "Mod name *",
-    "author": "Author *",
-    "description": "Description",
-    "col_file": "File",
-    "remove": "Remove selection",
-    "images": "Images (optional)",
-    "add_images": "Add images…",
-    "required_hint": "* required fields",
-    "create_button": "Create the mod",
-    "created": "The mod “{name}” has been created.",
-    "dialog_images": "Choose images",
-    "image_files": "Images",
-    "all_files": "All files",
-    "version": "Version",
-    "save_button": "Save changes",
-    "cancel_edit": "Cancel editing",
-    "editing_banner": "Editing the mod “{name}”",
-    "saved": "The changes to “{name}” have been saved.",
-    "language": "Content language",
-    "leave_title": "Leave this tab?",
-    "leave_edit": "Warning: you are editing the mod “{name}”. If you leave this tab, any unsaved changes will be lost.\n\nAre you sure you want to leave?",
-    "leave_create": "Warning: the information entered for this new mod will be lost if you leave this tab.\n\nAre you sure you want to leave?",
-    "conflict_intro": "Warning: the resources of “{name}” are also modified by the following active mod(s). To save and apply your changes, they must be disabled first:",
-    "logo": "Mod icon (optional)",
-    "logo_choose": "Choose an icon…",
-    "logo_remove": "Remove the icon",
-    "logo_dialog": "Choose the image for the icon",
-    "images_hint": "Drag an image to change its order (or select it and use the arrows).",
-    "move_up": "Move up",
-    "move_down": "Move down",
-    "no_images_yet": "No image added.",
-    "resources": "Modified resources *",
-    "coming_soon": "Coming soon.",
-    "warning": "Warning",
-    "choose_file": "Choose the file…",
-    "row_hint": "Double-click a row to choose another file. One file per item.",
-    "nothing_added_yet": "Nothing added yet.",
-    "no_item_left": "(everything has already been added)",
-    "remove_item": "Remove this item",
-    "dialog_file": "Choose the modified file",
-    "dialog_change_file": "Choose another file",
-    "files_of_type": "{type} files"
-  },
-  "settings": {
-    "game_path": {
-      "title": "Game installation folder",
-      "help": "Select the Toy Story 2 installation folder: the one that directly contains the “data” folder. It is required to enable or disable mods (not to create them).",
-      "dialog_title": "Choose the game installation folder",
-      "status_valid": "✔ Valid folder: mods can be enabled and disabled.",
-      "status_invalid": "✘ No valid folder set: mods cannot be enabled or disabled.",
-      "invalid_selection": "This folder does not contain a “data” subfolder. Choose the game installation folder (the one that contains “data”)."
-    },
-    "language": {
-      "title": "Preferred language",
-      "help": "Language of the interface (applied immediately). It is also the default language of the mods you create. You can then add translations of the name, description and warning from the “Create a mod” tab. A mod that is not available in your language is shown in English if it contains it, otherwise in its own default language."
-    }
-  },
-  "image_viewer": {
-    "title": "Image {current} / {total}",
-    "load_failed": "This image cannot be displayed."
-  },
-  "errors": {
-    "author_required": "The mod author is required.",
-    "invalid_name": "The name and the author must contain at least one letter or digit.",
-    "file_not_found": "File not found: {file}",
-    "bad_image": "“{file}” is not a supported image (png, jpg, gif, webp).",
-    "duplicate_mod": "A mod named “{name}” by “{author}” already exists.",
-    "invalid_mod": "The archive “{file}” is not a valid mod: mod.json is incomplete or inconsistent.",
-    "read_failed": "Unable to read “{member}” in the archive “{file}”.",
-    "write_failed": "Unable to write “{path}”: {reason}",
-    "game_path_missing": "The game installation folder is not set or is no longer valid (“Settings” tab).",
-    "level_folder_missing": "Folder not found in the game: {folder}",
-    "vanilla_missing": "The original file “{file}” cannot be found in mods/_vanilla.",
-    "not_zip": "“{file}” is not a valid .zip archive.",
-    "no_metadata": "The archive “{file}” does not contain a mod.json file.",
-    "invalid_json": "The mod.json file in “{file}” is unreadable (invalid JSON).",
-    "missing_member": "Invalid archive “{file}”: mod.json declares “{member}”, but that file is missing from the archive.",
-    "bad_image_path": "Invalid archive “{file}”: disallowed image path “{member}”.",
-    "bad_member": "Invalid archive “{file}”: “{member}” is not a usable file (folder or excessive size).",
-    "delete_failed": "Unable to delete “{path}”: {reason}",
-    "default_name_required": "The mod name is required in its default language ({language}).",
-    "invalid_i18n": "Invalid archive “{file}”: the translation file “{member}” is unreadable.",
-    "invalid_language": "Invalid archive “{file}”: disallowed language code “{language}”.",
-    "missing_default_language": "Invalid archive “{file}”: the translation file for the default language “{language}” is missing.",
-    "image_unreadable": "Unable to read the image “{file}”.",
-    "game_file_missing": "The file “{file}” cannot be found in the game folder and there is no backup in mods/_vanilla.",
-    "archive_corrupt": "The archive “{file}” is damaged and cannot be read: {reason}",
-    "wrong_extension": "“{file}” is not a {extension} file.",
-    "no_item_selected": "No item selected.",
-    "already_added": "This item already has a file.",
-    "no_resource": "Add at least one modified resource (with its file).",
-    "bad_resource_path": "Invalid archive “{file}”: resource {resource} points to “{member}” instead of “{expected}”."
-  },
-  "levels": {
-    "1": "Andy's House",
-    "2": "Andy's Neighbourhood",
-    "3": "Bombs Away",
-    "4": "Construction Yard",
-    "5": "Alleys and Gullies",
-    "6": "Slime Time",
-    "7": "Al's Toy Barn",
-    "8": "Al's Spaceland",
-    "9": "Toy Barn Encounter",
-    "10": "Elevator Hop",
-    "11": "Al's Penthouse",
-    "12": "The Evil Emperor Zurg",
-    "13": "Airport Infiltration",
-    "14": "Tarmac Trouble",
-    "15": "Final Showdown"
-  },
-  "crop": {
-    "title": "Crop the icon",
-    "help": "Drag the square to choose the visible area, and use the slider to change its size.",
-    "zoom": "Area size",
-    "ok": "Confirm",
-    "cancel": "Cancel"
-  },
-  
-  "help": {
-    "info_title": "Information",
-    "info_1": "To create a mod, go to the \"Create a mod\" tab and fill in at least the required information (marked with an asterisk) in the \"Information\" section. It is not compulsory to include screenshots showing how the mod affects the game, but it is strongly recommended. Once the mod has been created, it will appear in the list on the left-hand side of the \"Mod List\" tab.",
-    "info_2": "Regardless of your preferred language for the application interface, you can enter a translation of the information into another language when creating or editing a mod. To do this, simply change the language in the drop-down list labelled \"Content language\" on the \"Create a mod\" tab. A language file is then created in memory for this mod, and the \"Mod name\", \"Description\" and \"Warning\" fields are cleared so that you can enter the information for this new language. This allows you to translate into as many languages as you like in one go, without having to click \"Save changes\" at the bottom of the window after each language, as the application keeps your temporary changes in memory until you confirm or cancel them.",
-    "info_3": "To enable or disable a mod, you can click the button in the top right-hand corner of the \"Mod List\" tab, where the mod’s description is displayed. You can also double-click the mod in the list on the left. When a mod is enabled, the indicator next to its name changes from red to green.",
-    "info_4": "To edit a mod, click on the pencil icon next to its name in the list on the left-hand side of the \"List of mods\" tab. You will then be taken back to the \"Create a mod\" screen, but this time in Edit mode, as indicated by the blue message at the top of the tab. You can carry out exactly the same actions as when creating a mod.",
-    "info_5": "To delete a mod, click on the bin icon next to the pencil. A pop-up window will then ask you to confirm. There is no hidden backup of deleted mods, so please be sure you want to delete a mod.",
-    "faq_title": "Questions",
-    "q1": "Does this app replace ToyTwoToolbox?",
-    "a1": "No, and that’s not the point. ToyTwoToolbox is used to modify the contents of NGN files, whether they be textures, 3D models or other data. Apart from certain in-game resources that can be modified without altering the NGN files, you still need to edit the NGN files using ToyTwoToolbox in order to upload them to that application afterwards. However, I’ve realised over time that, for certain resources that need modifying, there’s only one texture to change across several NGN files. So, I’m actively working on learning how to parse the contents of an NGN file so that, for those resources, I’ll only need to upload a single texture. Consequently, in the long run, the Mod Manager will be able to do things that ToyTwoToolbox cannot and will be able to replace ToyTwoToolbox for certain basic NGN file editing tasks; however, ToyTwoToolbox remains more suitable for working on more complex data modifications.",
-    "q2": "Do mods created using this app work with an unrestricted version of the toy2.exe file?",
-    "a2": "Just to recap, by \"unrestricted\" I mean a toy2.exe file that has been modified to bypass the low-resolution limit on textures. For the time being, if you have an \"unrestricted\" toy2.exe, there’s no problem as the Mod Manager only replaces NGN files when it comes to textures. However, the Mod Manager is currently being equipped with a conflict manager that will handle textures, so it will, of course, need to automatically detect whether a modded texture is a high-resolution texture intended for \"unrestricted\" toy2.exe files. If so, it will need to check whether the player has an \"unrestricted\" version of the game so that they can install the mods in question. This check will be carried out automatically without the player having to take any manual action.",
-    "q3": "Is it possible to download mods from a linked remote server?",
-    "a3": "Pas pour le moment et je ne pense pas que ce soit pertinent pour l'instant, en plus d'être coûteux en termes de développement. Il faudra se contenter de créer soi-même les mods compressés en .zip via l'application et les importer et les exporter manuellement. Cependant, l'idée d'une \"Marketplace\" de mods reste intéressante pour pousser encore plus loin l'adoption des mods par le grand public.",
-    "q4": "Do I have to translate my mod into the other languages supported by the app?",
-    "a4": "You’re under no obligation to do so, but it’s a small effort that helps to enrich the game’s fan community. If you don’t want to translate into all the languages supported by the app, you can limit yourself to translating into English, if that isn’t your first language. English is the app’s default language, so if a mod is available in English but not in the language you’ve chosen in the settings, that mod will be displayed in English by default. If you’re having trouble translating into a particular language, I’d highly recommend the excellent online translator DeepL (https://www.deepl.com).",
-    "q5": "I’m having a problem with the app – how do I report it?",
-    "a5": "You can open a ticket directly on the app’s GitHub page or send me a message on the community’s Discord server. The links are available in the \"About\" tab."
-  },
-  "about": {
-    "developed_by": "Application developed by {author} ({handle}).",
-    "thanks": "Special thanks to the Toy Story 2 community on {discord}.",
-    "discord": "Discord",
-    "license_title": "Licence",
-    "license_name": "GNU General Public License v3 (GNU GPL v3)",
-    "license_url": "https://www.gnu.org/licenses/gpl-3.0.en.html",
-    "license_note": "Note: this licence applies only to the source code of this application, not to the mod files themselves, nor to the files of the original Toy Story 2 game. You are free to distribute any modified version of this application (in other words, its source code), whatever its commercial use, but if you do so, your modified version must itself keep the GNU GPL v3 licence so that computing freedoms continue to be respected (this is the essential principle of copyleft). You can find more information by clicking the licence link above.",
-    "credits_title": "Credits"
-  },
-  "resource_types": {
-    "levels": "Levels",
-    "bgm": "Music",
-    "sfx": "Sound effects",
-    "screens": "Screens",
-    "cutscenes": "Cutscenes"
-  },
-  "resource_item": {
-    "levels": "Level",
-    "screens": "Screen"
-  },
-  "screens": {
-    "intro_choose_resolution": "Game launch - Resolution selection",
-    "bonus_movie_awarded": "Bonus movie awarded",
-    "boss_defeated": "Boss defeated",
-    "congrats_50tokens": "Congratulations on 50 tokens",
-    "game_won": "Game won",
-    "loading": "Loading"
-  }
+	"_meta": {
+		"language_name": "English (UK)"
+	},
+	"app_data": {
+		"title": "Mod Manager – Toy Story 2 PC",
+		"tabs": {
+			"mod_list": "Mod list",
+			"create_mod": "Create a mod",
+			"settings": "Settings",
+			"help": "Help",
+			"about": "About"
+		}
+	},
+	"common": {
+		"error": "Error",
+		"success": "Success",
+		"browse": "Browse…"
+	},
+	"mod_list": {
+		"refresh": "Refresh the list",
+		"empty": "No mods found.\nCreate one, import a .zip archive, or drop it into the “mods” folder and then click ↻.",
+		"select_prompt": "Select a mod in the list on the left.",
+		"by_author": "by {author}",
+		"enable": "Enable",
+		"disable": "Disable",
+		"game_path_required": "First set the game installation folder in the “Settings” tab so that you can enable or disable a mod.",
+		"description": "Description",
+		"no_description": "No description.",
+		"gallery": "Gallery",
+		"no_images": "No images.",
+		"conflict": {
+			"title": "Mod conflict",
+			"intro": "Warning: to enable “{name}”, you must first disable the following active mod(s), because they also modify some of its resources:",
+			"entry": "• {name} ({author})\n   Affected resources: {resources}",
+			"question": "Do you want to completely disable the active mod(s)?"
+		},
+		"import": "Import a mod",
+		"import_dialog": "Choose one or more mod .zip archives to import",
+		"zip_files": "Zip archives",
+		"export": "Export",
+		"export_dialog": "Export the mod",
+		"exported": "Mod exported: {path}",
+		"edit": "Edit the mod",
+		"delete": "Delete the mod",
+		"delete_title": "Delete the mod",
+		"delete_confirm": "Do you really want to delete the mod “{name}” ({author})?\n\nIts .zip archive will be permanently deleted.",
+		"delete_confirm_active": "This mod is active: it will be disabled first (original files restored).",
+		"version": "Version {version}",
+		"warning": "Author's warning",
+		"drag_handle": "Drag to reorder",
+		"import_report": {
+			"title": "Import result",
+			"success_header": "Mods imported ({count}):",
+			"success_entry": "• {name}",
+			"failure_header": "Failures ({count}):",
+			"failure_entry": "• {file}: {reason}"
+		},
+		"search": "Search:",
+		"no_results": "No mod matches your search.",
+		"affected_resources": "Affected resources",
+		"search_help": "Search by name. Tips: “by:author” filters on the author, “version:1.2” on the version."
+	},
+	"create_mod": {
+		"info": "Information",
+		"name": "Mod name *",
+		"author": "Author *",
+		"description": "Description",
+		"col_file": "File",
+		"remove": "Remove selection",
+		"images": "Images (optional)",
+		"add_images": "Add images…",
+		"required_hint": "* required fields",
+		"create_button": "Create the mod",
+		"created": "The mod “{name}” has been created.",
+		"dialog_images": "Choose images",
+		"image_files": "Images",
+		"all_files": "All files",
+		"version": "Version",
+		"save_button": "Save changes",
+		"cancel_edit": "Cancel editing",
+		"editing_banner": "Editing the mod “{name}”",
+		"saved": "The changes to “{name}” have been saved.",
+		"language": "Content language",
+		"leave_title": "Leave this tab?",
+		"leave_edit": "Warning: you are editing the mod “{name}”. If you leave this tab, any unsaved changes will be lost.\n\nAre you sure you want to leave?",
+		"leave_create": "Warning: the information entered for this new mod will be lost if you leave this tab.\n\nAre you sure you want to leave?",
+		"conflict_intro": "Warning: the resources of “{name}” are also modified by the following active mod(s). To save and apply your changes, they must be disabled first:",
+		"logo": "Mod icon (optional)",
+		"logo_choose": "Choose an icon…",
+		"logo_remove": "Remove the icon",
+		"logo_dialog": "Choose the image for the icon",
+		"images_hint": "Drag an image to change its order (or select it and use the arrows).",
+		"move_up": "Move up",
+		"move_down": "Move down",
+		"no_images_yet": "No image added.",
+		"resources": "Modified resources *",
+		"coming_soon": "Coming soon.",
+		"warning": "Warning",
+		"choose_file": "Choose the file…",
+		"row_hint": "Double-click a row to choose another file. One file per item.",
+		"nothing_added_yet": "Nothing added yet.",
+		"no_item_left": "(everything has already been added)",
+		"remove_item": "Remove this item",
+		"dialog_file": "Choose the modified file",
+		"dialog_change_file": "Choose another file",
+		"files_of_type": "{type} files"
+	},
+	"settings": {
+		"game_path": {
+			"title": "Game installation folder",
+			"help": "Select the Toy Story 2 installation folder: the one that directly contains the “data” folder. It is required to enable or disable mods (not to create them).",
+			"dialog_title": "Choose the game installation folder",
+			"status_valid": "✔ Valid folder: mods can be enabled and disabled.",
+			"status_invalid": "✘ No valid folder set: mods cannot be enabled or disabled.",
+			"invalid_selection": "This folder does not contain a “data” subfolder. Choose the game installation folder (the one that contains “data”)."
+		},
+		"language": {
+			"title": "Preferred language",
+			"help": "Language of the interface (applied immediately). It is also the default language of the mods you create. You can then add translations of the name, description and warning from the “Create a mod” tab. A mod that is not available in your language is shown in English if it contains it, otherwise in its own default language."
+		}
+	},
+	"image_viewer": {
+		"title": "Image {current} / {total}",
+		"load_failed": "This image cannot be displayed."
+	},
+	"errors": {
+		"author_required": "The mod author is required.",
+		"invalid_name": "The name and the author must contain at least one letter or digit.",
+		"file_not_found": "File not found: {file}",
+		"bad_image": "“{file}” is not a supported image (png, jpg, gif, webp).",
+		"duplicate_mod": "A mod named “{name}” by “{author}” already exists.",
+		"invalid_mod": "The archive “{file}” is not a valid mod: mod.json is incomplete or inconsistent.",
+		"read_failed": "Unable to read “{member}” in the archive “{file}”.",
+		"write_failed": "Unable to write “{path}”: {reason}",
+		"game_path_missing": "The game installation folder is not set or is no longer valid (“Settings” tab).",
+		"level_folder_missing": "Folder not found in the game: {folder}",
+		"vanilla_missing": "The original file “{file}” cannot be found in mods/_vanilla.",
+		"not_zip": "“{file}” is not a valid .zip archive.",
+		"no_metadata": "The archive “{file}” does not contain a mod.json file.",
+		"invalid_json": "The mod.json file in “{file}” is unreadable (invalid JSON).",
+		"missing_member": "Invalid archive “{file}”: mod.json declares “{member}”, but that file is missing from the archive.",
+		"bad_image_path": "Invalid archive “{file}”: disallowed image path “{member}”.",
+		"bad_member": "Invalid archive “{file}”: “{member}” is not a usable file (folder or excessive size).",
+		"delete_failed": "Unable to delete “{path}”: {reason}",
+		"default_name_required": "The mod name is required in its default language ({language}).",
+		"invalid_i18n": "Invalid archive “{file}”: the translation file “{member}” is unreadable.",
+		"invalid_language": "Invalid archive “{file}”: disallowed language code “{language}”.",
+		"missing_default_language": "Invalid archive “{file}”: the translation file for the default language “{language}” is missing.",
+		"image_unreadable": "Unable to read the image “{file}”.",
+		"game_file_missing": "The file “{file}” cannot be found in the game folder and there is no backup in mods/_vanilla.",
+		"archive_corrupt": "The archive “{file}” is damaged and cannot be read: {reason}",
+		"wrong_extension": "“{file}” is not a {extension} file.",
+		"no_item_selected": "No item selected.",
+		"already_added": "This item already has a file.",
+		"no_resource": "Add at least one modified resource (with its file).",
+		"bad_resource_path": "Invalid archive “{file}”: resource {resource} points to “{member}” instead of “{expected}”.",
+		"wrong_content": "“{file}” does not have the expected format ({extension}).",
+		"file_too_large": "“{file}” is too large (maximum {max} MB)."
+	},
+	"levels": {
+		"1": "Andy's House",
+		"2": "Andy's Neighbourhood",
+		"3": "Bombs Away",
+		"4": "Construction Yard",
+		"5": "Alleys and Gullies",
+		"6": "Slime Time",
+		"7": "Al's Toy Barn",
+		"8": "Al's Spaceland",
+		"9": "Toy Barn Encounter",
+		"10": "Elevator Hop",
+		"11": "Al's Penthouse",
+		"12": "The Evil Emperor Zurg",
+		"13": "Airport Infiltration",
+		"14": "Tarmac Trouble",
+		"15": "Final Showdown"
+	},
+	"crop": {
+		"title": "Crop the icon",
+		"help": "Drag the square to choose the visible area, and use the slider to change its size.",
+		"zoom": "Area size",
+		"ok": "Confirm",
+		"cancel": "Cancel"
+	},
+	"help": {
+		"info_title": "Information",
+		"info_1": "To create a mod, go to the \"Create a mod\" tab and fill in at least the required information (marked with an asterisk) in the \"Information\" section. It is not compulsory to include screenshots showing how the mod affects the game, but it is strongly recommended. Once the mod has been created, it will appear in the list on the left-hand side of the \"Mod List\" tab.",
+		"info_2": "Regardless of your preferred language for the application interface, you can enter a translation of the information into another language when creating or editing a mod. To do this, simply change the language in the drop-down list labelled \"Content language\" on the \"Create a mod\" tab. A language file is then created in memory for this mod, and the \"Mod name\", \"Description\" and \"Warning\" fields are cleared so that you can enter the information for this new language. This allows you to translate into as many languages as you like in one go, without having to click \"Save changes\" at the bottom of the window after each language, as the application keeps your temporary changes in memory until you confirm or cancel them.",
+		"info_3": "To enable or disable a mod, you can click the button in the top right-hand corner of the \"Mod List\" tab, where the mod’s description is displayed. You can also double-click the mod in the list on the left. When a mod is enabled, the indicator next to its name changes from red to green.",
+		"info_4": "To edit a mod, click on the pencil icon next to its name in the list on the left-hand side of the \"List of mods\" tab. You will then be taken back to the \"Create a mod\" screen, but this time in Edit mode, as indicated by the blue message at the top of the tab. You can carry out exactly the same actions as when creating a mod.",
+		"info_5": "To delete a mod, click on the bin icon next to the pencil. A pop-up window will then ask you to confirm. There is no hidden backup of deleted mods, so please be sure you want to delete a mod.",
+		"faq_title": "Questions",
+		"q1": "Does this app replace ToyTwoToolbox?",
+		"a1": "No, and that’s not the point. ToyTwoToolbox is used to modify the contents of NGN files, whether they be textures, 3D models or other data. Apart from certain in-game resources that can be modified without altering the NGN files, you still need to edit the NGN files using ToyTwoToolbox in order to upload them to that application afterwards. However, I’ve realised over time that, for certain resources that need modifying, there’s only one texture to change across several NGN files. So, I’m actively working on learning how to parse the contents of an NGN file so that, for those resources, I’ll only need to upload a single texture. Consequently, in the long run, the Mod Manager will be able to do things that ToyTwoToolbox cannot and will be able to replace ToyTwoToolbox for certain basic NGN file editing tasks; however, ToyTwoToolbox remains more suitable for working on more complex data modifications.",
+		"q2": "Do mods created using this app work with an unrestricted version of the toy2.exe file?",
+		"a2": "Just to recap, by \"unrestricted\" I mean a toy2.exe file that has been modified to bypass the low-resolution limit on textures. For the time being, if you have an \"unrestricted\" toy2.exe, there’s no problem as the Mod Manager only replaces NGN files when it comes to textures. However, the Mod Manager is currently being equipped with a conflict manager that will handle textures, so it will, of course, need to automatically detect whether a modded texture is a high-resolution texture intended for \"unrestricted\" toy2.exe files. If so, it will need to check whether the player has an \"unrestricted\" version of the game so that they can install the mods in question. This check will be carried out automatically without the player having to take any manual action.",
+		"q3": "Is it possible to download mods from a linked remote server?",
+		"a3": "Pas pour le moment et je ne pense pas que ce soit pertinent pour l'instant, en plus d'être coûteux en termes de développement. Il faudra se contenter de créer soi-même les mods compressés en .zip via l'application et les importer et les exporter manuellement. Cependant, l'idée d'une \"Marketplace\" de mods reste intéressante pour pousser encore plus loin l'adoption des mods par le grand public.",
+		"q4": "Do I have to translate my mod into the other languages supported by the app?",
+		"a4": "You’re under no obligation to do so, but it’s a small effort that helps to enrich the game’s fan community. If you don’t want to translate into all the languages supported by the app, you can limit yourself to translating into English, if that isn’t your first language. English is the app’s default language, so if a mod is available in English but not in the language you’ve chosen in the settings, that mod will be displayed in English by default. If you’re having trouble translating into a particular language, I’d highly recommend the excellent online translator DeepL (https://www.deepl.com).",
+		"q5": "I’m having a problem with the app – how do I report it?",
+		"a5": "You can open a ticket directly on the app’s GitHub page or send me a message on the community’s Discord server. The links are available in the \"About\" tab."
+	},
+	"about": {
+		"developed_by": "Application developed by {author} ({handle}).",
+		"thanks": "Special thanks to the Toy Story 2 community on {discord}.",
+		"discord": "Discord",
+		"license_title": "Licence",
+		"license_name": "GNU General Public License v3 (GNU GPL v3)",
+		"license_url": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+		"license_note": "Note: this licence applies only to the source code of this application, not to the mod files themselves, nor to the files of the original Toy Story 2 game. You are free to distribute any modified version of this application (in other words, its source code), whatever its commercial use, but if you do so, your modified version must itself keep the GNU GPL v3 licence so that computing freedoms continue to be respected (this is the essential principle of copyleft). You can find more information by clicking the licence link above.",
+		"credits_title": "Credits"
+	},
+	"resource_types": {
+		"levels": "Levels",
+		"bgm": "Music",
+		"sfx": "Sound effects",
+		"screens": "Screens",
+		"cutscenes": "Cutscenes",
+		"dialogues": "Dialogues"
+	},
+	"resource_item": {
+		"levels": "Level",
+		"screens": "Screen",
+		"bgm": "Music track",
+		"cutscenes": "Cutscene"
+	},
+	"resource_groups": {
+		"bgm": {
+			"levels": "Levels",
+			"others": "Other music"
+		},
+		"cutscenes": {
+			"intro": "Intro",
+			"movie_bits": "Movie clips"
+		},
+		"screens": {
+			"misc": "Miscellaneous screens",
+			"levels_loading": "Level loading screens"
+		}
+	},
+	"screens": {
+		"misc": {
+			"intro_choose_resolution": "Game launch - Resolution selection",
+			"bonus_movie_awarded": "Bonus movie awarded",
+			"boss_defeated": "Boss defeated",
+			"congrats_50tokens": "Congratulations on 50 tokens",
+			"game_won": "Game won",
+			"loading": "Loading"
+		}
+	},
+	"bgm": {
+		"others": {
+			"credits": "Credits",
+			"level_complete": "Level complete",
+			"miniboss": "Mini-boss",
+			"race": "Race",
+			"gameover": "Game over",
+			"titlescreen": "Title screen",
+			"menus": "Menus"
+		}
+	},
+	"cutscenes": {
+		"intro": {
+			"logo_activision": "Activision logo",
+			"logo_disney_interactive": "Disney Interactive logo",
+			"travellers_tales": "Travellers Tales logo",
+			"pixar_aliens_ts2": "First trailer (Pixar, aliens, Toy Story 2)"
+		},
+		"movie_bits": {
+			"al_stealing_woody": "Al steals Woody",
+			"toy_gang_leaves_house": "The toy gang leaves the house",
+			"rex_playing_game": "Rex plays a game",
+			"toy_gang_across_street_night": "The toy gang crosses the street at night",
+			"woody_meets_jesse": "Woody meets Jessie",
+			"road_accident": "Road accident",
+			"toy_gang_enters_atb": "The toy gang enters Al's Toy Barn",
+			"buzz_meets_buzz": "Buzz meets Buzz",
+			"buzz_leaves_atb_zurg": "Buzz leaves the Toy Barn (Zurg)",
+			"toy_gang_climb_elevator": "The toy gang climbs the elevator",
+			"woody_playing_with_jesse": "Woody plays with Jessie",
+			"buzz_drives_car": "Buzz drives the car",
+			"zurg_confronts_buzz": "Zurg confronts Buzz",
+			"toy_gang_enters_airport": "The toy gang enters the airport",
+			"saving_jesse": "Saving Jessie",
+			"stinky_pete_defeated": "Stinky Pete is defeated",
+			"jumping_off_plane": "Jumping off the plane",
+			"happy_ending": "Happy ending"
+		}
+	}
 }

@@ -7,9 +7,10 @@ from tkinter import font as tkfont
 
 from app.controllers.create_mod_controller import CreateModController
 from app.language_manager import LanguageManager
-from app.models.resource_table import Resource
-from app.views.resource_labels import resource_label
+from app.models.resource_table import Resource, get_resources
+from app.views.resource_labels import group_title, resource_label
 from app.views.widgets import IconButton, ScrollableFrame
+from app.views.grouped_picker import GroupedPicker
 
 
 class ResourcePanel(ttk.Frame):
@@ -36,8 +37,8 @@ class ResourcePanel(ttk.Frame):
         picker = ttk.Frame(self)
         picker.grid(row=0, column=0, sticky="ew", pady=(0, 6))
         picker.columnconfigure(0, weight=1)
-        self._combo = ttk.Combobox(picker, state="readonly")
-        self._combo.grid(row=0, column=0, sticky="ew", padx=(0, 8))
+        self._picker = GroupedPicker(picker)  # groupes titrés (ex. musiques : « Niveaux » / « Autres musiques »)
+        self._picker.grid(row=0, column=0, sticky="ew", padx=(0, 8))
         self._add_button = ttk.Button(picker, text=t("create_mod.choose_file"), command=self._on_add)
         self._add_button.grid(row=0, column=1)
         ttk.Label(self, text=t("create_mod.row_hint"), foreground="#666666").grid(row=1, column=0, sticky="w", pady=(0, 4))
@@ -78,13 +79,16 @@ class ResourcePanel(ttk.Frame):
                 widget.bind("<Double-Button-1>", lambda _e, r=resource: self._on_change(r))
 
         self._available = self._controller.available_resources(self._category)
+        # Titres de groupes seulement si le type a plusieurs sous-catégories (ex. bgm/levels + bgm/others).
+        all_categories = list(dict.fromkeys(r.id.category for r in get_resources().in_group(self._category)))
+        groups = []
+        for category in all_categories:
+            items = [(r.id, resource_label(self._lang, r.id)) for r in self._available if r.id.category == category]
+            groups.append((group_title(self._lang, category) if len(all_categories) > 1 else None, items))
+        self._picker.set_options(groups, t("create_mod.no_item_left"))
         if self._available:
-            self._combo.configure(values=[resource_label(self._lang, r.id) for r in self._available])
-            self._combo.current(0)
             self._add_button.state(["!disabled"])
         else:
-            self._combo.configure(values=[])
-            self._combo.set(t("create_mod.no_item_left"))
             self._add_button.state(["disabled"])
 
     # ------------------------------------------------------------------- actions
@@ -103,8 +107,8 @@ class ResourcePanel(ttk.Frame):
             messagebox.showerror(self._lang.t("common.error"), message, parent=self)
 
     def _on_add(self) -> None:
-        index = self._combo.current()
-        resource = self._available[index] if 0 <= index < len(self._available) else None
+        chosen = self._picker.selected
+        resource = next((r for r in self._available if r.id == chosen), None)
         file_text = self._pick_file(resource, "create_mod.dialog_file")
         if not file_text:  # boîte de dialogue annulée
             return

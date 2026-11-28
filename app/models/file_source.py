@@ -4,6 +4,8 @@ from __future__ import annotations
 import zipfile
 from dataclasses import dataclass
 from pathlib import Path
+import shutil
+from typing import BinaryIO
 
 
 @dataclass(frozen=True)
@@ -41,3 +43,16 @@ class FileSource:
         if old_archive is None or self.member is None:
             raise KeyError(self.member)
         return old_archive.read(self.member)
+
+    def copy_to(self, output: BinaryIO, old_archive: zipfile.ZipFile | None) -> None:
+        """Copie le contenu vers `output` PAR BLOCS (sans charger le fichier entier en mémoire)."""
+        if self.data is not None:
+            output.write(self.data)
+        elif self.path is not None:
+            with open(self.path, "rb") as source:
+                shutil.copyfileobj(source, output)
+        elif old_archive is not None and self.member is not None:
+            with old_archive.open(self.member) as source:
+                shutil.copyfileobj(source, output)
+        else:
+            raise KeyError(self.member)

@@ -13,6 +13,8 @@ from app.models.logo import LOGO_NAME, build_logo_png, load_image
 from app.models.mod import IMAGE_EXTENSIONS, Mod, ModTexts, slugify
 from app.models.mod_activator import ModActivator
 from app.models.mod_repository import ModRepository
+from app.models.file_checks import has_expected_signature
+from app.models.mod_repository import MAX_MEMBER_SIZE, ModRepository
 
 
 class CreateModController:
@@ -147,26 +149,26 @@ class CreateModController:
 
     # -------------------------------------------------------------- ressources
 
-    def available_resources(self, category: str) -> list[Resource]:
-        """Ressources de la catégorie pas encore ajoutées au mod. / Category resources not yet added."""
-        return [r for r in get_resources().in_category(category) if r.id not in self._resources]
+    def available_resources(self, top: str) -> list[Resource]:
+        """Ressources d'un TYPE (levels, bgm, cutscenes, screens…) pas encore ajoutées au mod."""
+        return [r for r in get_resources().in_group(top) if r.id not in self._resources]
 
-    def selected_resources(self, category: str) -> list[tuple[Resource, FileSource]]:
-        """Ressources ajoutées de la catégorie, avec leur fichier, dans l'ordre du JSON.
-        Added resources of the category with their file, in JSON order.
-        """
-        return [(r, self._resources[r.id]) for r in get_resources().in_category(category)
-                if r.id in self._resources]
+    def selected_resources(self, top: str) -> list[tuple[Resource, FileSource]]:
+        """Ressources ajoutées d'un type, avec leur fichier, dans l'ordre du JSON."""
+        return [(r, self._resources[r.id]) for r in get_resources().in_group(top) if r.id in self._resources]
 
     def _check_file(self, file_text: str, resource: Resource) -> tuple[Path | None, str | None]:
-        """Vérifie qu'un fichier choisi existe et a l'extension attendue (celle du fichier du jeu).
-        Check that a picked file exists and has the extension of the game's file.
-        """
+        """Vérifie le fichier choisi : il existe, a la bonne extension, le bon format et une taille raisonnable."""
+        t = self._lang.t
         path = Path(file_text)
         if path.suffix.lower() != resource.extension:
-            return None, self._lang.t("errors.wrong_extension", file=path.name, extension=resource.extension)
+            return None, t("errors.wrong_extension", file=path.name, extension=resource.extension)
         if not path.is_file():
-            return None, self._lang.t("errors.file_not_found", file=str(path))
+            return None, t("errors.file_not_found", file=str(path))
+        if not has_expected_signature(path, resource.extension):
+            return None, t("errors.wrong_content", file=path.name, extension=resource.extension)
+        if path.stat().st_size > MAX_MEMBER_SIZE:
+            return None, t("errors.file_too_large", file=path.name, max=MAX_MEMBER_SIZE // (1024 * 1024))
         return path, None
 
     def add_resource(self, resource_id: ResourceId | None, file_text: str) -> str | None:
