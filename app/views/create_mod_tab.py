@@ -27,8 +27,7 @@ class CreateModTab(ttk.Frame):
 
     SUPPORTED_CATEGORIES = {"levels", "bgm", "screens", "cutscenes"}  # types de ressources déjà gérés (les autres : « bientôt »)
 
-    def __init__(self, parent: tk.Misc, controller: CreateModController, lang: LanguageManager,
-                 bus: EventBus) -> None:
+    def __init__(self, parent: tk.Misc, controller: CreateModController, lang: LanguageManager, bus: EventBus) -> None:
         super().__init__(parent, padding=12)
         self._controller = controller
         self._lang = lang
