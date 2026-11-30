@@ -269,24 +269,24 @@
 			"pixar_aliens_ts2": "First trailer (Pixar, aliens, Toy Story 2)"
 		},
 		"movie_bits": {
-			"al_stealing_woody": "Al steals Woody",
-			"toy_gang_leaves_house": "The toy gang leaves the house",
-			"rex_playing_game": "Rex plays a game",
-			"toy_gang_across_street_night": "The toy gang crosses the street at night",
-			"woody_meets_jesse": "Woody meets Jessie",
-			"road_accident": "Road accident",
-			"toy_gang_enters_atb": "The toy gang enters Al's Toy Barn",
-			"buzz_meets_buzz": "Buzz meets Buzz",
-			"buzz_leaves_atb_zurg": "Buzz leaves the Toy Barn (Zurg)",
-			"toy_gang_climb_elevator": "The toy gang climbs the elevator",
-			"woody_playing_with_jesse": "Woody plays with Jessie",
-			"buzz_drives_car": "Buzz drives the car",
-			"zurg_confronts_buzz": "Zurg confronts Buzz",
-			"toy_gang_enters_airport": "The toy gang enters the airport",
-			"saving_jesse": "Saving Jessie",
-			"stinky_pete_defeated": "Stinky Pete is defeated",
-			"jumping_off_plane": "Jumping off the plane",
-			"happy_ending": "Happy ending"
+			"al_stealing_woody": "Level 1 - Al steals Woody",
+			"toy_gang_leaves_house": "Level 2 - The toy gang leaves the house",
+			"rex_playing_game": "Level 3 (Bonus) - Rex plays a game",
+			"toy_gang_across_street_night": "Level 4 - The toy gang crosses the street at night",
+			"woody_meets_jesse": "Level 5 - Woody meets Jessie",
+			"road_accident": "Level 6 (Bonus) - Road accident",
+			"toy_gang_enters_atb": "Level 7 - The toy gang enters Al's Toy Barn",
+			"buzz_meets_buzz": "Level 8 - Buzz meets Buzz",
+			"buzz_leaves_atb_zurg": "Level 9 (Bonus) - Buzz leaves the Toy Barn (Zurg)",
+			"toy_gang_climb_elevator": "Level 10 - The toy gang climbs the elevator",
+			"woody_playing_with_jesse": "Level 11 - Woody plays with Jessie",
+			"zurg_confronts_buzz": "Level 12 - Zurg confronts Buzz",
+			"buzz_drives_car": "Level 12 (Bonus) - Buzz drives the car",
+			"toy_gang_enters_airport": "Level 13 - The toy gang enters the airport",
+			"saving_jesse": "Level 14 - Saving Jessie",
+			"stinky_pete_defeated": "Level 15 (Bonus 1) - Stinky Pete is defeated",
+			"jumping_off_plane": "Level 15 (Bonus 2) - Jumping off the plane",
+			"happy_ending": "End cutscene"
 		}
 	}
 }

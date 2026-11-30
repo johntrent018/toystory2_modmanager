@@ -269,24 +269,24 @@
       "pixar_aliens_ts2": "Premier trailer (Pixar, aliens, Toy Story 2)"
     },
     "movie_bits": {
-      "al_stealing_woody": "Al vole Woody",
-      "toy_gang_leaves_house": "La bande de jouets quitte la maison",
-      "rex_playing_game": "Rex joue à un jeu",
-      "toy_gang_across_street_night": "La bande de jouets traverse la rue de nuit",
-      "woody_meets_jesse": "Woody rencontre Jessie",
-      "road_accident": "Accident de la route",
-      "toy_gang_enters_atb": "La bande de jouets entre dans la ferme aux jouets d'Al",
-      "buzz_meets_buzz": "Buzz rencontre Buzz",
-      "buzz_leaves_atb_zurg": "Buzz quitte la ferme aux jouets (Zurg)",
-      "toy_gang_climb_elevator": "La bande de jouets monte dans l'ascenseur",
-      "woody_playing_with_jesse": "Woody joue avec Jessie",
-      "buzz_drives_car": "Buzz conduit la voiture",
-      "zurg_confronts_buzz": "Zurg affronte Buzz",
-      "toy_gang_enters_airport": "La bande de jouets entre dans l'aéroport",
-      "saving_jesse": "Sauver Jessie",
-      "stinky_pete_defeated": "Le Prospecteur est vaincu",
-      "jumping_off_plane": "Saut de l'avion",
-      "happy_ending": "Fin heureuse"
+      "al_stealing_woody": "Niveau 1 - Al vole Woody",
+      "toy_gang_leaves_house": "Niveau 2 - La bande de jouets quitte la maison",
+      "rex_playing_game": "Niveau 3 (Bonus) - Rex joue à un jeu",
+      "toy_gang_across_street_night": "Niveau 4 - La bande de jouets traverse la rue de nuit",
+      "woody_meets_jesse": "Niveau 5 - Woody rencontre Jessie",
+      "road_accident": "Niveau 6 (Bonus) - Accident de la route",
+      "toy_gang_enters_atb": "Niveau 7 - La bande de jouets entre dans la ferme aux jouets d'Al",
+      "buzz_meets_buzz": "Niveau 8 - Buzz rencontre Buzz",
+      "buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz quitte la ferme aux jouets (Zurg)",
+      "toy_gang_climb_elevator": "Niveau 10 - La bande de jouets monte dans l'ascenseur",
+      "woody_playing_with_jesse": "Niveau 11 - Woody joue avec Jessie",
+      "zurg_confronts_buzz": "Niveau 12 - Zurg affronte Buzz",
+      "buzz_drives_car": "Niveau 12 (Bonus) - Buzz conduit la voiture",
+      "toy_gang_enters_airport": "Niveau 13 - La bande de jouets entre dans l'aéroport",
+      "saving_jesse": "Niveau 14 - Sauver Jessie",
+      "stinky_pete_defeated": "Niveau 15 (Bonus 1) - Le Prospecteur est vaincu",
+      "jumping_off_plane": "Niveau 15 (Bonus 2) - Saut de l'avion",
+      "happy_ending": "Cinématique de fin"
     }
   }
 }
