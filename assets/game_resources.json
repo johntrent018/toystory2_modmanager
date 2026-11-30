@@ -75,11 +75,13 @@
         }
     },
     "screens": {
-        "intro_choose_resolution": "data/pcbits/rezsel.BMP",
-        "bonus_movie_awarded": "data/gfx/bonus.ngn",
-        "boss_defeated": "data/gfx/boss.ngn",
-        "congrats_50tokens": "data/gfx/congrats.ngn",
-        "game_won": "data/gfx/gamewin.ngn",
-        "loading": "data/gfx/loading.ngn"
+        "misc": {
+            "intro_choose_resolution": "data/pcbits/rezsel.BMP",
+            "bonus_movie_awarded": "data/gfx/bonus.ngn",
+            "boss_defeated": "data/gfx/boss.ngn",
+            "congrats_50tokens": "data/gfx/congrats.ngn",
+            "game_won": "data/gfx/gamewin.ngn",
+            "loading": "data/gfx/loading.ngn"
+        }
     }
 }
