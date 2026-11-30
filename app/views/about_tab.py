@@ -35,8 +35,8 @@ class AboutTab(ttk.Frame):
         # --- Crédits
         credits = ttk.LabelFrame(self, text=t("about.credits_title"), padding=12)
         credits.pack(fill="x", pady=(0, 12))
-        repo_links = {"author": (app_info.AUTHOR_NAME, app_info.REPO_URL),
-                      "handle": (app_info.AUTHOR_HANDLE, app_info.REPO_URL)}  # nom ET @pseudo ouvrent le dépôt
+        ttk.Label(credits, text=t("about.version", version=app_info.APP_VERSION), font=self._body_font).pack(anchor="w", pady=2)  # version de l'application, en premier
+        repo_links = {"author": (app_info.AUTHOR_NAME, app_info.REPO_URL), "handle": (app_info.AUTHOR_HANDLE, app_info.REPO_URL)}  # nom ET @pseudo ouvrent le dépôt
         self._sentence(credits, t("about.developed_by"), repo_links)
         self._sentence(credits, t("about.thanks"), {"discord": (t("about.discord"), app_info.DISCORD_URL)})
 

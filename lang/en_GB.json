@@ -202,6 +202,7 @@
 		"a5": "You can open a ticket directly on the app’s GitHub page or send me a message on the community’s Discord server. The links are available in the \"About\" tab."
 	},
 	"about": {
+		"version": "Version {version}",
 		"developed_by": "Application developed by {author} ({handle}).",
 		"thanks": "Special thanks to the Toy Story 2 community on {discord}.",
 		"discord": "Discord",
