@@ -1,0 +1,292 @@
+{
+  "_meta": {
+    "language_name": "Polski"
+  },
+  "app_data": {
+    "title": "Menedżer modów – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Lista modów",
+      "create_mod": "Utwórz mod",
+      "settings": "Ustawienia",
+      "help": "Pomoc",
+      "about": "O programie"
+    }
+  },
+  "common": {
+    "error": "Błąd",
+    "success": "Sukces",
+    "browse": "Przeglądaj…"
+  },
+  "mod_list": {
+    "refresh": "Odśwież listę",
+    "empty": "Nie znaleziono żadnych modów.\nUtwórz nowy, zaimportuj archiwum .zip lub przeciągnij je do folderu „mods”, a następnie kliknij ↻.",
+    "select_prompt": "Wybierz mod z listy po lewej stronie.",
+    "by_author": "autorstwa {author}",
+    "enable": "Włącz",
+    "disable": "Wyłącz",
+    "game_path_required": "Najpierw podaj folder instalacyjny gry w zakładce „Ustawienia”, aby móc włączać lub wyłączać mody.",
+    "description": "Opis",
+    "no_description": "Brak opisu.",
+    "gallery": "Galeria",
+    "no_images": "Brak obrazów.",
+    "conflict": {
+      "title": "Konflikt modów",
+      "intro": "Uwaga: aby włączyć „{name}”, musisz najpierw wyłączyć następujące aktywne mody, ponieważ modyfikują one te same zasoby:",
+      "entry": "• {name} ({author})\n   Zasoby, których dotyczy problem: {resources}",
+      "question": "Czy chcesz całkowicie wyłączyć aktywne mody?"
+    },
+    "import": "Zaimportuj mod",
+    "import_dialog": "Wybierz jedno lub więcej archiwów .zip z modami do zaimportowania",
+    "zip_files": "Archiwa zip",
+    "export": "Eksportuj",
+    "export_dialog": "Eksportuj mod",
+    "exported": "Mod wyeksportowany: {path}",
+    "edit": "Modyfikuj mod",
+    "delete": "Usuń mod",
+    "delete_title": "Usuń mod",
+    "delete_confirm": "Czy na pewno chcesz usunąć mod „{name}” ({author})?\n\nJego archiwum .zip zostanie trwale usunięte.",
+    "delete_confirm_active": "Ten mod jest aktywny: najpierw zostanie wyłączony (oryginalne pliki zostaną przywrócone).",
+    "version": "Wersja {version}",
+    "warning": "Ostrzeżenie autora",
+    "drag_handle": "Przeciągnij, aby zmienić kolejność",
+    "import_report": {
+      "title": "Wynik importu",
+      "success_header": "Zaimportowane mody ({count}):",
+      "success_entry": "• {name}",
+      "failure_header": "Niepowodzenia ({count}):",
+      "failure_entry": "• {file}: {reason}"
+    },
+    "search": "Szukaj:",
+    "no_results": "Żaden mod nie pasuje do wyszukiwania.",
+    "affected_resources": "Zasoby, których dotyczy problem",
+    "search_help": "Wyszukiwanie po nazwie. Wskazówki: „by:autor” filtruje według autora, „version:1.2” według wersji."
+  },
+  "create_mod": {
+    "info": "Informacje",
+    "name": "Nazwa modu *",
+    "author": "Autor *",
+    "description": "Opis",
+    "col_file": "Plik",
+    "remove": "Usuń zaznaczenie",
+    "images": "Obrazy (opcjonalnie)",
+    "add_images": "Dodaj obrazy…",
+    "required_hint": "* pola obowiązkowe",
+    "create_button": "Utwórz mod",
+    "created": "Mod „{name}” został utworzony.",
+    "dialog_images": "Wybierz obrazy",
+    "image_files": "Obrazy",
+    "all_files": "Wszystkie pliki",
+    "version": "Wersja",
+    "save_button": "Zapisz zmiany",
+    "cancel_edit": "Anuluj edycję",
+    "editing_banner": "Edycja modu „{name}”",
+    "saved": "Zmiany w modzie „{name}” zostały zapisane.",
+    "language": "Jazyk zawartości",
+    "leave_title": "Opuścić zakładkę?",
+    "leave_edit": "Uwaga: jesteś w trakcie edycji modu „{name}”. Jeśli opuścisz tę zakładkę, niezapisane zmiany zostaną utracone.\n\nCzy na pewno chcesz wyjść?",
+    "leave_create": "Uwaga: wprowadzone informacje dla nowego modu zostaną utracone, jeśli opuścisz tę zakładkę.\n\nCzy na pewno chcesz wyjść?",
+    "conflict_intro": "Uwaga: zasoby modu „{name}” są również modyfikowane przez następujące aktywne mody. Aby zapisać i zastosować zmiany, należy je najpierw wyłączyć:",
+    "logo": "Ikona modu (opcjonalnie)",
+    "logo_choose": "Wybierz ikonę…",
+    "logo_remove": "Usuń ikonę",
+    "logo_dialog": "Wybierz obraz ikony",
+    "images_hint": "Przeciągnij obraz, aby zmienić jego kolejność (lub zaznacz go i użyj strzałek).",
+    "move_up": "Przesuń w górę",
+    "move_down": "Przesuń w dół",
+    "no_images_yet": "Nie dodano jeszcze żadnych obrazów.",
+    "resources": "Zmodyfikowane zasoby *",
+    "coming_soon": "Dostępne wkrótce.",
+    "warning": "Ostrzeżenie",
+    "choose_file": "Wybierz plik…",
+    "row_hint": "Kliknij dwukrotnie wiersz, aby wybrać inny plik. Tylko jeden plik na element.",
+    "nothing_added_yet": "Nic jeszcze nie dodano.",
+    "no_item_left": "(wszystko zostało już dodane)",
+    "remove_item": "Usuń ten element",
+    "dialog_file": "Wybierz zmodyfikowany plik",
+    "dialog_change_file": "Wybierz inny plik",
+    "files_of_type": "Pliki {type}"
+  },
+  "settings": {
+    "game_path": {
+      "title": "Folder instalacyjny gry",
+      "help": "Podaj folder instalacyjny gry Toy Story 2: ten, który bezpośrednio zawiera folder „data”. Jest on wymagany do włączania lub wyłączania modów (nie do ich tworzenia).",
+      "dialog_title": "Wybierz folder instalacyjny gry",
+      "status_valid": "✔ Prawidłowy folder: mody mogą być włączane i wyłączane.",
+      "status_invalid": "✘ Nie podano prawidłowego folderu: mody nie mogą być włączane ani wyłączane.",
+      "invalid_selection": "Ten folder nie zawiera podfolderu „data”. Wybierz folder instalacyjny gry (ten, który zawiera „data”)."
+    },
+    "language": {
+      "title": "Preferowany język",
+      "help": "Język interfejsu (stosowany natychmiastowo). Jest to również domyślny język tworzonych modów. Tłumaczenia nazwy, opisu i ostrzeżenia można dodać później w zakładce „Utwórz mod”. Mod, który nie istnieje w Twoim języku, zostanie wyświetlony po angielsku, jeśli go zawiera, w przeciwnym razie w swoim własnym języku domyślnym."
+    }
+  },
+  "image_viewer": {
+    "title": "Obraz {current} / {total}",
+    "load_failed": "Nie można wyświetlić tego obrazu."
+  },
+  "errors": {
+    "author_required": "Autor modu jest wymagany.",
+    "invalid_name": "Nazwa i autor muszą zawierać co najmniej jedną literę lub cyfrę.",
+    "file_not_found": "Nie znaleziono pliku: {file}",
+    "bad_image": "„{file}” nie jest obsługiwanym obrazem (png, jpg, gif, webp).",
+    "duplicate_mod": "Mod o nazwie „{name}” stworzony przez „{author}” już istnieje.",
+    "invalid_mod": "Archiwum „{file}” nie jest prawidłowym modem: plik mod.json jest niekompletny lub spójny.",
+    "read_failed": "Nie można odczytać „{member}” w archiwum „{file}”.",
+    "write_failed": "Nie można zapisać „{path}”: {reason}",
+    "game_path_missing": "Folder instalacyjny gry nie został podany lub jest nieprawidłowy (zakładka „Ustawienia”).",
+    "level_folder_missing": "Nie znaleziono folderu w grze: {folder}",
+    "vanilla_missing": "Oryginalny plik „{file}” nie został znaleziony w mods/_vanilla.",
+    "not_zip": "„{file}” nie jest prawidłowym archiwum .zip.",
+    "no_metadata": "Archiwum „{file}” nie zawiera pliku mod.json.",
+    "invalid_json": "Plik mod.json w „{file}” jest nieczytelny (nieprawidłowy JSON).",
+    "missing_member": "Nieprawidłowe archiwum „{file}”: mod.json deklaruje „{member}”, ale pliku tego brakuje w archiwum.",
+    "bad_image_path": "Nieprawidłowe archiwum „{file}”: niedozwolona ścieżka obrazu „{member}”.",
+    "bad_member": "Nieprawidłowe archiwum „{file}”: „{member}” nie jest użytecznym plikiem (folder lub zbyt duży rozmiar).",
+    "delete_failed": "Nie można usunąć „{path}”: {reason}",
+    "default_name_required": "Nazwa modu jest wymagana w jego domyślnym języku ({language}).",
+    "invalid_i18n": "Nieprawidłowe archiwum „{file}”: plik tłumaczenia „{member}” jest nieczytelny.",
+    "invalid_language": "Nieprawidłowe archiwum „{file}”: niedozwolony kod języka „{language}”.",
+    "missing_default_language": "Nieprawidłowe archiwum „{file}”: brakuje pliku tłumaczenia dla języka domyślnego „{language}”.",
+    "image_unreadable": "Nie można odczytać obrazu „{file}”.",
+    "game_file_missing": "Plik „{file}” nie został znaleziony w folderze gry i brak kopii zapasowej w mods/_vanilla.",
+    "archive_corrupt": "Archiwum „{file}” jest uszkodzone i nie można go odczytać: {reason}",
+    "wrong_extension": "„{file}” nie jest plikiem typu {extension}.",
+    "no_item_selected": "Nie zaznaczono żadnego elementu.",
+    "already_added": "Ten element ma już przypisany plik.",
+    "no_resource": "Dodaj co najmniej jeden zmodyfikowany zasób (wraz z jego plikiem).",
+    "bad_resource_path": "Nieprawidłowe archiwum „{file}”: zasób {resource} wskazuje na „{member}” zamiast na „{expected}”.",
+    "wrong_content": "„{file}” nie ma oczekiwanego formatu ({extension}).",
+    "file_too_large": "„{file}” jest zbyt duży (maksymalnie {max} MB)."
+  },
+  "levels": {
+    "1": "Dom Andy'ego",
+    "2": "Okolica Andy'ego",
+    "3": "Bombardowanie",
+    "4": "Plac budowy",
+    "5": "Alejki i rynny",
+    "6": "Śliska sprawa!",
+    "7": "Zabawkowa stodoła Ala",
+    "8": "Kosmiczny świat Ala",
+    "9": "Spotkanie w zabawkowej stodole",
+    "10": "W górę windą",
+    "11": "Strych Ala",
+    "12": "Nikczemny Imperator Zurg",
+    "13": "Infiltracja lotniska",
+    "14": "Drogowe rodeo",
+    "15": "Ostateczne starcie"
+  },
+  "crop": {
+    "title": "Przytnij ikonę",
+    "help": "Przeciągnij kwadrat, aby wybrać widoczny obszar, i dostosuj jego rozmiar za pomocą suwaka.",
+    "zoom": "Rozmiar obszaru",
+    "ok": "Zatwierdź",
+    "cancel": "Anuluj"
+  },
+  "help": {
+    "info_title": "Informacje",
+    "info_1": "Aby utworzyć mod, przejdź do zakładki „Utwórz mod” i wypełnij przynajmniej obowiązkowe informacje (oznaczone gwiazdką) w sekcji „Informacje”. Dołączanie zrzutów ekranu pokazujących wpływ moda na grę nie jest obowiązkowe, ale jest wysoce zalecane. Po utworzeniu mod pojawi się na liście po lewej stronie zakładki „Lista modów”.",
+    "info_2": "Niezależnie od preferowanego języka interfejsu aplikacji, podczas tworzenia lub modyfikacji moda można wprowadzić tłumaczenie informacji na inny język. W tym celu wystarczy zmienić język na liście rozwijanej zatytułowanej „Język zawartości” w zakładce „Utwórz mod”. Plik językowy zostanie wtedy utworzony w pamięci dla tego moda, a pola „Nazwa modu”, „Opis” i „Ostrzeżenie” zostaną wyczyszczone, aby umożliwić wprowadzenie informacji dla tego nowego języka. Możesz w ten sposób wykonać tłumaczenia na dowolną liczbę języków jednocześnie, bez konieczności klikania przycisku „Zapisz zmiany” na dole okna po każdym języku, ponieważ aplikacja przechowuje tymczasowe zmiany w pamięci do momentu ich zatwierdzenia lub anulowania.",
+    "info_3": "Aby włączyć lub wyłączyć mod, kliknij przycisk w prawym górnym rogu zakładki „Lista modów”, gdzie wyświetlana jest prezentacja moda. Możesz także kliknąć dwukrotnie mod na liście po lewej stronie. Gdy mod jest włączony, wskaźnik obok jego nazwy zmienia kolor z czerwonego na zielony.",
+    "info_4": "Aby zmodyfikować mod, kliknij ikonę ołówka obok jego nazwy na liście po lewej stronie zakładki „Lista modów”. Zostaniesz wtedy przekierowany do ekranu „Utwórz mod”, ale tym razem w trybie modyfikacji, o czym świadczy niebieski komunikat u góry zakładki. Możesz wykonywać dokładnie takie same czynności jak podczas tworzenia moda.",
+    "info_5": "Aby usunąć mod, kliknij ikonę kosza na śmieci obok ołówka. Pojawi się okienko pop-up z prośbą o potwierdzenie. Usunięte mody nie mają ukrytej kopii zapasowej, więc upewnij się, że naprawdę chcesz usunąć mod.",
+    "faq_title": "Często Zadawane Pytania",
+    "q1": "Czy ta aplikacja zastępuje ToyTwoToolbox?",
+    "a1": "Nie i nie taki jest cel. ToyTwoToolbox służy do modyfikowania zawartości plików NGN, niezależnie od tego, czy są to tekstury, modele 3D czy inne dane. Oprócz niektórych zasobów gry, które można modyfikować bez zmiany plików NGN, nadal trzeba modyfikować pliki NGN za pomocą ToyTwoToolbox, aby móc je następnie przesłać do tej aplikacji. Zauważyłem jednak z czasem, że w przypadku niektórych modyfikowanych zasobów wystarczyło zmienić tylko jedną teksturę w kilku plikach NGN. Dlatego aktywnie uczę się badać zawartość pliku NGN, aby dla tych zasobów wystarczyło przesłać prostą teksturę. Docelowo Mod Manager będzie mógł robić rzeczy, których ToyTwoToolbox nie robi, i będzie mógł go zastąpić w niektórych podstawowych zadaniach modyfikacji plików NGN, ale ten drugi pozostaje bardziej odpowiedni do pracy nad modyfikacją bardziej złożonych danych.",
+    "q2": "Czy mody utworzone za pomocą tej aplikacji działają z odblokowaną przez społeczność wersją pliku toy2.exe?",
+    "a2": "Dla przypomnienia, przez „odblokowaną” rozumiem plik toy2.exe, który został zmodyfikowany w celu usunięcia limitu niskiej rozdzielczości tekstur. Na chwilę obecną, jeśli posiadasz „odblokowany” plik toy2.exe, nie ma żadnego problemu, ponieważ Mod Manager dokonuje jedynie wymiany plików NGN w odniesieniu do tekstur. Jednak Mod Manager jest obecnie wyposażany w menedżera konfliktów, który będzie obsługiwał tekstury, więc oczywiście będzie musiał automatycznie wykrywać, czy zmodyfikowana tekstura jest teksturą wysokiej rozdzielczości przeznaczoną dla odblokowanych plików toy2.exe. Jeśli tak, konieczne będzie sprawdzenie, czy gracz posiada odblokowaną wersję gry, aby mógł zainstalować dane mody. Weryfikacja ta odbędzie się automatycznie, bez konieczności ręcznego działania ze strony gracza.",
+    "q3": "Czy można pobierać mody z powiązanego serwera zdalnego?",
+    "a3": "Nie w tym momencie i nie sądzę, aby było to teraz istotne, a ponadto jest to kosztowne pod względem rozwoju. Trzeba będzie zadowolić się samodzielnym tworzeniem skompresowanych modów w formacie .zip za pomocą aplikacji oraz ich ręcznym importowaniem i eksportowaniem. Niemniej jednak pomysł „Marketplace” dla modów pozostaje interesujący, aby jeszcze bardziej zachęcić społeczność do korzystania z modyfikacji.",
+    "q4": "Czy jestem zobowiązany do tłumaczenia swojego moda na inne języki aplikacji?",
+    "a4": "Nic Cię do tego nie zmusza, ale jest to niewielki wysiłek, który wzbogaca społeczność fanów gry. Jeśli nie chcesz tłumaczyć na wszystkie języki aplikacji, możesz ograniczyć się do tłumaczenia na język angielski, jeśli nie jest to Twój język ojczysty. Angielski jest domyślnym językiem aplikacji, więc jeśli mod jest dostępny w języku angielskim, ale nie w języku wybranym w ustawieniach, mod ten zostanie domyślnie wyświetlony w języku angielskim. Jeśli masz trudności z tłumaczeniem na dany język, mogę jedynie polecić doskonały tłumacz online DeepL (deepl.com).",
+    "q5": "Napotkałem problem z aplikacją, jak go zgłosić?",
+    "a5": "Możesz bezpośrednio otworzyć zgłoszenie na stronie aplikacji w serwisie GitHub lub wysłać mi wiadomość na serwerze Discord społeczności. Linki są dostępne w zakładce „O programie”."
+  },
+  "about": {
+    "version": "Wersia {version}",
+    "developed_by": "Aplikacja stworzona przez {author} ({handle}).",
+    "thanks": "Specjalne podziękowania dla społeczności Toy Story 2 na {discord}.",
+    "discord": "Discord",
+    "license_title": "Licencja",
+    "license_name": "Powszechna Licencja Publiczna GNU GPL v3",
+    "license_url": "gnu.org",
+    "license_note": "Uwaga: niniejsza licencja dotyczy wyłącznie kodu źródłowego tej aplikacji, a nie samych plików modów ani plików oryginalnej gry Toy Story 2. Możesz swobodnie rozpowszechniać dowolną zmodyfikowaną wersję tej aplikacji (innymi słowy, jej kod źródłowy), niezależnie od jej komercyjnego wykorzystania, ale jeśli to zrobisz, Twoja zmodyfikowana wersja musi zachować licencję GNU GPL v3, aby nadal szanować wolność oprogramowania (jest to zasadnicza zasada copyleft). Więcej informacji znajdziesz, klikając powyższy link do licencji.",
+    "credits_title": "Autorzy"
+  },
+  "resource_types": {
+    "levels": "Poziomy",
+    "bgm": "Muzyka",
+    "sfx": "Efekty dźwiękowe",
+    "screens": "Ekrany",
+    "cutscenes": "Przerywniki filmowe",
+    "dialogues": "Dialogi"
+  },
+  "resource_groups": {
+    "bgm": {
+      "levels": "Poziomy",
+      "others": "Inna muzyka"
+    },
+    "cutscenes": {
+      "intro": "Wprowadzenie",
+      "movie_bits": "Fragmenty z filmu"
+    },
+    "screens": {
+      "misc": "Różne ekrany",
+      "levels_loading": "Ładowanie poziomów"
+    }
+  },
+  "resource_item": {
+    "levels": "Poziom",
+    "screens": "Ekran",
+    "bgm": "Muzyka",
+    "cutscenes": "Przerywnik filmowy"
+  },
+  "screens": {
+    "misc": {
+      "intro_choose_resolution": "Uruchomienie gry - Wybór rozdzielczości",
+      "bonus_movie_awarded": "Film bonusowy odblokowany",
+      "boss_defeated": "Boss pokonany",
+      "congrats_50tokens": "Zdobyto 50 żetonów",
+      "game_won": "Gra ukończona",
+      "loading": "Ładowanie"
+    }
+  },
+  "bgm": {
+    "others": {
+      "credits": "Napisy końcowe",
+      "level_complete": "Poziom ukończony",
+      "miniboss": "Mini-boss",
+      "race": "Wyścig",
+      "gameover": "Koniec gry",
+      "titlescreen": "Ekran tytułowy",
+      "menus": "Menu"
+    }
+  },
+  "cutscenes": {
+    "intro": {
+      "logo_activision": "Logo Activision",
+      "logo_disney_interactive": "Logo Disney Interactive",
+      "travellers_tales": "Logo Travellers Tales",
+      "pixar_aliens_ts2": "Pierwszy zwiastun (Pixar, obcy, Toy Story 2)"
+    },
+    "movie_bits": {
+      "al_stealing_woody": "Poziom 1 - Al kradnie Chudego",
+      "toy_gang_leaves_house": "Poziom 2 - Paczka zabawek opuszcza dom",
+      "rex_playing_game": "Poziom 3 (Bonus) - Rex gra w grę",
+      "toy_gang_across_street_night": "Poziom 4 - Paczka zabawek przechodzi przez ulicę w nocy",
+      "woody_meets_jesse": "Poziom 5 - Chudy poznaje Jessie",
+      "road_accident": "Poziom 6 (Bonus) - Wypadek drogowy",
+      "toy_gang_enters_atb": "Poziom 7 - Paczka zabawek wchodzi do zabawkowej stodoły Ala",
+      "buzz_meets_buzz": "Poziom 8 - Buzz spotyka Buzza",
+      "buzz_leaves_atb_zurg": "Poziom 9 (Bonus) - Buzz opuszcza zabawkową stodołę (Zurg)",
+      "toy_gang_climb_elevator": "Poziom 10 - Paczka zabawek wchodzi do windy",
+      "woody_playing_with_jesse": "Poziom 11 - Chudy bawi się z Jessie",
+      "zurg_confronts_buzz": "Poziom 12 - Zurg mierzy się z Buzzem",
+      "buzz_drives_car": "Poziom 12 (Bonus) - Buzz prowadzi samochód",
+      "toy_gang_enters_airport": "Poziom 13 - Paczka zabawek wchodzi na lotnisko",
+      "saving_jesse": "Poziom 14 - Ratowanie Jessie",
+      "stinky_pete_defeated": "Poziom 15 (Bonus 1) - Pete Śmierdziel zostaje pokonany",
+      "jumping_off_plane": "Poziom 15 (Bonus 2) - Skok z samolotu",
+      "happy_ending": "Finałowy przerywnik filmowy"
+    }
+  }
+}

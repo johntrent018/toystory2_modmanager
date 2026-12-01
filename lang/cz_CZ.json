@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "Čeština"
+    },
+    "app_data": {
+        "title": "Správce modů – Toy Story 2 PC",
+        "tabs": {
+            "mod_list": "Seznam modů",
+            "create_mod": "Vytvořit mod",
+            "settings": "Nastavení",
+            "help": "Nápověda",
+            "about": "O aplikaci"
+        }
+    },
+    "common": {
+        "error": "Chyba",
+        "success": "Úspěch",
+        "browse": "Procházet…"
+    },
+    "mod_list": {
+        "refresh": "Obnovit seznam",
+        "empty": "Nebyly nalezeny žádné mody.\nVytvořte nový, importujte archiv .zip nebo jej přetáhněte do složky „mods“ a poté klikněte на ↻.",
+        "select_prompt": "Vyberte mod ze seznamu vlevo.",
+        "by_author": "od {author}",
+        "enable": "Aktivovat",
+        "disable": "Deaktivovat",
+        "game_path_required": "Pro aktivaci nebo deaktivaci modu nejprve zadejte instalační složku hry na kartě „Nastavení“.",
+        "description": "Popis",
+        "no_description": "Bez popisu.",
+        "gallery": "Galerie",
+        "no_images": "Žádné obrázky.",
+        "conflict": {
+            "title": "Konflikt mezi mody",
+            "intro": "Pozor: pro aktivaci „{name}“ musíte nejprve deaktivovat následující aktivní mod(y), protože mění některé z jeho prostředků:",
+            "entry": "• {name} ({author})\n   Dotčené prostředky: {resources}",
+            "question": "Chcete aktivní mod(y) zcela deaktivovat?"
+        },
+        "import": "Importovat mod",
+        "import_dialog": "Vyberte jeden nebo více archivů .zip s mody k importu",
+        "zip_files": "Archivy zip",
+        "export": "Exportovat",
+        "export_dialog": "Exportovat mod",
+        "exported": "Mod exportován: {path}",
+        "edit": "Upravit mod",
+        "delete": "Smazat mod",
+        "delete_title": "Smazat mod",
+        "delete_confirm": "Opravdu chcete smazat mod „{name}“ ({author})?\n\nJeho archiv .zip bude trvale smazán.",
+        "delete_confirm_active": "Tento mod je aktivní: nejprve bude deaktivován (budou obnoveny původní soubory).",
+        "version": "Verze {version}",
+        "warning": "Varování autora",
+        "drag_handle": "Přetažením změňte pořadí",
+        "import_report": {
+            "title": "Výsledek importu",
+            "success_header": "Importované mody ({count}):",
+            "success_entry": "• {name}",
+            "failure_header": "Chyby ({count}):",
+            "failure_entry": "• {file}: {reason}"
+        },
+        "search": "Hledat:",
+        "no_results": "Hledání neodpovídá žádný mod.",
+        "affected_resources": "Dotčené prostředky",
+        "search_help": "Vyhledávání podle názvu. Tipy: „by:autor“ filtruje podle autora, „version:1.2“ podle verze."
+    },
+    "create_mod": {
+        "info": "Informace",
+        "name": "Název modu *",
+        "author": "Autor *",
+        "description": "Popis",
+        "col_file": "Soubor",
+        "remove": "Odebrat výběr",
+        "images": "Obrázky (volitelné)",
+        "add_images": "Přidat obrázky…",
+        "required_hint": "* povinná pole",
+        "create_button": "Vytvořit mod",
+        "created": "Mod „{name}“ byl vytvořen.",
+        "dialog_images": "Vybrat obrázky",
+        "image_files": "Obrázky",
+        "all_files": "Všechny soubory",
+        "version": "Verze",
+        "save_button": "Uložit změny",
+        "cancel_edit": "Zrušit úpravy",
+        "editing_banner": "Úprava modu „{name}“",
+        "saved": "Změny modu „{name}“ byly uloženy.",
+        "language": "Jazyk obsahu",
+        "leave_title": "Opustit kartu?",
+        "leave_edit": "Pozor, právě upravujete mod „{name}“. Pokud tuto kartu opustíte, neuložené změny budou ztraceny.\n\nOpravdu chcete odejít?",
+        "leave_create": "Pozor, zadané informace pro tento nový mod budou ztraceny, pokud tuto kartu opustíte.\n\nOpravdu chcete odejít?",
+        "conflict_intro": "Pozor, prostředky modu „{name}“ jsou také měněny následujícími aktivními mody. Pro uložení a použití změn musí být nejprve deaktivovány:",
+        "logo": "Ikona modu (volitelné)",
+        "logo_choose": "Vybrat ikonu…",
+        "logo_remove": "Odebrat ikonu",
+        "logo_dialog": "Vybrat obrázek ikony",
+        "images_hint": "Přetažením obrázku změníte jeho pořadí (nebo jej vyberte a použijte šipky).",
+        "move_up": "Posunout nahoru",
+        "move_down": "Posunout dolů",
+        "no_images_yet": "Zatím nebyly přidány žádné obrázky.",
+        "resources": "Změněné prostředky *",
+        "coming_soon": "Již brzy.",
+        "warning": "Varování",
+        "choose_file": "Vybrat soubor…",
+        "row_hint": "Dvojitým kliknutím na řádek vyberte jiný soubor. Pouze jeden soubor na položku.",
+        "nothing_added_yet": "Zatím nebylo nic přidáno.",
+        "no_item_left": "(vše již bylo přidáno)",
+        "remove_item": "Odebrat tuto položku",
+        "dialog_file": "Vybrat změněný soubor",
+        "dialog_change_file": "Vybrat jiný soubor",
+        "files_of_type": "Soubory {type}"
+    },
+    "settings": {
+        "game_path": {
+            "title": "Instalační složka hry",
+            "help": "Zadejte instalační složku hry Toy Story 2: tu, která přímo obsahuje složku „data“. Je nutná pro aktivaci nebo deaktivaci modů (ne pro jejich vytváření).",
+            "dialog_title": "Vybrat instalační složku hry",
+            "status_valid": "✔ Platná složka: mody lze aktivovat a deaktivovat.",
+            "status_invalid": "✘ Nebyla zadána platná složka: mody nelze aktivovat ani deaktivovat.",
+            "invalid_selection": "Tato složka neobsahuje podsložku „data“. Vyberte instalační složku hry (tu, která obsahuje „data“)."
+        },
+        "language": {
+            "title": "Preferovaný jazyk",
+            "help": "Jazyk rozhraní (použije se okamžitě). Je to také výchozí jazyk modů, které vytvoříte. Překlady názvu, popisu a varování můžete později přidat na kartě „Vytvořit mod“. Mod, který neexistuje ve vašem jazyce, se zobrazí v angličtině, pokud ji obsahuje, jinak ve svém vlastním výchozím jazyce."
+        }
+    },
+    "image_viewer": {
+        "title": "Obrázek {current} / {total}",
+        "load_failed": "Tento obrázek nelze zobrazit."
+    },
+    "errors": {
+        "author_required": "Autor modu je povinný.",
+        "invalid_name": "Název a autor musí obsahovat alespoň jedno písmeno nebo číslici.",
+        "file_not_found": "Soubor nenalezen: {file}",
+        "bad_image": "„{file}“ není podporovaný obrázek (png, jpg, gif, webp).",
+        "duplicate_mod": "Mod s názvem „{name}“ od autora „{author}“ již existuje.",
+        "invalid_mod": "Archiv „{file}“ není platný mod: mod.json je neúplný nebo nekonzistentní.",
+        "read_failed": "Nelze přečíst „{member}“ v archivu „{file} Packs“.",
+        "write_failed": "Nelze zapsat „{path}“: {reason}",
+        "game_path_missing": "Instalační složka hry není zadána nebo již není platná (karta „Nastavení“).",
+        "level_folder_missing": "Složka nebyla ve hře nalezena: {folder}",
+        "vanilla_missing": "Původní soubor „{file}“ nebyl nalezen v mods/_vanilla.",
+        "not_zip": "„{file}“ není platný archiv .zip.",
+        "no_metadata": "Archiv „{file}“ neobsahuje soubor mod.json.",
+        "invalid_json": "Soubor mod.json v „{file}“ je nečitelný (neplatný JSON).",
+        "missing_member": "Neplatný archiv „{file}“: mod.json deklaruje „{member}“, ale tento soubor v archivu chybí.",
+        "bad_image_path": "Neplatný archiv „{file}“: nepovolená cesta k obrázku „{member}“.",
+        "bad_member": "Neplatný archiv „{file}“: „{member}“ není použitelný soubor (složka nebo nadměrná velikost).",
+        "delete_failed": "Nelze smazat „{path}“: {reason}",
+        "default_name_required": "Název modu je povinný v jeho výchozím jazyce ({language}).",
+        "invalid_i18n": "Neplatný archiv „{file}“: soubor překladu „{member}“ je nečitelný.",
+        "invalid_language": "Neplatný archiv „{file}“: nepovolený kód jazyka „{language}“.",
+        "missing_default_language": "Neplatný archiv „{file}“: chybí překladový soubor pro výchozí jazyk „{language}“.",
+        "image_unreadable": "Nelze přečíst obrázek „{file}“.",
+        "game_file_missing": "Soubor „{file}“ nebyl v instalační složce hry nalezen a v mods/_vanilla neexistuje žádná záloha.",
+        "archive_corrupt": "Archiv „{file}“ je poškozen a nelze jej přečíst: {reason}",
+        "wrong_extension": "„{file}“ není soubor typu {extension}.",
+        "no_item_selected": "Nebyla vybrána žádná položka.",
+        "already_added": "Tato položka již soubor má.",
+        "no_resource": "Přidejte alespoň jeden změněný prostředek (s jeho souborem).",
+        "bad_resource_path": "Neplatný archiv „{file}“: prostředek {resource} ukazuje na „{member}“ namísto „{expected}“.",
+        "wrong_content": "„{file}“ nemá očekávaný formát ({extension}).",
+        "file_too_large": "„{file}“ je příliš velký (maximum {max} MB)."
+    },
+    "levels": {
+        "1": "Andyho dům",
+        "2": "Andyho čtvrť",
+        "3": "Bombardování",
+        "4": "Staveniště",
+        "5": "Uličky a stoky",
+        "6": "Klouže to!",
+        "7": "Alův obchod s hračkami",
+        "8": "Alův Vesmírný svět",
+        "9": "Setkání v obchodě s hračkami",
+        "10": "Stoupání výtahem",
+        "11": "Alova půda",
+        "12": "Zlý císař Zurg",
+        "13": "Infiltrace na letišti",
+        "14": "Silniční rodeo",
+        "15": "Závěrečný souboj"
+    },
+    "crop": {
+        "title": "Oříznout ikonu",
+        "help": "Přetažením čtverce vyberte viditelnou oblast a jezdcem upravte její velikost.",
+        "zoom": "Velikost oblasti",
+        "ok": "Potvrdit",
+        "cancel": "Zrušit"
+    },
+    "help": {
+        "info_title": "Informace",
+        "info_1": "Chcete-li vytvořit mod, přejděte na kartu „Vytvořit mod“ a vyplňte alespoň povinné údaje (označené hvězdičkou) v sekci „Informace“. Není povinné doprovázet mod snímky obrazovky toho, jak mod hru ovlivňuje, ale důrazně se to doporučuje. Jakmile je mod vytvořen, zobrazí se v seznamu na levé straně karty „Seznam modů“.",
+        "info_2": "Bez ohledu na váš preferovaný jazyk rozhraní aplikace můžete při vytváření i úpravách modu zadat překlad informací do jiného jazyka. Chcete-li to provést, stačí změnit jazyk v rozbalovacím seznamu s názvem „Jazyk obsahu“ na kartě „Vytvořit mod“. V paměti se pak vytvoří jazykový soubor pro tento mod a pole „Název modu“, „Popis“ a „Varování“ se vyprázdní, abyste mohli zadat informace pro tento nový jazyk. Můžete tak provádět překlady do tolika jazyků, kolik chcete, najednou, aniž byste museli po každém jazyce klikat na tlačítko „Uložit změny“ ve spodní části okna, protože aplikace uchovává vaše dočasné změny v paměti, dokud je nepotvrdíte nebo nezrušíte.",
+        "info_3": "Chcete-li mod aktivovat nebo deaktivovat, můžete kliknout na tlačítko v pravém horním rohu karty „Seznam modů“, kde se zobrazuje prezentace modu. Můžete také dvakrát kliknout na mod v seznamu vlevo. Když je mod aktivován, kontrolka vedle jeho názvu se změní z červené na zelenou.",
+        "info_4": "Chcete-li mod upravit, klikněte na ikonu tužky vedle jeho názvu v seznamu na levé straně karty „Seznam modů“. Poté budete přesměrováni zpět na obrazovku „Vytvořit mod“, ale tentokrát v režimu úprav, jak ukazuje modrá zpráva napsaná v horní části karty. Můžete provádět přesně stejné akce jako při vytváření modu.",
+        "info_5": "Chcete-li mod smazat, klikněte na ikonu odpadkového koše vedle tužky. Vyskakovací okno vás pak požádá o potvrzení. Neexistuje žádná skrytá záloha smazaných modů, takže si buďte jisti, že mod opravdu chcete smazat.",
+        "faq_title": "Často kladené otázky",
+        "q1": "Nahrazuje tato aplikace ToyTwoToolbox?",
+        "a1": "Ne a to není jejím cílem. ToyTwoToolbox slouží k úpravě obsahu souborů NGN, ať už jde o textury, 3D modely nebo jiná data. Kromě některých herních prostředků, které lze upravovat bez úpravy souborů NGN, musíte stále upravovat NGN soubory prostřednictvím ToyTwoToolbox, abyste je pak mohli nahrát do této aplikace. Časem jsem si však všiml, že u některých upravovaných prostředků bylo potřeba změnit pouze jednu texturu u několika NGN souborů. Proto se aktivně učím zkoumat obsah souboru NGN, abych pro tyto prostředky musel nahrát pouze jednoduchou texturu. Výhledově tak Mod Manager bude umět věci, které ToyTwoToolbox neumí, a bude jej moci nahradit při některých základních úlohách úpravy souborů NGN, ale ToyTwoToolbox zůstává vhodnější pro práci na úpravách složitějších dat.",
+        "q2": "Fungují mody vytvořené z této aplikace s komunitou upravenou verzí souboru toy2.exe?",
+        "a2": "Pro připomenutí, pod pojmem „upravená“ mám na mysli soubor toy2.exe, který byl pozměněn tak, aby se odstranil limit nízkého rozlišení textur. V současné době, pokud máte upravený toy2.exe, není to žádný problém, protože Mod Manager provádí pouze nahrazování souborů NGN, pokud jde o textury. Mod Manager je však v současné době vybavován správcem konfliktů, který bude pracovat s texturami, takže bude samozřejmě muset automaticky detekovat, zda je modifikovaná textura texturou ve vysokém rozlišení určenou pro upravené soubory toy2.exe. Pokud ano, bude nutné ověřit, zda má hráč k dispozici upravenou verzi hry, aby mohl dané mody nainstalovat. Toto ověření proběhne automaticky, aniž by hráč musel provádět jakoukoli ruční akci.",
+        "q3": "Je možné stahovat mody ze vzdáleného přidruženého serveru?",
+        "a3": "V současné době ne a nemyslím si, že je to v tuto chvíli reálné, navíc je to nákladné z hlediska vývoje. Bude nutné se spokojit s vlastním vytvářením komprimovaných modů ve formátu .zip prostřednictvím aplikace a jejich ručním importem a exportem. Myšlenka „Marketplace“ s mody však zůstává zajímavá pro ještě větší rozšíření modů mezi širokou veřejnost.",
+        "q4": "Jsem povinen překládat svůj mod do ostatních jazyků aplikace?",
+        "a4": "Nic vás k tomu nenutí, ale je to malé úsilí, které obohacuje komunitu fanoušků hry. Pokud nechcete překládat do všech jazyků aplikace, můžete se omezit na překlad do angličtiny, pokud to není váš rodný jazyk. Angličtina je výchozím jazykem aplikace, takže pokud je mod dostupný v angličtině, ale ne v jazyce, který jste zvolili v nastavení, zobrazí se tento mod ve výchozím nastavení v angličtině. Pokud máte potíže s překladem do nějakého jazyka, mohu vám jen doporučit vynikající online překladač DeepL (deepl.com).",
+        "q5": "Narazil jsem na problém s aplikací, jak ho nahlásit?",
+        "a5": "Můžete přímo otevřít ticket na Github stránce aplikace nebo mi poslat zprávu na Discord serveru komunity. Odkazy jsou k dispozici na kartě „O aplikaci“."
+    },
+    "about": {
+        "version": "Verze {version}",
+        "developed_by": "Aplikaci vyvinul {author} ({handle}).",
+        "thanks": "Zvláštní poděkování komunitě Toy Story 2 na {discord}.",
+        "discord": "Discord",
+        "license_title": "Licence",
+        "license_name": "GNU General Public License v3",
+        "license_url": "gnu.org",
+        "license_note": "Poznámka: Tato licence se vztahuje pouze na zdrojový kód této aplikace, nikoli na samotné soubory modů ani na původní soubory hry Toy Story 2. Jakoukoli upravenou verzi této aplikace (jinými slovy její zdrojový kód) můžete svobodně distribuovat bez ohledu na její komerční využití, ale pokud tak učiníte, vaše upravená verze musí sama zachovat licenci GNU GPL v3, aby byly nadále respektovány softwarové svobody (to je základní princip copyleftu). Více informací naleznete kliknutím na odkaz na licenci výše.",
+        "credits_title": "Autoři"
+    },
+    "resource_types": {
+        "levels": "Úrovně",
+        "bgm": "Hudba",
+        "sfx": "Zvukové efekty",
+        "screens": "Obrazovky",
+        "cutscenes": "Filmové scény",
+        "dialogues": "Dialogy"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Úrovně",
+            "others": "Ostatní hudba"
+        },
+        "cutscenes": {
+            "intro": "Úvod",
+            "movie_bits": "Ukázky z filmu"
+        },
+        "screens": {
+            "misc": "Různé obrazovky",
+            "levels_loading": "Načítání úrovní"
+        }
+    },
+    "resource_item": {
+        "levels": "Úroveň",
+        "screens": "Obrazovka",
+        "bgm": "Hudba",
+        "cutscenes": "Filmová scéna"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "Spuštění hry - Výběr rozlišení",
+            "bonus_movie_awarded": "Bonusový film odemčen",
+            "boss_defeated": "Boss poražen",
+            "congrats_50tokens": "Získáno 50 žetonů",
+            "game_won": "Hra dokončena",
+            "loading": "Načítání"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "Titulky",
+            "level_complete": "Úroveň dokončena",
+            "miniboss": "Mini-boss",
+            "race": "Závod",
+            "gameover": "Konec hry",
+            "titlescreen": "Titulní obrazovka",
+            "menus": "Nabídky"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Logo Activision",
+            "logo_disney_interactive": "Logo Disney Interactive",
+            "travellers_tales": "Logo Travellers Tales",
+            "pixar_aliens_ts2": "První trailer (Pixar, mimozemšťané, Toy Story 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "Úroveň 1 - Al krade Woodyho",
+            "toy_gang_leaves_house": "Úroveň 2 - Banda hraček opouští dům",
+            "rex_playing_game": "Úroveň 3 (Bonus) - Rex hraje hru",
+            "toy_gang_across_street_night": "Úroveň 4 - Banda hraček přechází ulici v noci",
+            "woody_meets_jesse": "Úroveň 5 - Woody potkává Jessie",
+            "road_accident": "Úroveň 6 (Bonus) - Dopravní nehoda",
+            "toy_gang_enters_atb": "Úroveň 7 - Banda hraček vchází do Alva obchodu s hračkami",
+            "buzz_meets_buzz": "Úroveň 8 - Buzz potkává Buzze",
+            "buzz_leaves_atb_zurg": "Úroveň 9 (Bonus) - Buzz opouští obchod s hračkami (Zurg)",
+            "toy_gang_climb_elevator": "Úroveň 10 - Banda hraček stoupá ve výtahu",
+            "woody_playing_with_jesse": "Úroveň 11 - Woody si hraje s Jessie",
+            "zurg_confronts_buzz": "Úroveň 12 - Zurg čelí Buzzovi",
+            "buzz_drives_car": "Úroveň 12 (Bonus) - Buzz řídí auto",
+            "toy_gang_enters_airport": "Úroveň 13 - Banda hraček vchází na letiště",
+            "saving_jesse": "Úroveň 14 - Záchrana Jessie",
+            "stinky_pete_defeated": "Úroveň 15 (Bonus 1) - Zlatokop je poražen",
+            "jumping_off_plane": "Úroveň 15 (Bonus 2) - Výskok z letadla",
+            "happy_ending": "Závěrečná filmová scéna"
+        }
+    }
+}

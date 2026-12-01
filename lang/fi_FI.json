@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "Suomi"
+    },
+    "app_data": {
+        "title": "Modien hallintaohjelma – Toy Story 2 PC",
+        "tabs": {
+            "mod_list": "Modiluettelo",
+            "create_mod": "Luo modi",
+            "settings": "Asetukset",
+            "help": "Ohje",
+            "about": "Tietoa"
+        }
+    },
+    "common": {
+        "error": "Virhe",
+        "success": "Onnistui",
+        "browse": "Selaa…"
+    },
+    "mod_list": {
+        "refresh": "Päivitä luettelo",
+        "empty": "Modeja ei löytynyt.\nLuo uusi, tuo .zip-arkisto tai pudota se « mods »-kansioon ja napsauta sitten ↻.",
+        "select_prompt": "Valitse modi vasemmasta luettelosta.",
+        "by_author": "tekijältä {author}",
+        "enable": "Ota käyttöön",
+        "disable": "Poista käytöstä",
+        "game_path_required": "Määritä ensin pelin asennuskansio « Asetukset »-välilehdellä, jotta voit ottaa modin käyttöön tai poistaa sen käytöstä.",
+        "description": "Kuvaus",
+        "no_description": "Ei kuvausta.",
+        "gallery": "Galleria",
+        "no_images": "Ei kuvia.",
+        "conflict": {
+            "title": "Modien välinen ristiriita",
+            "intro": "Huomio: ottaaksesi modin « {name} » käyttöön, sinun on ensin poistettava käytöstä seuraavat aktiiviset modit, koska ne muuttavat myös joitain sen resursseja:",
+            "entry": "• {name} ({author})\n   Kyseiset resurssit: {resources}",
+            "question": "Haluatko poistaa aktiiviset modit kokonaan käytöstä?"
+        },
+        "import": "Tuo modi",
+        "import_dialog": "Valitse yksi tai useampi tuotava modien .zip-arkisto",
+        "zip_files": "Zip-arkistot",
+        "export": "Vie",
+        "export_dialog": "Vie modi",
+        "exported": "Modi viety: {path}",
+        "edit": "Muokkaa modia",
+        "delete": "Poista modi",
+        "delete_title": "Poista modi",
+        "delete_confirm": "Haluatko varmasti poistaa modin « {name} » ({author})?\n\nSen .zip-arkisto poistetaan pysyvästi.",
+        "delete_confirm_active": "Tämä modi on aktiivinen: se poistetaan ensin käytöstä (alkuperäiset tiedostot palautetaan).",
+        "version": "Versio {version}",
+        "warning": "Tekijän varoitus",
+        "drag_handle": "Järjestä uudelleen vetämällä",
+        "import_report": {
+            "title": "Tuonnin tulos",
+            "success_header": "Tuodut modit ({count}):",
+            "success_entry": "• {name}",
+            "failure_header": "Epäonnistuneet ({count}):",
+            "failure_entry": "• {file}: {reason}"
+        },
+        "search": "Haku:",
+        "no_results": "Mikään modi ei vastaa hakua.",
+        "affected_resources": "Kyseiset resurssit",
+        "search_help": "Haku nimen mukaan. Vinkkejä: « by:tekijä » suodattaa tekijän mukaan, « version:1.2 » version mukaan."
+    },
+    "create_mod": {
+        "info": "Tiedot",
+        "name": "Modin nimi *",
+        "author": "Tekijä *",
+        "description": "Kuvaus",
+        "col_file": "Tiedosto",
+        "remove": "Poista valinta",
+        "images": "Kuvat (valinnainen)",
+        "add_images": "Lisää kuvia…",
+        "required_hint": "* pakolliset kentät",
+        "create_button": "Luo modi",
+        "created": "Modi « {name} » on luotu.",
+        "dialog_images": "Valitse kuvat",
+        "image_files": "Kuvat",
+        "all_files": "Kaikki tiedostot",
+        "version": "Versio",
+        "save_button": "Tallenna muutokset",
+        "cancel_edit": "Peruuta muokkaus",
+        "editing_banner": "Muokataan modia « {name} »",
+        "saved": "Modin « {name} » muutokset on tallennettu.",
+        "language": "Sisällön kieli",
+        "leave_title": "Poistutaanko välilehdeltä?",
+        "leave_edit": "Huomio: olet muokkaamassa modia « {name} ». Jos poistut tästä välilehdestä, tallentamattomat muutokset menetetään.\n\nHaluatko varmasti poistua?",
+        "leave_create": "Huomio: tälle uudelle modille syötetyt tiedot menetetään, jos poistut tästä välilehdestä.\n\nHaluatko varmasti poistua?",
+        "conflict_intro": "Huomio: modin « {name} » resursseja muuttavat myös seuraavat aktiiviset modit. Muutosten tallentamiseksi ja käyttöön ottamiseksi ne on ensin poistettava käytöstä:",
+        "logo": "Modin kuvake (valinnainen)",
+        "logo_choose": "Valitse kuvake…",
+        "logo_remove": "Poista kuvake",
+        "logo_dialog": "Valitse kuvakkeen kuva",
+        "images_hint": "Muuta kuvan järjestystä vetämällä sitä (tai valitse se ja käytä nuolia).",
+        "move_up": "Siirrä ylös",
+        "move_down": "Siirrä alas",
+        "no_images_yet": "Kuvia ei ole vielä lisätty.",
+        "resources": "Muutetut resurssit *",
+        "coming_soon": "Tulossa pian.",
+        "warning": "Varoitus",
+        "choose_file": "Valitse tiedosto…",
+        "row_hint": "Kaksoisnapsauta riviä valitaksesi toisen tiedoston. Vain yksi tiedosto kohdetta kohti.",
+        "nothing_added_yet": "Mitään ei ole vielä lisätty.",
+        "no_item_left": "(kaikki on jo lisätty)",
+        "remove_item": "Poista tämä kohde",
+        "dialog_file": "Valitse muutettu tiedosto",
+        "dialog_change_file": "Valitse toinen tiedosto",
+        "files_of_type": "{type}-tiedostot"
+    },
+    "settings": {
+        "game_path": {
+            "title": "Pelin asennuskansio",
+            "help": "Määritä Toy Story 2 -pelin asennuskansio: se, joka sisältää suoraan « data »-kansion. Tätä tarvitaan modien käyttöönottamiseksi tai käytöstä poistamiseksi (ei niiden luomiseen).",
+            "dialog_title": "Valitse pelin asennuskansio",
+            "status_valid": "✔ Kelvollinen kansio: modeja voidaan ottaa käyttöön ja poistaa käytöstä.",
+            "status_invalid": "✘ Kelvollista kansiota ei ole määritetty: modeja ei voida ottaa käyttöön eikä poistaa käytöstä.",
+            "invalid_selection": "Tämä kansio ei sisällä « data »-alikansiota. Valitse pelin asennuskansio (se, joka sisältää « data »-kansion)."
+        },
+        "language": {
+            "title": "Ensisijainen kieli",
+            "help": "Käyttöliittymän kieli (otetaan käyttöön välittömästi). Tämä on myös luomiesi modien oletuskieli. Voit myöhemmin lisätä nimen, kuvauksen ja varoituksen käännöksiä « Luo modi » -välilehdeltä. Modi, jota ei ole saatavilla omalla kielelläsi, näytetään englanniksi, jos se sisältää sen, muussa tapauksessa omalla oletuskielellään."
+        }
+    },
+    "image_viewer": {
+        "title": "Kuva {current} / {total}",
+        "load_failed": "Tätä kuvaa ei voida näyttää."
+    },
+    "errors": {
+        "author_required": "Modin tekijä on pakollinen.",
+        "invalid_name": "Nimen ja tekijän on sisällettävä vähintään yksi kirjain tai numero.",
+        "file_not_found": "Tiedostoa ei löydy: {file}",
+        "bad_image": "« {file} » ei ole tuettu kuva (png, jpg, gif, webp).",
+        "duplicate_mod": "Modi nimeltään « {name} » tekijältä « {author} » on jo olemassa.",
+        "invalid_mod": "Arkisto « {file} » ei ole kelvollinen modi: mod.json on puutteellinen tai ristiriitainen.",
+        "read_failed": "Kohdetta « {member} » ei voida lukea arkistosta « {file} ».",
+        "write_failed": "Kohteeseen « {path} » ei voida kirjoittaa: {reason}",
+        "game_path_missing": "Pelin asennuskansiota ei ole määritetty tai se ei ole enää kelvollinen (« Asetukset »-välilehti).",
+        "level_folder_missing": "Kansiota ei löydy pelistä: {folder}",
+        "vanilla_missing": "Alkuperäistä tiedostoa « {file} » ei löydy kansiosta mods/_vanilla.",
+        "not_zip": "« {file} » ei ole kelvollinen .zip-arkisto.",
+        "no_metadata": "Arkisto « {file} » ei sisällä mod.json-tiedostoa.",
+        "invalid_json": "Tiedosto mod.json kohteessa « {file} » on lukukelvoton (virheellinen JSON).",
+        "missing_member": "Virheellinen arkisto « {file} »: mod.json ilmoittaa kohteen « {member} », mutta tämä tiedosto puuttuu arkistosta.",
+        "bad_image_path": "Virheellinen arkisto « {file} »: luvaton kuvan polku « {member} ».",
+        "bad_member": "Virheellinen arkisto « {file} »: « {member} » ei ole käyttökelpoinen tiedosto (kansio tai liian suuri koko).",
+        "delete_failed": "Kohdetta « {path} » ei voida poistaa: {reason}",
+        "default_name_required": "Modin nimi on pakollinen sen oletuskielellä ({language}).",
+        "invalid_i18n": "Virheellinen arkisto « {file} »: käännöstiedosto « {member} » on lukukelvoton.",
+        "invalid_language": "Virheellinen arkisto « {file} »: luvaton kielikoodi « {language} ».",
+        "missing_default_language": "Virheellinen arkisto « {file} »: oletuskielen käännöstiedosto « {language} » puuttuu.",
+        "image_unreadable": "Kuvaa « {file} » ei voida lukea.",
+        "game_file_missing": "Tiedostoa « {file} » ei löydy pelikansiosta eikä varmuuskopiota ole kansiossa mods/_vanilla.",
+        "archive_corrupt": "Arkisto « {file} » on vioittunut eikä sitä voida lukea: {reason}",
+        "wrong_extension": "« {file} » ei ole {extension}-tiedosto.",
+        "no_item_selected": "Mitään kohdetta ei ole valittu.",
+        "already_added": "Tällä kohteella on jo tiedosto.",
+        "no_resource": "Lisää vähintään yksi muutettu resurssi (tiedostoineen).",
+        "bad_resource_path": "Virheellinen arkisto « {file} »: resurssi {resource} viittaa kohteeseen « {member} » kohteen « {expected} » sijaan.",
+        "wrong_content": "« {file} » ei ole odotetussa muodossa ({extension}).",
+        "file_too_large": "« {file} » on liian suuri (enintään {max} Mt)."
+    },
+    "levels": {
+        "1": "Andyn talo",
+        "2": "Andyn naapurusto",
+        "3": "Pommitus",
+        "4": "Rakennustyömaa",
+        "5": "Kujat ja rännit",
+        "6": "Onpa liukasta!",
+        "7": "Alin lelulatoliiteri",
+        "8": "Alin Avaruusmaa",
+        "9": "Tapaaminen lelulatoliiterissä",
+        "10": "Hissillä ylös",
+        "11": "Alin ullakko",
+        "12": "Ilkeä keisari Zurg",
+        "13": "Soluttautuminen lentokentälle",
+        "14": "Tienvarsirodeo",
+        "15": "Lopputaistelu"
+    },
+    "crop": {
+        "title": "Rajaa kuvake",
+        "help": "Valitse näkyvä alue vetämällä neliötä ja säädä sen kokoa liukusäätimellä.",
+        "zoom": "Alueen koko",
+        "ok": "Vahvista",
+        "cancel": "Peruuta"
+    },
+    "help": {
+        "info_title": "Information",
+        "info_1": "Luodaksesi modin, siirry \"Luo modi\" -välilehdelle ja täytä vähintään pakolliset tiedot (merkitty tähdellä) \"Tiedot\"-osiossa. Modin mukana ei ole pakollista toimittaa kuvakaappauksia siitä, miten se vaikuttaa peliin, mutta se on erittäin suositeltavaa. Kun modi on luotu, se ilmestyy vasemmanpuoleiseen luetteloon \"Modiluettelo\"-välilehdellä.",
+        "info_2": "Riippumatta siitä, mikä on ensisijainen kielesi sovelluksen käyttöliittymälle, voit modia luodessasi tai muokatessasi syöttää tietojen käännöksen toiselle kielelle. Vaihda tätä varten vain kieli \"Sisällön kieli\" -pudotusvalikosta \"Luo modi\" -välilehdellä. Tämän jälkeen muistiin luodaan kielitiedosto tälle modille, ja kentät \"Modin nimi\", \"Kuvaus\" ja \"Varoitus\" tyhjennetään, jotta voit syöttää tiedot tälle uudelle kielelle. Voit näin tehdä käännöksiä niin monelle kielelle kuin haluat yhdellä kertaa ilman, että sinun tarvitsee napsauttaa ikkunan alareunassa olevaa \"Tallenna muutokset\" -painiketta jokaisen kielen jälkeen, sillä sovellus säilyttää väliaikaiset muutokset muistissa, kunnes vahvistat tai peruutat ne.",
+        "info_3": "Ottaaksesi modin käyttöön tai poistaaksesi sen käytöstä, voit napsauttaa painiketta \"Modiluettelo\"-välilehden oikeassa yläkulmassa, jossa modin esittely näkyy. Voit myös kaksoisnapsauttaa modia vasemmalla olevassa luettelossa. Kun modi otetaan käyttöön, sen nimen vieressä oleva merkkivalo muuttuu punaisesta vihreäksi.",
+        "info_4": "Muokataksesi modia, napsauta sen nimen vieressä olevaa kynäkuvaketta \"Modiluettelo\"-välilehden vasemmassa luettelossa. Sinut ohjataan tällöin takaisin \"Luo modi\" -näyttöön, mutta tällä kertaa muokkaustilassa, kuten välilehden yläreunassa oleva sininen viesti osoittaa. Voit suorittaa täsmälleen samat toiminnot kuin modia luotaessa.",
+        "info_5": "Poistaaksesi modin, napsauta kynän vieressä olevaa roskakorikuvaketta. Pop-up-ikkuna pyytää tällöin vahvistusta. Poistetuista modeista ei ole piilotettua varmuuskopiota, joten varmista, että haluat varmasti poistaa modin.",
+        "faq_title": "Usein Kysytyt Kysymykset",
+        "q1": "Korvaako tämä sovellus ToyTwoToolboxin?",
+        "a1": "Ei, eikä se ole tarkoitus. ToyTwoToolboxia käytetään NGN-tiedostojen sisällön muokkaamiseen, olipa kyseessä sitten tekstuurit, 3D-mallit tai muut tiedot. Lukuun ottamatta tiettyjä peliresursseja, joita voidaan muokata ilman NGN-tiedostojen muuttamista, NGN-tiedostoja on silti muokattava ToyTwoToolboxin kautta, jotta ne voidaan sen jälkeen ladata tähän sovellukseen. Olen kuitenkin ajan mittaan huomannut, että joissakin muokattavissa resurseissa oli vain yksi tekstuuri vaihdettavana useissa NGN-tiedostoissa. Siksi opettelen aktiivisesti, miten NGN-tiedoston sisältöä tutkitaan, jotta näiden resurssien kohdalla tarvitsisi ladata vain yksinkertainen tekstuuri. Pitkällä aikavälillä Mod Manager pystyy siis tekemään asioita, joita ToyTwoToolbox ei tee, ja voi korvata ToyTwoToolboxin tietyissä NGN-tiedostojen perusmuokkaustehtävissä, mutta jälkimmäinen soveltuu paremmin monimutkaisempien tietojen muokkaamiseen.",
+        "q2": "Toimivatko tällä sovelluksella luodut modit yhteisön muokkaaman, rajoittamattoman toy2.exe-tiedoston version kanssa?",
+        "a2": "Muistutuksena, \"rajoittamattomalla\" tarkoitan toy2.exe-tiedostoa, jota on muutettu tekstuurien alhaisen resoluution rajoituksen poistamiseksi. Tällä hetkellä, jos sinulla on \"rajoittamaton\" toy2.exe, ei ole mitään hätää, sillä Mod Manager tekee vain NGN-tiedostojen korvaamisen tekstuurien osalta. Mod Manageriin ollaan kuitenkin parhaillaan asennuksessa ristiriitojen hallintaa, joka toimii tekstuurien parissa, joten sen on tietysti tunnistettava automaattisesti, onko muokattu tekstuuri korkearesoluutioinen tekstuuri, joka on tarkoitettu rajoittamattomille toy2.exe-tiedostoille. Jos on, on tarkistettava, onko pelaajalla käytössään pelin \"rajoittamaton\" versio, jotta hän voi asentaa kyseiset modit. Tämä tarkistus tehdään automaattisesti ilman, että pelaajan tarvitsee tehdä mitään manuaalisesti.",
+        "q3": "Onko modeja mahdollista ladata yhdistetyltä etäpalvelimelta?",
+        "a3": "Ei tällä hetkellä, enkä usko, että se on tällä hetkellä tarkoituksenmukaista, sen lisäksi, että se on kehityskustannusten kannalta kallista. On tyydyttävä luomaan itse pakatut .zip-modit sovelluksen kautta sekä tuomaan ja viemään ne manuaalisesti. Idea modien \"Marketplacesta\" on kuitenkin edelleen mielenkiintoinen, jotta modien käyttöönottoa voitaisiin laajentaa entisestään suuren yleisön keskuudessa.",
+        "q4": "Onko minun pakko kääntää modini sovelluksen muille kielille?",
+        "a4": "Mikään ei pakota sinua siihen, mutta se on pieni vaiva, joka auttaa rikastuttamaan pelin faniyhteisöä. Jos et halua kääntää sovelluksen kaikille kielille, voit rajoittua kääntämään englanniksi, jos se ei ole äidinkielesi. Englanti on sovelluksen oletuskieli, joten jos modi on saatavilla englanniksi, mutta ei kielellä, jonka olet valinnut asetuksista, tämä modi näytetään oletusarvoisesti englanniksi. Jos sinulla on vaikeuksia kääntää jollekin kielelle, voin vain suositella erinomaista DeepL-verkkokääntäjää (deepl.com).",
+        "q5": "Kohtaat ongelman sovelluksen kanssa, miten siitä ilmoitetaan?",
+        "a5": "Voit avata tiketin suoraan sovelluksen Github-sivulla tai lähettää minulle viestin yhteisön Discord-palvelimella. Linkit löytyvät \"Tietoa\"-välilehdeltä."
+    },
+    "about": {
+        "version": "Versio {version}",
+        "developed_by": "Sovelluksen on kehittänyt {author} ({handle}).",
+        "thanks": "Erityiskiitokset Toy Story 2 -yhteisölle alustalla {discord}.",
+        "discord": "Discord",
+        "license_title": "Lisenssi",
+        "license_name": "GNU GPL v3 -yleinen julkinen lisenssi",
+        "license_url": "gnu.org",
+        "license_note": "Huomautus: tämä lisenssi koskee vain tämän sovelluksen lähdekoodia, ei itse moditiedostoja eikä alkuperäisen Toy Story 2 -pelin tiedostoja. Voit vapaasti levittää mitä tahansa tämän sovelluksen muokattua versiota (toisin sanoen sen lähdekoodia) riippumatta sen kaupallisesta käytöstä, mutta jos teet niin, muokatun versiosi on itsessään säilytettävä GNU GPL v3 -lisenssi, jotta tietoteknisiä vapauksia kunnioitetaan edelleen (tämä on copyleftin olennainen periaate). Löydät lisätietoja napsauttamalla yllä olevaa lisenssilinkkiä.",
+        "credits_title": "Tekijät"
+    },
+    "resource_types": {
+        "levels": "Tasot",
+        "bgm": "Musiikit",
+        "sfx": "Äänitehosteet",
+        "screens": "Ruudut",
+        "cutscenes": "Välivideot",
+        "dialogues": "Vuoropuhelut"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Tasot",
+            "others": "Muut musiikit"
+        },
+        "cutscenes": {
+            "intro": "Johdanto",
+            "movie_bits": "Katkelmat elokuvasta"
+        },
+        "screens": {
+            "misc": "Sekalaiset ruudut",
+            "levels_loading": "Tasojen lataus"
+        }
+    },
+    "resource_item": {
+        "levels": "Taso",
+        "screens": "Ruutu",
+        "bgm": "Musiikki",
+        "cutscenes": "Välivideo"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "Pelin käynnistys - Resoluution valinta",
+            "bonus_movie_awarded": "Bonuselokuva avattu",
+            "boss_defeated": "Pomo voitettu",
+            "congrats_50tokens": "50 merkkiä saavutettu",
+            "game_won": "Peli läpäisty",
+            "loading": "Lataus"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "Tekijätiedot",
+            "level_complete": "Taso suoritettu",
+            "miniboss": "Minipomo",
+            "race": "Kilpa-ajo",
+            "gameover": "Peli ohi",
+            "titlescreen": "Alkuvalikko",
+            "menus": "Valikot"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activisionin logo",
+            "logo_disney_interactive": "Disney Interactiven logo",
+            "travellers_tales": "Travellers Talesin logo",
+            "pixar_aliens_ts2": "Ensimmäinen traileri (Pixar, muukalaiset, Toy Story 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "Taso 1 - Al varastaa Woodyn",
+            "toy_gang_leaves_house": "Taso 2 - Lelujoukko jättää talon",
+            "rex_playing_game": "Taso 3 (Bonus) - Rex pelaa peliä",
+            "toy_gang_across_street_night": "Taso 4 - Lelujoukko ylittää kadun yöllä",
+            "woody_meets_jesse": "Taso 5 - Woody tapaa Jessien",
+            "road_accident": "Taso 6 (Bonus) - Liikenneonnettomuus",
+            "toy_gang_enters_atb": "Taso 7 - Lelujoukko menee Alin lelulatoliiteriin",
+            "buzz_meets_buzz": "Taso 8 - Buzz tapaa Buzzin",
+            "buzz_leaves_atb_zurg": "Taso 9 (Bonus) - Buzz lähtee lelulatoliiteristä (Zurg)",
+            "toy_gang_climb_elevator": "Taso 10 - Lelujoukko nousee hississä",
+            "woody_playing_with_jesse": "Taso 11 - Woody leikkii Jessien kanssa",
+            "zurg_confronts_buzz": "Taso 12 - Zurg kohtaa Buzzin",
+            "buzz_drives_car": "Taso 12 (Bonus) - Buzz ajaa autoa",
+            "toy_gang_enters_airport": "Taso 13 - Lelujoukko menee lentokentälle",
+            "saving_jesse": "Taso 14 - Pelasta Jessie",
+            "stinky_pete_defeated": "Taso 15 (Bonus 1) - Pahan pojan Pete on voitettu",
+            "jumping_off_plane": "Taso 15 (Bonus 2) - Hyppy koneesta",
+            "happy_ending": "Loppuvideo"
+        }
+    }
+}

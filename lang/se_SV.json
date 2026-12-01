@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "Svenska"
+    },
+    "app_data": {
+        "title": "Mod-hanterare – Toy Story 2 PC",
+        "tabs": {
+            "mod_list": "Mod-lista",
+            "create_mod": "Skapa mod",
+            "settings": "Inställningar",
+            "help": "Hjälp",
+            "about": "Om"
+        }
+    },
+    "common": {
+        "error": "Fel",
+        "success": "Slutförd",
+        "browse": "Bläddra…"
+    },
+    "mod_list": {
+        "refresh": "Uppdatera listan",
+        "empty": "Inga moddar hittades.\nSkapa en ny, importera ett .zip-arkiv, eller släpp det i mappen « mods » och klicka sedan på ↻.",
+        "select_prompt": "Välj en mod från listan till vänster.",
+        "by_author": "av {author}",
+        "enable": "Aktivera",
+        "disable": "Inaktivera",
+        "game_path_required": "Ange först spelets installationsmapp under fliken « Inställningar » för att kunna aktivera eller inaktivera en mod.",
+        "description": "Beskrivning",
+        "no_description": "Ingen beskrivning.",
+        "gallery": "Galleri",
+        "no_images": "Inga bilder.",
+        "conflict": {
+            "title": "Mod-konflikt",
+            "intro": "Observera: För att aktivera « {name} » måste du först inaktivera följande aktiva mod(dar), eftersom de också ändrar vissa av dess resurser:",
+            "entry": "• {name} ({author})\n   Berörda resurser: {resources}",
+            "question": "Vill du inaktivera de aktiva mod(darna) helt?"
+        },
+        "import": "Importera mod",
+        "import_dialog": "Välj ett eller flera .zip-arkiv med moddar att importera",
+        "zip_files": "Zip-arkiv",
+        "export": "Exportera",
+        "export_dialog": "Exportera mod",
+        "exported": "Mod exporterad: {path}",
+        "edit": "Ändra mod",
+        "delete": "Ta bort mod",
+        "delete_title": "Ta bort mod",
+        "delete_confirm": "Vill du verkligen ta bort modden « {name} » ({author})?\n\nDess .zip-arkiv kommer att raderas permanent.",
+        "delete_confirm_active": "Denna mod är aktiv: Den kommer först att inaktiveras (originalfiler återställs).",
+        "version": "Version {version}",
+        "warning": "Författarens varning",
+        "drag_handle": "Dra för att ändra ordning",
+        "import_report": {
+            "title": "Importresultat",
+            "success_header": "Importerade moddar ({count}):",
+            "success_entry": "• {name}",
+            "failure_header": "Misslyckade ({count}):",
+            "failure_entry": "• {file}: {reason}"
+        },
+        "search": "Sök:",
+        "no_results": "Inga moddar matchar sökningen.",
+        "affected_resources": "Berörda resurser",
+        "search_help": "Sök efter namn. Tips: « by:författare » filtrerar på författare, « version:1.2 » på version."
+    },
+    "create_mod": {
+        "info": "Information",
+        "name": "Mod-namn *",
+        "author": "Författare *",
+        "description": "Beskrivning",
+        "col_file": "Fil",
+        "remove": "Ta bort markering",
+        "images": "Bilder (valfritt)",
+        "add_images": "Lägg til bilder…",
+        "required_hint": "* obligatoriska fält",
+        "create_button": "Skapa mod",
+        "created": "Modden « {name} » har skapats.",
+        "dialog_images": "Välj bilder",
+        "image_files": "Bilder",
+        "all_files": "Alla filer",
+        "version": "Version",
+        "save_button": "Spara ändringar",
+        "cancel_edit": "Avbryt redigering",
+        "editing_banner": "Redigerar modden « {name} »",
+        "saved": "Ändringarna för « {name} » har sparats.",
+        "language": "Innehållets språk",
+        "leave_title": "Lämna fliken?",
+        "leave_edit": "Observera: Du håller på att ändra modden « {name} ». Om du lämnar denna flik kommer osparade ändringar att gå förlorade.\n\nÄr du säker på att du vill lämna fliken?",
+        "leave_create": "Observera: Inmatad information för denna nya mod kommer att gå förlorad om du lämnar denna flik.\n\nÄr du säker på att du vill lämna fliken?",
+        "conflict_intro": "Observera: Resurserna för « {name} » ändras också av följande aktiva mod(dar). För att spara och tillämpa dina ändringar måste de först inaktiveras:",
+        "logo": "Mod-ikon (valfritt)",
+        "logo_choose": "Välj ikon…",
+        "logo_remove": "Ta bort ikon",
+        "logo_dialog": "Välj bild för ikon",
+        "images_hint": "Dra en bild för att ändra dess ordning (eller markera den och använd pilarna).",
+        "move_up": "Flytta upp",
+        "move_down": "Flytta ned",
+        "no_images_yet": "Inga bilder har lagts till än.",
+        "resources": "Ändrade resurser *",
+        "coming_soon": "Kommer snart.",
+        "warning": "Varning",
+        "choose_file": "Välj fil…",
+        "row_hint": "Dubbelklicka på en rad för att välja en annan fil. Endast en fil per element.",
+        "nothing_added_yet": "Ingenting har lagts till än.",
+        "no_item_left": "(allt har redan lagts till)",
+        "remove_item": "Ta bort detta element",
+        "dialog_file": "Välj ändrad fil",
+        "dialog_change_file": "Välj en annan fil",
+        "files_of_type": "{type}-filer"
+    },
+    "settings": {
+        "game_path": {
+            "title": "Spelets installationsmapp",
+            "help": "Ange installationsmappen för Toy Story 2: Den mapp som direkt innehåller mappen « data ». Den krävs för att aktivera eller inaktivera moddar (inte för att skapa dem).",
+            "dialog_title": "Välj spelets installationsmapp",
+            "status_valid": "✔ Giltig mapp: Moddar kan aktiveras och inaktiveras.",
+            "status_invalid": "✘ Ingen giltig mapp har angetts: Moddar kan inte aktiveras eller inaktiveras.",
+            "invalid_selection": "Denna mapp innehåller inte undermappen « data ». Välj spelets installationsmapp (den som innehåller « data »)."
+        },
+        "language": {
+            "title": "Föredraget språk",
+            "help": "Gränssnittsspråk (tillämpas omedelbart). Detta är också standardspråket för moddar du skapar. Du kan senare lägga till översättningar av namn, beskrivning och varning under fliken « Skapa mod ». En mod som inte finns på ditt språk kommer att visas på engelska om den innehåller det, annars på sitt eget standardspråk."
+        }
+    },
+    "image_viewer": {
+        "title": "Bild {current} / {total}",
+        "load_failed": "Det går inte att visa denna bild."
+    },
+    "errors": {
+        "author_required": "Moddens författare är obligatorisk.",
+        "invalid_name": "Namnet och författaren måste innehålla minst en bokstav eller siffra.",
+        "file_not_found": "Filen hittades inte: {file}",
+        "bad_image": "« {file} » är inte en bild som stöds (png, jpg, gif, webp).",
+        "duplicate_mod": "En mod med namnet « {name} » av « {author} » finns redan.",
+        "invalid_mod": "Arkivet « {file} » är inte en giltig mod: mod.json är ofullständig eller inkonsekvent.",
+        "read_failed": "Det gick inte att läsa « {member} » i arkivet « {file} ».",
+        "write_failed": "Det gick inte att skriva « {path} »: {reason}",
+        "game_path_missing": "Spelets installationsmapp är inte angiven eller är inte längre giltig (fliken « Inställningar »).",
+        "level_folder_missing": "Mappen hittades inte i spelet: {folder}",
+        "vanilla_missing": "Originalfilen « {file} » hittades inte i mods/_vanilla.",
+        "not_zip": "« {file} » är inte ett giltigt .zip-arkiv.",
+        "no_metadata": "Arkivet « {file} » innehåller ingen mod.json-fil.",
+        "invalid_json": "Filen mod.json i « {file} » är oläslig (ogiltig JSON).",
+        "missing_member": "Ogiltigt arkiv « {file} »: mod.json deklarerar « {member} », men denna fil saknas i arkivet.",
+        "bad_image_path": "Ogiltigt arkiv « {file} »: otillåten bildsökväg « {member} ».",
+        "bad_member": "Ogiltigt arkiv « {file} »: « {member} » är inte en användbar fil (mapp eller för stor storlek).",
+        "delete_failed": "Det gick inte att ta bort « {path} »: {reason}",
+        "default_name_required": "Moddens namn är obligatoriskt på dess standardspråk ({language}).",
+        "invalid_i18n": "Ogiltigt arkiv « {file} »: översättningsfilen « {member} » är oläslig.",
+        "invalid_language": "Ogiltigt arkiv « {file} »: otillåten språkkod « {language} ».",
+        "missing_default_language": "Ogiltigt arkiv « {file} »: översättningsfilen för standardspråket « {language} » saknas.",
+        "image_unreadable": "Det gick inte att läsa bilden « {file} ».",
+        "game_file_missing": "Filen « {file} » hittades inte i spelmappen och det finns ingen säkerhetskopia i mods/_vanilla.",
+        "archive_corrupt": "Arkivet « {file} » är skadat och kan inte läsas: {reason}",
+        "wrong_extension": "« {file} » är inte en {extension}-fil.",
+        "no_item_selected": "Inget element har valts.",
+        "already_added": "Detta element har redan en fil.",
+        "no_resource": "Lägg till minst en ändrad resurs (med tillhörande fil).",
+        "bad_resource_path": "Ogiltigt arkiv « {file} »: resursen {resource} pekar på « {member} » istället för « {expected} ».",
+        "wrong_content": "« {file} » har inte det förväntade formatet ({extension}).",
+        "file_too_large": "« {file} » är för stor (maximalt {max} MB)."
+    },
+    "levels": {
+        "1": "Andys hus",
+        "2": "Andys kvarter",
+        "3": "Bombning",
+        "4": "Byggarbetsplatsen",
+        "5": "Gränder och rännstenar",
+        "6": "Det är halt!",
+        "7": "Als leksakslada",
+        "8": "Als Rymdland",
+        "9": "Möte i leksaksladan",
+        "10": "Upp i hissen",
+        "11": "Als vind",
+        "12": "Den onde kejsaren Zurg",
+        "13": "Infiltration på flygplatsen",
+        "14": "Väg-rodeo",
+        "15": "Slutstrid"
+    },
+    "crop": {
+        "title": "Beskär ikon",
+        "help": "Dra kvadraten för att välja det synliga området, och justera dess storlek med skjutreglaget.",
+        "zoom": "Områdets storlek",
+        "ok": "Godkänn",
+        "cancel": "Avbryt"
+    },
+    "help": {
+        "info_title": "Information",
+        "info_1": "För att skapa en mod, gå till fliken \"Skapa mod\" och fyll i minst de obligatoriska uppgifterna (markerade med en stjärna) i avsnittet \"Information\". Det är inte obligatoriskt att bifoga skärmdumpar av hur modden påverkar spelet, men det rekommenderas starkt. När modden har skapats kommer den att visas i listan till vänster på fliken \"Mod-lista\".",
+        "info_2": "Oavsett vilket språk du föredrar för applikationens gränssnitt kan du, både när du skapar och ändrar en mod, ange översättningen av informationen på ett annat språk. För att göra detta ändrar du bara språk i rullgardinslistan med titeln \"Innehållets språk\" på fliken \"Skapa mod\". En språkfil skapas då i minnet för denna mod, och fälten \"Mod-namn\", \"Beskrivning\" och \"Varning\" töms så att du kan ange informationen för detta nya språk. Du kan på så sätt göra översättningar för så många språk du vill på en gång, utan att behöva klicka på \"Spara ändringar\" längst ner i fönstret efter varje språk, eftersom applikationen behåller dina tillfälliga ändringar i minnet tills du godkänner eller avbryter dem.",
+        "info_3": "För att aktiverera eller inaktivera en mod kan du klicka på knappen längst upp till höger på fliken \"Mod-lista\", där presentationen av modden visas. Du kan också dubbelklicka på modden i listan till vänster. När en mod aktiveras ändras indikatorn bredvid dess namn från rött till grönt.",
+        "info_4": "För att ändra en mod, klicka på pennikonen bredvid dess namn i listan till vänster på fliken \"Mod-lista\". Du kommer då att skickas tillbaka till skärmen \"Skapa mod\", men denna gång i ändringsläge, vilket visas av det blå meddelandet längst upp på fliken. Du kan utföra exakt samma åtgärder som när du skapar en mod.",
+        "info_5": "För att ta bort en mod, klicka på papperskorgen bredvid pennan. Ett popup-fönster kommer då att be om bekräftelse. Det finns ingen dold säkerhetskopia av raderade moddar, så se till att du verkligen vill ta bort en mod.",
+        "faq_title": "Vanliga frågor (FAQ)",
+        "q1": "Ersätter denna applikation ToyTwoToolbox?",
+        "a1": "Nej, och det är inte målet. ToyTwoToolbox används för att ändra innehållet i NGN-filer, oavsett om det gäller texturer, 3D-modeller eller andra data. Bortsett från vissa spelresurser som kan ändras utan modifiering av NGN-filer, måste du fortfarande ändra NGN-filerna via ToyTwoToolbox för att sedan kunna ladda upp dem i den här applikationen. Jag har dock med tiden märkt att för vissa resurser som ska ändras fanns det bara en textur som behövde bytas ut på flera NGN-filer. Därför arbetar jag aktivt med att lära mig hur man söker igenom innehållet i en NGN-fil så att man i framtiden bara behöver ladda upp en enkel textur för dessa resurser. På sikt kommer Mod Manager därför att kunna göra saker som ToyTwoToolbox inte gör, och kommer att kunna ersätta ToyTwoToolbox på vissa grundläggande uppgifter med ändring av NGN-filer, men den sistnämnda förblir mer lämplig för arbete med ändring av mer komplexa data.",
+        "q2": "Fungerar moddar som skapats från denna applikation med en unhinged/community-modifierad version av filen toy2.exe?",
+        "a2": "Som en påminnelse menar jag med \"modifierad\" en toy2.exe-fil som har ändrats för att ta bort gränsen för låg upplösning på texturer. För tillfället är det inga problem om du har en modifierad toy2.exe, eftersom Mod Manager endast utför utbyte av NGN-filer när det gäller texturer. Mod Manager håller dock på att utrustas med en konflikthanterare som kommer att arbeta på texturerna, så den måste naturligtvis automatiskt upptäcka om den moddade texturen är en högupplöst textur avsedd för modifierade toy2.exe-filer. Om ja, måste det kontrolleras om spelaren har en modifierad version av spelet så att hen kan installera de aktuella moddarna. Denna kontroll kommer att ske automatiskt, utan att spelaren behöver göra något manuellt.",
+        "q3": "Är det möjligt att ladda ner moddar från en tillhörande fjärrserver?",
+        "a3": "Inte för tillfället, och jag tror inte att det är relevant just nu, förutom att det är kostsamt i form av utveckling. Man får nöja sig med att själv skapa de komprimerade .zip-moddarna via applikationen samt importera och exportera dem manuellt. Idén om en \"Marketplace\" för moddar förblir dock intressant för att driva spridningen av moddar ännu längre ut till allmänheten.",
+        "q4": "Är jag skyldig att översätta min mod till applikationens andra språk?",
+        "a4": "Ingenting tvingar dig till det, men det är en liten ansträngning som hjälper till att berika spelets fan-community. Om du inte vill översätta till alla applikationens språk kan du begränsa dig till att översätta till engelska, om det inte är ditt modersmål. Engelska är applikationens standardspråk, så om en mod är tillgänglig på engelska men inte på det språk du har valt i inställningarna, kommer denna mod som standard att visas på engelska. Om du har svårt att översätta till något språk kan jag bara rekommendera den utmärkta online-översättaren DeepL (deepl.com).",
+        "q5": "Jag upplever ett problem med applikationen, hur rapporterar jag det?",
+        "a5": "Du kan öppna ett ärende direkt på applikationens Github-sida eller skicka ett meddelande till mig på communityns Discord-server. Länkarna finns tillgängliga under fliken « Om »."
+    },
+    "about": {
+        "version": "Version {version}",
+        "developed_by": "Applikation utvecklad av {author} ({handle}).",
+        "thanks": "Särskilt tack till Toy Story 2-communityn på {discord}.",
+        "discord": "Discord",
+        "license_title": "Licens",
+        "license_name": "GNU General Public License v3",
+        "license_url": "gnu.org",
+        "license_note": "Obs: Denna licens gäller endast för denna applikations källkod och inte för själva mod-filerna eller filerna från det ursprungliga Toy Story 2-spelet. Du är fri att distribuera valfri modifierad version av denna applikation (med andra ord dess källkod), oavsett dess kommersiella användning, men om du gör det måste din modifierade version själv behålla GNU GPL v3-licensen för att fortsätta respektera programvarufriheterna (detta är copyleft-principen). Du hittar mer information genom att klicka på licenslänken ovan.",
+        "credits_title": "Erkännanden"
+    },
+    "resource_types": {
+        "levels": "Nivåer",
+        "bgm": "Musik",
+        "sfx": "Ljudeffekter",
+        "screens": "Skärmar",
+        "cutscenes": "Cutscenes",
+        "dialogues": "Dialoger"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Nivåer",
+            "others": "Annan musik"
+        },
+        "cutscenes": {
+            "intro": "Introduktion",
+            "movie_bits": "Klipp från filmen"
+        },
+        "screens": {
+            "misc": "Diverse skärmar",
+            "levels_loading": "Laddning av nivåer"
+        }
+    },
+    "resource_item": {
+        "levels": "Nivå",
+        "screens": "Skärm",
+        "bgm": "Musik",
+        "cutscenes": "Cutscene"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "Spelstart - Val av upplösning",
+            "bonus_movie_awarded": "Bonusfilm upplåst",
+            "boss_defeated": "Boss besegrad",
+            "congrats_50tokens": "50 polletter erhållna",
+            "game_won": "Spel avklarat",
+            "loading": "Laddar"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "Eftertexter",
+            "level_complete": "Nivå avklarad",
+            "miniboss": "Miniboss",
+            "race": "Race",
+            "gameover": "Game over",
+            "titlescreen": "Titelskärm",
+            "menus": "Menyer"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activision-logotyp",
+            "logo_disney_interactive": "Disney Interactive-logotyp",
+            "travellers_tales": "Travellers Tales-logotyp",
+            "pixar_aliens_ts2": "Första trailern (Pixar, utomjordingar, Toy Story 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "Nivå 1 - Al stjäl Woody",
+            "toy_gang_leaves_house": "Nivå 2 - Leksaksgänget lämnar huset",
+            "rex_playing_game": "Nivå 3 (Bonus) - Rex spelar ett spel",
+            "toy_gang_across_street_night": "Nivå 4 - Leksaksgänget korsar gatan på natten",
+            "woody_meets_jesse": "Nivå 5 - Woody möter Jessie",
+            "road_accident": "Nivå 6 (Bonus) - Trafikolycka",
+            "toy_gang_enters_atb": "Nivå 7 - Leksaksgänget går in i Als leksakslada",
+            "buzz_meets_buzz": "Nivå 8 - Buzz möter Buzz",
+            "buzz_leaves_atb_zurg": "Nivå 9 (Bonus) - Buzz lämnar leksaksladan (Zurg)",
+            "toy_gang_climb_elevator": "Nivå 10 - Leksaksgänget åker upp i hissen",
+            "woody_playing_with_jesse": "Nivå 11 - Woody leker med Jessie",
+            "zurg_confronts_buzz": "Nivå 12 - Zurg konfronterar Buzz",
+            "buzz_drives_car": "Nivå 12 (Bonus) - Buzz kör bilen",
+            "toy_gang_enters_airport": "Nivå 13 - Leksaksgänget går in på flygplatsen",
+            "saving_jesse": "Nivå 14 - Rädda Jessie",
+            "stinky_pete_defeated": "Nivå 15 (Bonus 1) - Stinky Pete är besegrad",
+            "jumping_off_plane": "Nivå 15 (Bonus 2) - Hoppa ut från flygplanet",
+            "happy_ending": "Slutscen"
+        }
+    }
+}

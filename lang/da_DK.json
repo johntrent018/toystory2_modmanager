@@ -1,0 +1,292 @@
+{
+  "_meta": {
+    "language_name": "Dansk"
+  },
+  "app_data": {
+    "title": "Mod-styring – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Mod-liste",
+      "create_mod": "Opret mod",
+      "settings": "Indstillinger",
+      "help": "Hjælp",
+      "about": "Om"
+    }
+  },
+  "common": {
+    "error": "Fejl",
+    "success": "Succes",
+    "browse": "Gennemse…"
+  },
+  "mod_list": {
+    "refresh": "Opdater liste",
+    "empty": "Ingen mods fundet.\nOpret et, importer et .zip-arkiv, eller slip det i mappen « mods » og klik derefter på ↻.",
+    "select_prompt": "Vælg et mod fra listen til venstre.",
+    "by_author": "af {author}",
+    "enable": "Aktiver",
+    "disable": "Deaktiver",
+    "game_path_required": "Angiv først spillets installationsmappe under fanen « Indstillinger » for at kunne aktivere eller deaktivere et mod.",
+    "description": "Beskrivelse",
+    "no_description": "Ingen beskrivelse.",
+    "gallery": "Galleri",
+    "no_images": "Ingen billeder.",
+    "conflict": {
+      "title": "Mod-konflikt",
+      "intro": "Bemærk: For at aktivere « {name} » skal du først deaktivere følgende aktive mod(s), da de også ændrer nogle af dets ressourcer:",
+      "entry": "• {name} ({author})\n   Berørte ressourcer: {resources}",
+      "question": "Vil du deaktivere de aktive mod(s) fuldstændigt?"
+    },
+    "import": "Importer mod",
+    "import_dialog": "Vælg et eller flere .zip-arkiver med mods, der skal importeres",
+    "zip_files": "Zip-arkiver",
+    "export": "Eksporter",
+    "export_dialog": "Eksporter mod",
+    "exported": "Mod eksporteret: {path}",
+    "edit": "Rediger mod",
+    "delete": "Slet mod",
+    "delete_title": "Slet mod",
+    "delete_confirm": "Vil du virkelig slette moddet « {name} » ({author})?\n\nDet tilhørende .zip-arkiv vil blive slettet permanent.",
+    "delete_confirm_active": "Dette mod er aktivt: Det vil først blive deaktiveret (originale filer gendannes).",
+    "version": "Version {version}",
+    "warning": "Forfatterens advarsel",
+    "drag_handle": "Træk for at ændre rækkefølge",
+    "import_report": {
+      "title": "Importresultat",
+      "success_header": "Importerede mods ({count}):",
+      "success_entry": "• {name}",
+      "failure_header": "Fejl ({count}):",
+      "failure_entry": "• {file}: {reason}"
+    },
+    "search": "Søg:",
+    "no_results": "Ingen mods matcher søgningen.",
+    "affected_resources": "Berørte ressourcer",
+    "search_help": "Søg efter navn. Tips: « by:forfatter » filtrerer efter forfatter, « version:1.2 » efter version."
+  },
+  "create_mod": {
+    "info": "Information",
+    "name": "Mod-navn *",
+    "author": "Forfatter *",
+    "description": "Beskrivelse",
+    "col_file": "Fil",
+    "remove": "Fjern markering",
+    "images": "Billeder (valgfrit)",
+    "add_images": "Tilføj billeder…",
+    "required_hint": "* obligatoriske felter",
+    "create_button": "Opret mod",
+    "created": "Moddet « {name} » er blevet oprettet.",
+    "dialog_images": "Vælg billeder",
+    "image_files": "Billeder",
+    "all_files": "Alle filer",
+    "version": "Version",
+    "save_button": "Gem ændringer",
+    "cancel_edit": "Annuller redigering",
+    "editing_banner": "Redigering af moddet « {name} »",
+    "saved": "Ændringerne for « {name} » er blevet gemt.",
+    "language": "Indholdets sprog",
+    "leave_title": "Forlad fanen?",
+    "leave_edit": "Bemærk: Du er i gang med at redigere moddet « {name} ». Hvis du forlader denne fane, vil ikke-gemte ændringer gå tabt.\n\nEr du sikker på, at du vil forlade fanen?",
+    "leave_create": "Bemærk: Indtastede oplysninger til dette nye mod vil gå tabt, hvis du forlader denne fane.\n\nEr du sikker på, at du vil forlade fanen?",
+    "conflict_intro": "Bemærk: Ressourcerne for « {name} » ændres også af følgende aktive mod(s). For at gemme og anvende dine ændringer skal de først deaktiveres:",
+    "logo": "Mod-ikon (valgfrit)",
+    "logo_choose": "Vælg ikon…",
+    "logo_remove": "Fjern ikon",
+    "logo_dialog": "Vælg billede til ikon",
+    "images_hint": "Træk et billede for at ændre dets rækkefølge (eller vælg det og brug pilene).",
+    "move_up": "Flyt op",
+    "move_down": "Flyt ned",
+    "no_images_yet": "Ingen billeder tilføjet endnu.",
+    "resources": "Ændrede ressourcer *",
+    "coming_soon": "Kommer snart.",
+    "warning": "Advarsel",
+    "choose_file": "Vælg fil…",
+    "row_hint": "Dobbeltklik på en række for at vælge en anden fil. Kun én fil pr. element.",
+    "nothing_added_yet": "Intet er tilføjet endnu.",
+    "no_item_left": "(alt er allerede tilføjet)",
+    "remove_item": "Fjern dette element",
+    "dialog_file": "Vælg ændret fil",
+    "dialog_change_file": "Vælg en anden fil",
+    "files_of_type": "{type}-filer"
+  },
+  "settings": {
+    "game_path": {
+      "title": "Spillets installationsmappe",
+      "help": "Angiv installationsmappen for Toy Story 2: Den mappe, der direkte indeholder mappen « data ». Den er nødvendig for at aktivere eller deaktivere mods (ikke for at oprette dem).",
+      "dialog_title": "Vælg spillets installationsmappe",
+      "status_valid": "✔ Gyldig mappe: Mods kan aktiveres og deaktiveres.",
+      "status_invalid": "✘ Ingen gyldig mappe angivet: Mods kan ikke aktiveres eller deaktiveres.",
+      "invalid_selection": "Denne mappe indeholder ikke undermappen « data ». Vælg spillets installationsmappe (den, der indeholder « data »)."
+    },
+    "language": {
+      "title": "Foretrukne sprog",
+      "help": "Grænsefladesprog (anvendes med det samme). Dette er også standardsproget for mods, du opretter. Du kan senere tilføje oversættelser af navn, beskrivelse og advarsel under fanen « Opret mod ». Et mod, der ikke findes på dit sprog, vil blive vist på engelsk, hvis det indeholder dette, ellers på sit eget standardsprog."
+    }
+  },
+  "image_viewer": {
+    "title": "Billede {current} / {total}",
+    "load_failed": "Kunne ikke vise dette billede."
+  },
+  "errors": {
+    "author_required": "Moddets forfatter er obligatorisk.",
+    "invalid_name": "Navnet and forfatteren skal indeholde mindst ét bogstav eller tal.",
+    "file_not_found": "Filen blev ikke fundet: {file}",
+    "bad_image": "« {file} » er ikke et understøttet billede (png, jpg, gif, webp).",
+    "duplicate_mod": "Et mod med navnet « {name} » af « {author} » eksisterer allerede.",
+    "invalid_mod": "Arkivet « {file} » er ikke et gyldigt mod: mod.json er ufuldstændig eller inkonsistent.",
+    "read_failed": "Kunne ikke læse « {member} » i arkivet « {file} ».",
+    "write_failed": "Kunne ikke skrive « {path} »: {reason}",
+    "game_path_missing": "Spillets installationsmappe er ikke angivet eller er ikke længere gyldig (fanen « Indstillinger »).",
+    "level_folder_missing": "Mappe ikke fundet i spillet: {folder}",
+    "vanilla_missing": "Originalfilen « {file} » blev ikke fundet i mods/_vanilla.",
+    "not_zip": "« {file} » er ikke et gyldigt .zip-arkiv.",
+    "no_metadata": "Arkivet « {file} » indeholder ikke en mod.json-fil.",
+    "invalid_json": "Filen mod.json i « {file} » kan ikke læses (ugyldig JSON).",
+    "missing_member": "Ugyldigt arkiv « {file} »: mod.json erklærer « {member} », men denne fil mangler i arkivet.",
+    "bad_image_path": "Ugyldigt arkiv « {file} »: ikke-tilladt billedsti « {member} ».",
+    "bad_member": "Ugyldigt arkiv « {file} »: « {member} » er ikke en brugbar fil (mappe eller for stor størrelse).",
+    "delete_failed": "Kunne ikke slette « {path} »: {reason}",
+    "default_name_required": "Moddets navne er obligatorisk på dets standardsprog ({language}).",
+    "invalid_i18n": "Ugyldigt arkiv « {file} »: oversættelsesfilen « {member} » kan ikke læses.",
+    "invalid_language": "Ugyldigt arkiv « {file} »: ikke-tilladt sprogkode « {language} ».",
+    "missing_default_language": "Ugyldigt arkiv « {file} »: oversættelsesfilen for standardsproget « {language} » mangler.",
+    "image_unreadable": "Kunne ikke læse billedet « {file} ».",
+    "game_file_missing": "Filen « {file} » blev ikke fundet i spilmappen, og der findes ingen sikkerhedskopi i mods/_vanilla.",
+    "archive_corrupt": "Arkivet « {file} » er beskadiget og kan ikke læses: {reason}",
+    "wrong_extension": "« {file} » er ikke en {extension}-fil.",
+    "no_item_selected": "Intet element valgt.",
+    "already_added": "Dette element har allerede en fil.",
+    "no_resource": "Tilføj mindst én ændret ressource (med tilhørende fil).",
+    "bad_resource_path": "Ugyldigt arkiv « {file} »: ressourcen {resource} peger på « {member} » i stedet for « {expected} ».",
+    "wrong_content": "« {file} » har ikke det forventede format ({extension}).",
+    "file_too_large": "« {file} » er for stor (maksimum {max} MB)."
+  },
+  "levels": {
+    "1": "Andys hus",
+    "2": "Andys kvarter",
+    "3": "Bombardement",
+    "4": "Byggepladsen",
+    "5": "Gyder og rendestene",
+    "6": "Det er glat!",
+    "7": "Als legetøjslade",
+    "8": "Als Rumland",
+    "9": "Møde i legetøjsladen",
+    "10": "Op i elevatoren",
+    "11": "Als loft",
+    "12": "Den onde kejser Zurg",
+    "13": "Infiltration i lufthavnen",
+    "14": "Vej-rodeo",
+    "15": "Endeligt opgør"
+  },
+  "crop": {
+    "title": "Beskær ikon",
+    "help": "Træk firkanten for at vælge det synlige område, og juster størrelsen med skyderen.",
+    "zoom": "Områdets størrelse",
+    "ok": "Godkend",
+    "cancel": "Annuller"
+  },
+  "help": {
+    "info_title": "Information",
+    "info_1": "For at oprette et mod skal du gå til fanen \"Opret mod\" og udfylde mindst de obligatoriske oplysninger (markeret med en stjerne) i afsnittet \"Information\". Det er ikke obligatorisk at vedlægge skærmbilleder af, hvordan moddet påvirker spillet, men det anbefales på det kraftigste. Når moddet er oprettet, vil det blive vist på listen til venstre under fanen \"Mod-liste\".",
+    "info_2": "Uanset dit foretrukne sprog for applikationens grænseflade, kan du, både ved oprettelse og redigering af et mod, indtaste oversættelsen af oplysningerne på et andet sprog. For at gøre dette skal du blot skifte sprog i rullelisten med titlen \"Indholdets sprog\" under fanen \"Opret mod\". En sprogfil oprettes derefter i hukommelsen for dette mod, og felterne \"Mod-navn\", \"Beskrivelse\" og \"Advarsel\" tømmes, så du kan indtaste oplysningerne for dette nye sprog. Du kan således lave oversættelser til lige så mange sprog, du ønsker på én gang, uden at skulle klikke på \"Gem ændringer\" nederst i vinduet efter hvert sprog, da applikationen gemmer dine midlertidige ændringer i hukommelsen, indtil du godkender eller annullerer dem.",
+    "info_3": "For at aktivere eller deaktivere et mod kan du klikke på knappen øverst til højre under fanen \"Mod-liste\", hvor præsentationen af moddet vises. Du kan også dobbeltklikke på moddet på listen til venstre. Når et mod er aktiveret, skifter indikatoren ved siden af dets navn fra rød til grøn.",
+    "info_4": "For at redigere et mod skal du klikke på blyanten ved siden af dets navn på listen til venstre under fanen \"Mod-liste\". Du vil derefter blive sendt tilbage til skærmen \"Opret mod\", men denne gang i redigeringstilstand, som vist af den blå besked øverst på fanen. Du kan udføre nøjagtig de samme handlinger som ved oprettelsen af et mod.",
+    "info_5": "For at slette et mod skal du klikke på skraldespanden ved siden af blyanten. Et pop op-vindue vil derefter bede dig om bekræftelse. Der findes ingen skjult sikkerhedskopi af slettede mods, så vær helt sikker på, at du vil slette et mod.",
+    "faq_title": "Ofte stillede spørgsmål",
+    "q1": "Erstatter denne applikation ToyTwoToolbox?",
+    "a1": "Nej, og det er ikke målet. ToyTwoToolbox bruges til at ændre indholdet af NGN-filer, uanset om det er teksturer, 3D-modeller eller andre data. Bortset fra visse spilressourcer, som kan ændres uden redigering af NGN-filer, skal du stadig ændre NGN-filerne via ToyTwoToolbox for at kunne uploade dem i denne applikation efterfølgende. Jeg har dog med tiden bemærket, at for visse ressourcer, der skal ændres, var der kun én tekstur, der skulle udskiftes på flere NGN-filer. Derfor arbejder jeg aktivt på at lære, hvordan man gennemsøger indholdet af en NGN-fil, så man fremover kun behøver at uploade en simpel tekstur til disse ressourcer. På sigt vil Mod Manager således kunne gøre ting, som ToyTwoToolbox ikke gør, og vil kunne erstatte ToyTwoToolbox på visse grundlæggende opgaver med ændring af NGN-filer, men sidstnævnte forbliver mere velegnet til arbejde med ændring af mere komplekse data.",
+    "q2": "Fungerer mods oprettet fra denne applikation med en unhinged/community-modificeret version af filen toy2.exe?",
+    "a2": "Som en påmindelse mener jeg med \"modificeret\" en toy2.exe-fil, der er blevet ændret for at fjerne grænsen for lav opløsning på teksturer. Indtil videre er der intet problem, hvis du har en modificeret toy2.exe, da Mod Manager kun foretager udskiftning af NGN-filer, hvad angår teksturer. Mod Manager er dog ved at blive udstyret med en konflikthåndtering, der vil arbejde på teksturerne, så den skal selvfølgelig automatisk registrere, om den moddede tekstur er en højopløselig tekstur beregnet til de modificerede toy2.exe-filer. Hvis ja, skal det kontrolleres, om spilleren har en modificeret version af spillet, så vedkommende kan installere de pågældende mods. Denne kontrol vil ske automatisk, uden at spilleren skal foretage sig noget manuelt.",
+    "q3": "Er det muligt at downloade mods fra en tilknyttet fjernserver?",
+    "a3": "Ikke på nuværende tidspunkt, og jeg tror ikke, det er relevant lige nu, udover at det er dyrt i forhold til udvikling. Man må nøjes med selv at oprette de komprimerede .zip-mods via applikationen og importere samt eksportere dem manuelt. Idéen om en \"Marketplace\" for mods forbliver dog interessant for at skubbe udbredelsen af mods endnu længere ud til offentligheden.",
+    "q4": "Er jeg forpligtet til at oversætte mit mod til applikationens andre sprog?",
+    "a4": "Intet tvinger dig til det, men det er en lille indsats, der er med til at berige spillets fan-community. Hvis du ikke ønsker at oversætte til alle applikationens sprog, kan du begrænse dig til at oversætte til engelsk, hvis det ikke er dit modersmål. Engelsk er applikationens standardsprog, så hvis et mod er tilgængeligt på engelsk, men ikke på det sprog, du har valgt i indstillingerne, vil dette mod som standard blive vist på engelsk. Hvis du har svært ved at oversætte til et sprog, kan jeg kun anbefale den fremragende online-oversætter DeepL (deepl.com).",
+    "q5": "Jeg oplever et problem med applikationen, hvordan rapporterer jeg det?",
+    "a5": "Du kan åbne en sag direkte på applikationens Github-side eller sende mig en besked på communityets Discord-server. Linkene er tilgængelige under fanen « Om »."
+  },
+  "about": {
+    "version": "Version {version}",
+    "developed_by": "Applikation udviklet af {author} ({handle}).",
+    "thanks": "Særlig tak til Toy Story 2-communityet på {discord}.",
+    "discord": "Discord",
+    "license_title": "Licens",
+    "license_name": "GNU General Public License v3",
+    "license_url": "gnu.org",
+    "license_note": "Bemærk: Denne licens gælder kun for denne applikations kildekode og ikke for selve mod-filerne eller filerne fra det originale Toy Story 2-spil. Du står frit for at distribuere enhver modificeret version af denne applikation (med andre ord dens kildekode), uanset dens kommercielle anvendelse, men hvis du gør det, skal din modificerede version selv bevare GNU GPL v3-licensen for fortsat respektere softwarefrihederne (dette er copyleft-princippet). Du finder flere oplysninger ved at klikke på licenslinket ovenfor.",
+    "credits_title": "Anerkendelser"
+  },
+  "resource_types": {
+    "levels": "Niveauer",
+    "bgm": "Musik",
+    "sfx": "Lydeffekter",
+    "screens": "Skærme",
+    "cutscenes": "Cutscenes",
+    "dialogues": "Dialoger"
+  },
+  "resource_groups": {
+    "bgm": {
+      "levels": "Niveauer",
+      "others": "Anden musik"
+    },
+    "cutscenes": {
+      "intro": "Introduktion",
+      "movie_bits": "Klip fra filmen"
+    },
+    "screens": {
+      "misc": "Diverse skærme",
+      "levels_loading": "Indlæsning af niveauer"
+    }
+  },
+  "resource_item": {
+    "levels": "Niveau",
+    "screens": "Skærm",
+    "bgm": "Musik",
+    "cutscenes": "Cutscene"
+  },
+  "screens": {
+    "misc": {
+      "intro_choose_resolution": "Spilstart - Valg af opløsning",
+      "bonus_movie_awarded": "Bonusfilm låst op",
+      "boss_defeated": "Boss besejret",
+      "congrats_50tokens": "50 poletter opnået",
+      "game_won": "Spil gennemført",
+      "loading": "Indlæser"
+    }
+  },
+  "bgm": {
+    "others": {
+      "credits": "Rulletekster",
+      "level_complete": "Niveau gennemført",
+      "miniboss": "Miniboss",
+      "race": "Ræs",
+      "gameover": "Game over",
+      "titlescreen": "Titelskærm",
+      "menus": "Menuer"
+    }
+  },
+  "cutscenes": {
+    "intro": {
+      "logo_activision": "Activision-logo",
+      "logo_disney_interactive": "Disney Interactive-logo",
+      "travellers_tales": "Travellers Tales-logo",
+      "pixar_aliens_ts2": "Første trailer (Pixar, rumvæsner, Toy Story 2)"
+    },
+    "movie_bits": {
+      "al_stealing_woody": "Niveau 1 - Al stjæler Woody",
+      "toy_gang_leaves_house": "Niveau 2 - Legetøjsbanden forlader huset",
+      "rex_playing_game": "Niveau 3 (Bonus) - Rex spiller et spil",
+      "toy_gang_across_street_night": "Niveau 4 - Legetøjsbanden krydser gaden om natten",
+      "woody_meets_jesse": "Niveau 5 - Woody møder Jessie",
+      "road_accident": "Niveau 6 (Bonus) - Trafikulykke",
+      "toy_gang_enters_atb": "Niveau 7 - Legetøjsbanden går ind i Als legetøjslade",
+      "buzz_meets_buzz": "Niveau 8 - Buzz møder Buzz",
+      "buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz forlader legetøjsladen (Zurg)",
+      "toy_gang_climb_elevator": "Niveau 10 - Legetøjsbanden går op i elevatoren",
+      "woody_playing_with_jesse": "Niveau 11 - Woody leger med Jessie",
+      "zurg_confronts_buzz": "Niveau 12 - Zurg konfronterer Buzz",
+      "buzz_drives_car": "Niveau 12 (Bonus) - Buzz kører bilen",
+      "toy_gang_enters_airport": "Niveau 13 - Legetøjsbanden går ind i lufthavnen",
+      "saving_jesse": "Niveau 14 - Red Jessie",
+      "stinky_pete_defeated": "Niveau 15 (Bonus 1) - Stinky Pete er besejret",
+      "jumping_off_plane": "Niveau 15 (Bonus 2) - Hop ud af flyet",
+      "happy_ending": "Slutsekvens"
+    }
+  }
+}

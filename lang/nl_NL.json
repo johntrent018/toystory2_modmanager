@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "Nederlands"
+    },
+    "app_data": {
+        "title": "Mod Manager – Toy Story 2 PC",
+        "tabs": {
+            "mod_list": "Modlijst",
+            "create_mod": "Mod maken",
+            "settings": "Instellingen",
+            "help": "Hulp",
+            "about": "Over"
+        }
+    },
+    "common": {
+        "error": "Fout",
+        "success": "Succes",
+        "browse": "Bladeren…"
+    },
+    "mod_list": {
+        "refresh": "Lijst vernieuwen",
+        "empty": "Geen mods gevonden.\nMaak er een aan, importeer een .zip-archief, of plaats het in de map « mods » en klik vervolgens op ↻.",
+        "select_prompt": "Selecteer een mod in de linkerlijst.",
+        "by_author": "door {author}",
+        "enable": "Inschakelen",
+        "disable": "Uitschakelen",
+        "game_path_required": "Vul eerst de installatiemap van het spel in op het tabblad « Instellingen » om een mod te kunnen in- of uitschakelen.",
+        "description": "Beschrijving",
+        "no_description": "Geen beschrijving.",
+        "gallery": "Galerij",
+        "no_images": "Geen afbeeldingen.",
+        "conflict": {
+            "title": "Conflict tussen mods",
+            "intro": "Let op: om « {name} » in te schakelen, moet u eerst de volgende actieve mod(s) uitschakelen, omdat deze ook bepaalde bronnen ervan wijzigen:",
+            "entry": "• {name} ({author})\n   Betrokken bronnen: {resources}",
+            "question": "Wilt u de actieve mod(s) volledig uitschakelen?"
+        },
+        "import": "Mod importeren",
+        "import_dialog": "Kies een of meerdere .zip-archieven van mods om te importeren",
+        "zip_files": "Zip-archieven",
+        "export": "Exporteren",
+        "export_dialog": "Mod exporteren",
+        "exported": "Mod geëxporteerd: {path}",
+        "edit": "Mod bewerken",
+        "delete": "Mod verwijderen",
+        "delete_title": "Mod verwijderen",
+        "delete_confirm": "Weet u zeker dat u de mod « {name} » ({author}) wilt verwijderen?\n\nHet .zip-archief wordt definitief verwijderd.",
+        "delete_confirm_active": "Deze mod is actief: hij zal eerst worden uitgeschakeld (originele bestanden worden hersteld).",
+        "version": "Versie {version}",
+        "warning": "Waarschuwing van de auteur",
+        "drag_handle": "Slepen om volgorde te wijzigen",
+        "import_report": {
+            "title": "Importresultaat",
+            "success_header": "Geïmporteerde mods ({count}):",
+            "success_entry": "• {name}",
+            "failure_header": "Mislukt ({count}):",
+            "failure_entry": "• {file}: {reason}"
+        },
+        "search": "Zoeken:",
+        "no_results": "Geen enkele mod komt overeen met de zoekopdracht.",
+        "affected_resources": "Betrokken bronnen",
+        "search_help": "Zoeken op naam. Tips: « by:auteur » filtert op auteur, « version:1.2 » op versie."
+    },
+    "create_mod": {
+        "info": "Informatie",
+        "name": "Mod-naam *",
+        "author": "Auteur *",
+        "description": "Beschrijving",
+        "col_file": "Bestand",
+        "remove": "Selectie verwijderen",
+        "images": "Afbeeldingen (optioneel)",
+        "add_images": "Afbeeldingen toevoegen…",
+        "required_hint": "* verplichte velden",
+        "create_button": "Mod maken",
+        "created": "De mod « {name} » is aangemaakt.",
+        "dialog_images": "Afbeeldingen kiezen",
+        "image_files": "Afbeeldingen",
+        "all_files": "Alle bestanden",
+        "version": "Versie",
+        "save_button": "Wijzigingen opslaan",
+        "cancel_edit": "Bewerking annuleren",
+        "editing_banner": "Bewerken van mod « {name} »",
+        "saved": "De wijzigingen van « {name} » zijn opgeslagen.",
+        "language": "Taal van de inhoud",
+        "leave_title": "Tabblad verlaten?",
+        "leave_edit": "Let op: u bent bezig de mod « {name} » te bewerken. Als u dit tabblad verlaat, gaan niet-opgeslagen wijzigingen verloren.\n\nWeet u zeker dat u wilt afsluiten?",
+        "leave_create": "Let op: de ingevoerde informatie voor deze nieuwe mod gaat verloren als u dit tabblad verlaat.\n\nWeet u zeker dat u wilt afsluiten?",
+        "conflict_intro": "Let op: de bronnen van « {name} » worden ook gewijzigd door de volgende actieve mod(s). Om uw wijzigingen op te slaan en toe te passen, moeten deze eerst worden uitgeschakeld:",
+        "logo": "Mod-icoon (optioneel)",
+        "logo_choose": "Icoon kiezen…",
+        "logo_remove": "Icoon verwijderen",
+        "logo_dialog": "Afbeelding voor icoon kiezen",
+        "images_hint": "Sleep een afbeelding om de volgorde te wijzigen (of selecteer deze en gebruik de pijltjes).",
+        "move_up": "Omhoog",
+        "move_down": "Omlaag",
+        "no_images_yet": "Nog geen afbeeldingen toegevoegd.",
+        "resources": "Gewijzigde bronnen *",
+        "coming_soon": "Binnenkort beschikbaar.",
+        "warning": "Waarschuwing",
+        "choose_file": "Bestand kiezen…",
+        "row_hint": "Dubbelklik op een regel om een ander bestand te kiezen. Slechts één bestand per element.",
+        "nothing_added_yet": "Er is nog niets toegevoegd.",
+        "no_item_left": "(alles is al toegevoegd)",
+        "remove_item": "Dit element verwijderen",
+        "dialog_file": "Gewijzigd bestand kiezen",
+        "dialog_change_file": "Ander bestand kiezen",
+        "files_of_type": "{type}-bestanden"
+    },
+    "settings": {
+        "game_path": {
+            "title": "Installatiemap van het spel",
+            "help": "Geef de installatiemap van Toy Story 2 op: de map die direct de map « data » bevat. Dit is vereist om mods in of uit te schakelen (niet om ze te maken).",
+            "dialog_title": "Installatiemap van het spel kiezen",
+            "status_valid": "✔ Geldige map: mods kunnen worden in- en uitgeschakeld.",
+            "status_invalid": "✘ Geen geldige map ingevuld: mods kunnen niet worden in- of uitgeschakeld.",
+            "invalid_selection": "Deze map bevat geen submap « data ». Kies de installatiemap van het spel (degene die « data » bevat)."
+        },
+        "language": {
+            "title": "Voorkeurstaal",
+            "help": "Taal van de interface (wordt onmiddellijk toegepast). Dit is ook de standaardtaal van de mods die u maakt. U kunt later vertalingen van de naam, beschrijving en waarschuwing toevoegen via het tabblad « Mod maken ». Een mod die niet in uw taal bestaat, wordt in het Engels weergegeven als deze dat bevat, anders in zijn eigen standaardtaal."
+        }
+    },
+    "image_viewer": {
+        "title": "Afbeelding {current} / {total}",
+        "load_failed": "Kan deze afbeelding niet weergeven."
+    },
+    "errors": {
+        "author_required": "De auteur van de mod is verplicht.",
+        "invalid_name": "De naam en de auteur moeten ten minste één letter of cijfer bevatten.",
+        "file_not_found": "Bestand niet gevonden: {file}",
+        "bad_image": "« {file} » is geen ondersteunde afbeelding (png, jpg, gif, webp).",
+        "duplicate_mod": "Een mod met de naam « {name} » door « {author} » bestaat al.",
+        "invalid_mod": "Het archief « {file} » is geen geldige mod: mod.json is incompleet of inconsistent.",
+        "read_failed": "Kan « {member} » niet lezen in het archief « {file} ».",
+        "write_failed": "Kan « {path} » niet schrijven: {reason}",
+        "game_path_missing": "De installatiemap van het spel is niet ingevuld of is niet meer geldig (tabblad « Instellingen »).",
+        "level_folder_missing": "Map niet gevonden in het spel: {folder}",
+        "vanilla_missing": "Het originele bestand « {file} » is niet gevonden in mods/_vanilla.",
+        "not_zip": "« {file} » is geen geldig .zip-archief.",
+        "no_metadata": "Het archief « {file} » bevat geen mod.json-bestandsnaam.",
+        "invalid_json": "Het bestand mod.json van « {file} » is onleesbaar (ongeldige JSON).",
+        "missing_member": "Ongeldig archief « {file} »: mod.json declareert « {member} », maar dit bestand ontbreekt in het archief.",
+        "bad_image_path": "Ongeldig archief « {file} »: niet-toegestaan afbeeldingspad « {member} ».",
+        "bad_member": "Ongeldig archief « {file} »: « {member} » is geen bruikbaar bestand (map of overschrijding van grootte).",
+        "delete_failed": "Kan « {path} » niet verwijderen: {reason}",
+        "default_name_required": "De naam van de mod is verplicht in de standaardtaal ({language}).",
+        "invalid_i18n": "Ongeldig archief « {file} »: het vertaalbestand « {member} » is onleesbaar.",
+        "invalid_language": "Ongeldig archief « {file} »: niet-toegestane taalcode « {language} ».",
+        "missing_default_language": "Ongeldig archief « {file} »: het vertaalbestand van de standaardtaal « {language} » ontbreekt.",
+        "image_unreadable": "Kan afbeelding « {file} » niet lezen.",
+        "game_file_missing": "Het bestand « {file} » is niet gevonden in de spelmap en er bestaat geen back-up in mods/_vanilla.",
+        "archive_corrupt": "Het archief « {file} » is beschadigd en kan niet worden gelezen: {reason}",
+        "wrong_extension": "« {file} » is geen {extension}-bestand.",
+        "no_item_selected": "Geen element geselecteerd.",
+        "already_added": "Dit element heeft al een bestand.",
+        "no_resource": "Voeg ten minste één gewijzigde bron toe (met het bijbehorende bestand).",
+        "bad_resource_path": "Ongeldig archief « {file} »: de bron {resource} verwijst naar « {member} » in plaats van « {expected} ».",
+        "wrong_content": "« {file} » heeft niet het verwachte formaat ({extension}).",
+        "file_too_large": "« {file} » is te groot (maximaal {max} MB)."
+    },
+    "levels": {
+        "1": "Andy's huis",
+        "2": "Andy's buurt",
+        "3": "Bombardement",
+        "4": "De bouwplaats",
+        "5": "Steegjes en goten",
+        "6": "Glibberig!",
+        "7": "Al's speelgoedstal",
+        "8": "Al's Ruimteland",
+        "9": "Ontmoeting in de speelgoedstal",
+        "10": "Omhoog in de lift",
+        "11": "Al's zolder",
+        "12": "De kwaadaardige keizer Zurg",
+        "13": "Infiltratie op de luchthaven",
+        "14": "Wegrodeo",
+        "15": "Eindgevecht"
+    },
+    "crop": {
+        "title": "Icoon bijsnijden",
+        "help": "Sleep het vierkant om het zichtbare gebied te kiezen, en pas de grootte aan met de schuifregelaar.",
+        "zoom": "Grootte van het gebied",
+        "ok": "Valideren",
+        "cancel": "Annuleren"
+    },
+    "help": {
+        "info_title": "Informatie",
+        "info_1": "Om een mod te maken, gaat u naar het tabblad \"Mod maken\" en vult u ten minste de verplichte informatie (gemarkeerd met een sterretje) in de sectie \"Informatie\" in. Het is niet verplicht om de mod te voorzien van screenshots van hoe de mod het spel beïnvloedt, maar dit wordt ten zeerste aanbevolen. Zodra de mod is aangemaakt, verschijnt deze in de lijst aan de linkerkant van het tabblad \"Modlijst\".",
+        "info_2": "Ongeacht uw voorkeurstaal voor de interface van de applicatie, kunt u bij het maken of wijzigen van een mod de vertaling van de informatie in een andere taal invoeren. Wijzig hiervoor de taal in de vervolgkeuzelijst \"Taal van de inhoud\" op het tabblad \"Mod maken\". Er wordt dan een taalbestand in het geheugen aangemaakt voor deze mod en de velden \"Mod-naam\", \"Beschrijving\" en \"Waarschuwing\" worden leeggemaakt zodat u de informatie voor deze nieuwe taal kunt invoeren. U kunt zo de vertalingen voor zoveel talen als u wilt in één keer maken, zonder dat u na elke taal onderaan het venster op \"Wijzigingen opslaan\" hoeft te klikken, aangezien de applicatie uw tijdelijke wijzigingen in het geheugen bewaart totdat u ze bevestigt of annuleert.",
+        "info_3": "Om een mod in of uit te schakelen, kunt u klikken op de knop rechtsboven op het tabblad \"Modlijst\", waar de presentatie van de mod wordt weergegeven. U kunt ook dubbelklikken op de mod in de lijst aan de linkerkant. Wanneer een mod is ingeschakeld, verandert het lampje naast de naam van rood naar groen.",
+        "info_4": "Om een mod te wijzigen, klikt u op het potlood naast de naam in de lijst aan de linkerkant van het tabblad \"Modlijst\". U wordt dan teruggeleid naar het scherm \"Mod maken\", maar dit keer in de Wijzigingsmodus, zoals aangegeven door het blauwe bericht bovenaan het tabblad. U kunt exact dezelfde acties uitvoeren als bij het maken van een mod.",
+        "info_5": "Om een mod te verwijderen, klikt u op de prullenbak naast het potlood. Er verschijnt een pop-upvenster om bevestiging te vragen. Er is geen verborgen back-up van verwijderde mods, dus zorg ervoor dat u een mod echt wilt verwijderen.",
+        "faq_title": "Veelgestelde Vragen",
+        "q1": "Vervangt deze applicatie ToyTwoToolbox?",
+        "a1": "Nee, en dat is ook niet het doel. ToyTwoToolbox dient om de inhoud van NGN-bestanden te wijzigen, of het nu gaat om texturen, 3D-modellen of andere gegevens. Afgezien van bepaalde spelbronnen die kunnen worden gewijzigd zonder NGN-bestanden aan te passen, moet u de NGN nog steeds wijzigen via ToyTwoToolbox om ze vervolgens in deze applicatie te kunnen uploaden. Ik heb echter in de loop van de tijd gemerkt dat er voor sommige te wijzigen bronnen slechts één textuur hoefde te worden gewijzigd over meerdere NGN's. Daarom leer ik actief hoe ik de inhoud van een NGN-bestand kan doorzoeken, zodat ik voor die bronnen alleen nog maar een simpele textuur hoef te uploaden. Op termijn zal de Mod Manager dus dingen kunnen doen die ToyTwoToolbox niet doet en zal hij ToyTwoToolbox kunnen vervangen voor bepaalde basistaken bij het wijzigen van NGN-bestanden, maar die laatste blijft geschikter voor het werken aan complexere gegevenswijzigingen.",
+        "q2": "Werken de mods die met deze applicatie zijn gemaakt met een door de community aangepaste versie van het bestand toy2.exe?",
+        "a2": "Ter herinnering: met \"aangepast\" bedoel ik een toy2.exe-bestand dat is gewijzigd om de limiet voor texturen met een lage resolutie op te heffen. Vooralsnog is er geen probleem als u een aangepaste toy2.exe heeft, aangezien de Mod Manager wat betreft texturen alleen NGN-bestanden vervangt. De Mod Manager wordt echter momenteel uitgerust met een conflictbeheerder die aan texturen zal werken, dus hij moet uiteraard automatisch detecteren of de gemodde textuur een hoge-resolutietextuur is die bedoeld is voor aangepaste toy2.exe-bestanden. Als dat zo is, moet worden gecontroleerd of de speler over een aangepaste versie van het spel beschikt, zodat hij de betreffende mods kan installeren. Deze controle zal automatisch plaatsvinden zonder dat de speler handmatig actie hoeft te ondernemen.",
+        "q3": "Is het mogelijk om mods te downloaden van een gekoppelde externe server?",
+        "a3": "Momenteel niet en ik denk niet dat dit op dit moment relevant is, en bovendien is het kostbaar in termen van ontwikkeling. Men zal genoegen moeten nemen met het zelf maken van de gecomprimeerde .zip-mods via de applicatie en deze handmatig te importeren en exporteren. Het idee van een \"Marketplace\" voor mods blijft echter interessant om de adoptie van mods door het grote publiek nog verder te stimuleren.",
+        "q4": "Ben ik verplicht om mijn mod te vertalen naar de andere talen van de applicatie?",
+        "a4": "Niets verplicht u daartoe, maar het is een kleine moeite die de community van fans van het spel verrijkt. Als u niet naar alle talen van de applicatie wilt vertalen, kunt u zich beperken tot het vertalen naar het Engels, als dat niet uw moedertaal is. Engels is de standaardtaal van de applicatie, dus als een mod in het Engels beschikbaar is maar niet in de taal die u in de instellingen heeft gekozen, wordt deze mod standaard in het Engels weergegeven. Als u problemen heeft met het vertalen naar een taal, kan ik u de uitstekende online vertaler DeepL (deepl.com) ten zeerste aanbevelen.",
+        "q5": "Ik ondervind een probleem met de applicatie, hoe kan ik dit melden?",
+        "a5": "U kunt rechtstreeks een ticket openen op de Github-pagina van de applicatie of mij een bericht sturen op de Discord-server van de community. De links zijn beschikbaar op het tabblad \"Over\"."
+    },
+    "about": {
+        "version": "Versie {version}",
+        "developed_by": "Applicatie ontwikkeld door {author} ({handle}).",
+        "thanks": "Speciale dank aan de Toy Story 2-community op {discord}.",
+        "discord": "Discord",
+        "license_title": "Licentie",
+        "license_name": "GNU GPL v3 Publieke Licentie",
+        "license_url": "gnu.org",
+        "license_note": "Opmerking: deze licentie is uitsluitend van toepassing op de broncode van deze applicatie en niet op de mod-bestanden zelf, noch op de bestanden van het originele Toy Story 2-spel. Het staat u vrij om elke gewijzigde versie van deze applicatie (met andere woorden, de broncode ervan) te distribueren, ongeacht het commerciële gebruik ervan, maar als u dit doet, moet uw gewijzigde versie zelf de GNU GPL v3-licentie behouden om de computervrijheden te blijven respecteren (dit is het essentiële principe van copyleft). U vindt meer informatie door op de bovenstaande licentielink te klikken.",
+        "credits_title": "Credits"
+    },
+    "resource_types": {
+        "levels": "Niveaus",
+        "bgm": "Muziek",
+        "sfx": "Geluidseffecten",
+        "screens": "Schermen",
+        "cutscenes": "Cinematics",
+        "dialogues": "Dialogen"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Niveaus",
+            "others": "Andere muziek"
+        },
+        "cutscenes": {
+            "intro": "Introductie",
+            "movie_bits": "Fragmenten uit de film"
+        },
+        "screens": {
+            "misc": "Diverse schermen",
+            "levels_loading": "Laden van niveaus"
+        }
+    },
+    "resource_item": {
+        "levels": "Niveau",
+        "screens": "Scherm",
+        "bgm": "Muziek",
+        "cutscenes": "Cinematic"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "Spel opstarten - Resolutie kiezen",
+            "bonus_movie_awarded": "Bonusfilm ontgrendeld",
+            "boss_defeated": "Baas verslagen",
+            "congrats_50tokens": "50 fiches behaald",
+            "game_won": "Spel uitgespeeld",
+            "loading": "Laden"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "Credits",
+            "level_complete": "Niveau voltooid",
+            "miniboss": "Minibaas",
+            "race": "Race",
+            "gameover": "Game over",
+            "titlescreen": "Titelscherm",
+            "menus": "Menu's"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activision-logo",
+            "logo_disney_interactive": "Disney Interactive-logo",
+            "travellers_tales": "Travellers Tales-logo",
+            "pixar_aliens_ts2": "Eerste trailer (Pixar, aliens, Toy Story 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "Niveau 1 - Al steelt Woody",
+            "toy_gang_leaves_house": "Niveau 2 - De speelgoedgroep verlaat het huis",
+            "rex_playing_game": "Niveau 3 (Bonus) - Rex speelt een spel",
+            "toy_gang_across_street_night": "Niveau 4 - De speelgoedgroep steekt 's nachts de straat over",
+            "woody_meets_jesse": "Niveau 5 - Woody ontmoet Jessie",
+            "road_accident": "Niveau 6 (Bonus) - Verkeersongeval",
+            "toy_gang_enters_atb": "Niveau 7 - De speelgoedgroep gaat Al's speelgoedstal binnen",
+            "buzz_meets_buzz": "Niveau 8 - Buzz ontmoet Buzz",
+            "buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz verlaat de speelgoedstal (Zurg)",
+            "toy_gang_climb_elevator": "Niveau 10 - De speelgoedgroep gaat omhoog in de lift",
+            "woody_playing_with_jesse": "Niveau 11 - Woody speelt met Jessie",
+            "zurg_confronts_buzz": "Niveau 12 - Zurg confronteert Buzz",
+            "buzz_drives_car": "Niveau 12 (Bonus) - Buzz bestuurt de auto",
+            "toy_gang_enters_airport": "Niveau 13 - De speelgoedgroep gaat de luchthaven binnen",
+            "saving_jesse": "Niveau 14 - Jessie redden",
+            "stinky_pete_defeated": "Niveau 15 (Bonus 1) - De Goudzoeker is verslagen",
+            "jumping_off_plane": "Niveau 15 (Bonus 2) - Uit het vliegtuig springen",
+            "happy_ending": "Eindscène"
+        }
+    }
+}
