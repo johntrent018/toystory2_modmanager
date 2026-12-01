@@ -10,10 +10,8 @@ from app.event_bus import EventBus, Events
 from app.preferences import Preferences
 
 DEFAULT_LANGUAGE = "en_GB"  # langue par défaut de l'appli (avant tout choix) et texte de secours
-# Format d'un code de langue : langue ISO 639 + "_" + pays ISO 3166 (fr_FR, en_GB, zh_CN)
-# ou région numérique UN M.49 (es_419 = espagnol d'Amérique latine). Sert aussi de nom de
-# fichier : le format strict évite toute injection de chemin.
-LANGUAGE_CODE_RE = re.compile(r"^[A-Za-z]{2,3}_(?:[A-Za-z]{2,4}|[0-9]{3})$")
+# Format d'un code de langue : usage de la syntaxe BCP 47 (définie dans le RFC 5646 : https://datatracker.ietf.org/doc/html/rfc5646)
+LANGUAGE_CODE_RE = re.compile(r"^[A-Za-z]{2,3}_(?:[A-Za-z]{4}_)?(?:[A-Za-z]{2,4}|[0-9]{3})$")
 # Anciens codes → code normalisé (les premiers mods utilisaient en_UK ; la norme est en_GB).
 LANGUAGE_ALIASES = {"en_UK": "en_GB"}
 
