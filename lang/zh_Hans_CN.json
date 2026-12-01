@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "简体中文"
+    },
+    "app_data": {
+        "title": "Mod 管理器 – 玩具总动员 2 PC",
+        "tabs": {
+            "mod_list": "Mod 列表",
+            "create_mod": "创建 Mod",
+            "settings": "设置",
+            "help": "帮助",
+            "about": "关于"
+        }
+    },
+    "common": {
+        "error": "错误",
+        "success": "成功",
+        "browse": "浏览…"
+    },
+    "mod_list": {
+        "refresh": "刷新列表",
+        "empty": "未找到任何 Mod。\n请创建一个，或导入 .zip 压缩包，或者将其拖入“mods”文件夹中，然后点击 ↻。",
+        "select_prompt": "请在左侧列表中选择一个 Mod。",
+        "by_author": "作者：{author}",
+        "enable": "启用",
+        "disable": "禁用",
+        "game_path_required": "请先在“设置”标签页中填写游戏安装目录，以便能够启用 or 禁用 Mod。",
+        "description": "描述",
+        "no_description": "暂无描述。",
+        "gallery": "图库",
+        "no_images": "暂无图片。",
+        "conflict": {
+            "title": "Mod 冲突",
+            "intro": "注意：要啟用“{name}”，必须先禁用以下处于启用状态的 Mod，因为它们也会修改其部分资源：",
+            "entry": "• {name} ({author})\n   涉及的资源：{resources}",
+            "question": "您想完全禁用这些当前启用的 Mod 吗？"
+        },
+        "import": "导入 Mod",
+        "import_dialog": "选择一个或多个要导入的 Mod .zip 压缩包",
+        "zip_files": "Zip 压缩包",
+        "export": "导出",
+        "export_dialog": "导出 Mod",
+        "exported": "Mod 已导出：{path}",
+        "edit": "修改 Mod",
+        "delete": "删除 Mod",
+        "delete_title": "删除 Mod",
+        "delete_confirm": "您确定要删除 Mod“{name}”({author}) 吗？\n\n其 .zip 压缩包将被永久删除。",
+        "delete_confirm_active": "此 Mod 当前处于启用状态：它将被先禁用（原版游戏文件将被还原）。",
+        "version": "版本 {version}",
+        "warning": "作者警告",
+        "drag_handle": "拖拽以重新 hospital 排序",
+        "import_report": {
+            "title": "导入结果",
+            "success_header": "成功导入的 Mod ({count})：",
+            "success_entry": "• {name}",
+            "failure_header": "失败 ({count})：",
+            "failure_entry": "• {file}：{reason}"
+        },
+        "search": "搜索：",
+        "no_results": "没有符合搜索条件的 Mod。",
+        "affected_resources": "涉及的资源",
+        "search_help": "按名称搜索。提示：“by:作者”可按作者筛选，“version:1.2”可按版本筛选。"
+    },
+    "create_mod": {
+        "info": "信息",
+        "name": "Mod 名称 *",
+        "author": "作者 *",
+        "description": "描述",
+        "col_file": "文件",
+        "remove": "取消选择",
+        "images": "图片（可选）",
+        "add_images": "添加图片…",
+        "required_hint": "* 必填项",
+        "create_button": "创建 Mod",
+        "created": "Mod“{name}”已成功创建。",
+        "dialog_images": "选择图片",
+        "image_files": "图片",
+        "all_files": "所有文件",
+        "version": "版本",
+        "save_button": "保存修改",
+        "cancel_edit": "取消修改",
+        "editing_banner": "正在修改 Mod“{name}”",
+        "saved": "“{name}”的修改已保存。",
+        "language": "内容语言",
+        "leave_title": "离开标签页？",
+        "leave_edit": "注意：您正在修改 Mod“{name}”。如果离开此标签页，未保存的修改将会丢失。\n\n您确定要离开吗？",
+        "leave_create": "注意：如果离开此标签页，为此新 Mod 输入的信息将会丢失。\n\n您确定要离开吗？",
+        "conflict_intro": "注意：“{name}”的资源也受到了以下启用状态的 Mod 的修改。要保存并应用您的修改，必须先将它们禁用：",
+        "logo": "Mod 图标（可选）",
+        "logo_choose": "选择图标…",
+        "logo_remove": "移除图标",
+        "logo_dialog": "选择图标图片",
+        "images_hint": "拖拽图片可以改变其顺序（或者选择图片后使用方向键）。",
+        "move_up": "上移",
+        "move_down": "下移",
+        "no_images_yet": "尚未添加任何图片。",
+        "resources": "已修改的资源 *",
+        "coming_soon": "即将推出。",
+        "warning": "警告",
+        "choose_file": "选择文件…",
+        "row_hint": "双击任一行以选择另一个文件。每个元素只能对应一个文件。",
+        "nothing_added_yet": "尚未添加任何内容。",
+        "no_item_left": "(所有内容均已添加)",
+        "remove_item": "移除此元素",
+        "dialog_file": "选择已修改的文件",
+        "dialog_change_file": "选择另一个文件",
+        "files_of_type": "{type} 文件"
+    },
+    "settings": {
+        "game_path": {
+            "title": "游戏安装目录",
+            "help": "请指定《玩具总动员 2》的安装目录：即直接包含“data”文件夹的那个目录。此项对于启用或禁用 Mod 是必需的（创建 Mod 不需要）。",
+            "dialog_title": "选择游戏安装目录",
+            "status_valid": "✔ 目录有效：可以启用和禁用 Mod。",
+            "status_invalid": "✘ 未填写有效的目录：无法启用或禁用 Mod。",
+            "invalid_selection": "此目录不包含“data”子文件夹。请选择游戏安装目录（包含“data”的目录）。"
+        },
+        "language": {
+            "title": "首选语言",
+            "help": "界面语言（立即生效）。它也将作为您创建的 Mod 的默认语言。稍后您可以在“创建 Mod”标签页中添加名称、描述和警告 regional 的翻译。如果某个 Mod 不存在您所选语言的翻译，但包含英文，则会默认显示英文，否则显示其自身的默认语言。"
+        }
+    },
+    "image_viewer": {
+        "title": "图片 {current} / {total}",
+        "load_failed": "无法显示该图片。"
+    },
+    "errors": {
+        "author_required": "Mod 作者为必填项。",
+        "invalid_name": "名称和作者必须包含至少一个字母或数字。",
+        "file_not_found": "找不到文件：{file}",
+        "bad_image": "“{file}”不是受支持 regional 的图片格式 (png, jpg, gif, webp)。",
+        "duplicate_mod": "已存在由“{author}”创建的名为“{name}”的 Mod。",
+        "invalid_mod": "压缩包“{file}”不是有效的 Mod：mod.json 不完整或存在矛盾。",
+        "read_failed": "无法读取压缩包“{file}”中的“{member}”。",
+        "write_failed": "无法写入“{path}”：{reason}",
+        "game_path_missing": "游戏安装目录未填写或已失效（请查看“设置”标签页）。",
+        "level_folder_missing": "游戏中找不到文件夹：{folder}",
+        "vanilla_missing": "在 mods/_vanilla 中找不到原版游戏文件“{file}”。",
+        "not_zip": "“{file}”不是有效的 .zip 压缩包。",
+        "no_metadata": "压缩包“{file}”中不包含 mod.json 文件。",
+        "invalid_json": "“{file}”的 mod.json 文件无法读取（无效的 JSON）。",
+        "missing_member": "无效的压缩包“{file}”：mod.json 声明了“{member}”，但该文件在压缩包中不存在。",
+        "bad_image_path": "无效的压缩包“{file}”：未经授权的图片路径“{member}”。",
+        "bad_member": "无效的压缩包“{file}”：“{member}”不是可用文件（文件夹或文件体积过大）。",
+        "delete_failed": "无法删除“{path}”：{reason}",
+        "default_name_required": "在默认语言 ({language}) 下，Mod 名称是必填的。",
+        "invalid_i18n": "无效的压缩包“{file}”：翻译文件“{member}”无法读取。",
+        "invalid_language": "无效的压缩包“{file}”：未经授权的语言代码“{language}”。",
+        "missing_default_language": "无效的压缩包“{file}”：缺少默认语言 ({language}) 的翻译文件。",
+        "image_unreadable": "无法读取图片“{file}”。",
+        "game_file_missing": "在游戏目录中找不到文件“{file}”，且 mods/_vanilla 中不存在任何备份。",
+        "archive_corrupt": "压缩包“{file}”已损坏，无法读取：{reason}",
+        "wrong_extension": "“{file}”不是 {extension} 格式的文件。",
+        "no_item_selected": "未选择任何元素。",
+        "already_added": "此元素已关联一个文件。",
+        "no_resource": "请至少添加一个修改过的资源（连同其文件）。",
+        "bad_resource_path": "无效的压缩包“{file}”：资源 {resource} 指向了“{member}”，而不是预期的“{expected}”。",
+        "wrong_content": "“{file}”不符合预期的格式 ({extension})。",
+        "file_too_large": "“{file}”体积过大（最大允许 {max} MB）。"
+    },
+    "levels": {
+        "1": "安迪的家",
+        "2": "安迪的街区",
+        "3": "轰炸",
+        "4": "建筑工地",
+        "5": "小巷与阴沟",
+        "6": "好滑啊！",
+        "7": "阿爾的玩具仓库",
+        "8": "阿爾的太空乐园",
+        "9": "玩具仓库的大相遇",
+        "10": "乘坐电梯直上",
+        "11": "阿爾的阁楼",
+        "12": "邪恶的扎克天王",
+        "13": "潜入机场",
+        "14": "公路罗迪欧",
+        "15": "最终对决"
+    },
+    "crop": {
+        "title": "裁剪图标",
+        "help": "拖动裁剪方框选择可见区域，并用滑块调整其大小。",
+        "zoom": "区域大小",
+        "ok": "确定",
+        "cancel": "取消"
+    },
+    "help": {
+        "info_title": "信息",
+        "info_1": "要创建一个 Mod，请前往“创建 Mod”标签页，并至少填写“信息”部分中的必填信息（带星号标记）。不强制要求为 Mod 附带展示其对游戏影响的截图，但强烈推荐这样做。Mod 创建完成后，它将显示在“Mod 列表”标签页左侧 regional 的列表中。",
+        "info_2": "无论您首选的应用程序界面语言是什么，都可以在创建或修改 Mod 时输入另一种语言的信息翻译。为此，只需在“创建 Mod”标签页上的“内容语言”下拉列表中更改语言即可。随后系统会在内存中为该 Mod 创建一个语言文件，同时“Mod 名称”、“描述”和“作者警告”字段将被清空，以便您输入该新语言的信息。这样一来，您可以一次性完成多种语言的翻译，而无需在每种语言完成后点击窗口底部的“保存修改”，因为在您确认或取消之前，应用程序会将您的临时修改保留在内存中。",
+        "info_3": "要启用或禁用某个 Mod，可以点击“Mod 列表”标签页右上角展示 Mod 简介处的按钮。您也可以在左侧列表中双击该 Mod。当 Mod 被启用时，其名称旁边的指示灯会从红色变为绿色。",
+        "info_4": "要修改某个 Mod，请点击“Mod 列表”标签页左侧列表中该 Mod 名称旁边的铅笔图标。随后您将被带回“创建 Mod”屏幕，但正如标签页顶部显示的蓝色文本所示，这次是处于“修改模式”。您可以执行与创建 Mod 时完全相同的操作。",
+        "info_5": "要删除某个 Mod，请点击铅笔图标旁边的垃圾桶。随后会弹出一个窗口请求确认。被删除的 Mod 没有隐藏备份，因此请务必确认您确实想要删除该 Mod。",
+        "faq_title": "常见问题 (FAQ)",
+        "q1": "这个应用程序能替代 ToyTwoToolbox 吗？",
+        "a1": "不能 regional，而且这不是我们的目标。ToyTwoToolbox 用于修改 NGN 文件的内容，包括纹理、3D 模型和其他数据。除了某些无需修改 NGN 文件即可更改的游戏资源外，您仍然需要通过 ToyTwoToolbox 来修改 NGN 才能将其上传到本应用程序中。然而，随着时间的推移，我发现对于某些需要修改的资源，在多个 NGN 文件中其实只需要更换一张纹理。因此，我正在积极学习如何解析 NGN 文件的内容，以便今后对于这些资源只需上传一张简单的纹理即可。所以，Mod 管理器最终将能实现 ToyTwoToolbox 所不具备的功能，并在某些基础的 NGN 文件修改任务中替代 ToyTwoToolbox，但后者在处理更复杂的数值和数据修改时仍然更为适用。",
+        "q2": "本应用程序创建的 Mod 是否兼容由社区解锁限制的 toy2.exe 文件版本？",
+        "a2": "顺带提醒一下，我所说的“解锁限制”是指经过修改以移除低分辨率纹理限制的 toy2.exe 文件。目前，如果您拥有“解锁限制版”的 toy2.exe，是完全没有问题的，因为 Mod 管理器在纹理方面只执行 NGN 文件的替换。不过，Mod 管理器目前正在开发冲突管理器，它将支持纹理识别，因此它自然需要自动检测修改后的纹理是否是面向“解锁限制版”toy2.exe 文件的高分辨率纹理。如果是，则需要自动验证玩家是否拥有“解锁限制版”的游戏，以便能够安装相关 Mod。这一验证过程将自动完成，无需玩家进行任何手动操作。",
+        "q3": "是否可以从关联的远程服务器下载 Mod？",
+        "a3": "目前还不可以，而且我认为这在目前阶段没有太大意义，况且在开发成本上非常高昂。目前只能满足于通过应用程序自己创建压缩为 .zip 的 Mod，并进行手动的导入和导出。不过，建立一个 Mod“创意工坊/市场”的想法仍然很有趣，这能进一步推动 Mod 在普通玩家群体中的普及。",
+        "q4": "我有义务把我的 Mod 翻译成应用程序支持的其他语言吗？",
+        "a4": "没有人强求您这样做，但这是一些小小的努力，却能极大地丰富游戏粉丝社区。如果您不想翻译成应用程序的所有语言，如果您不会目标语言，可以仅限制翻译成英文。英文是应用程序的默认语言，因此如果某个 Mod 拥有英文版本，但在您于设置中选择的语言里不可用，该 Mod 将默认以英文显示。如果您在翻译某种语言时遇到困难，我只能向您推荐优秀的在线翻译工具 DeepL (https://www.deepl.com)。",
+        "q5": "我在使用应用程序时遇到了问题，该如何反馈？",
+        "a5": "您可以直接在应用程序的 GitHub 页面上提交 Issue，或者在社区的 Discord 服务器上给我发送消息。相关链接均可在“关于”标签页中找到。"
+    },
+    "about": {
+        "version": "版本 {version}",
+        "developed_by": "应用程序开发者：{author} ({handle})。",
+        "thanks": "特别感谢位于 {discord} 上的玩具总动员 2 社区。",
+        "discord": "Discord",
+        "license_title": "许可证",
+        "license_name": "GNU GPL v3 开源许可证",
+        "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "license_note": "注意：此许可证仅适用于本应用程序的源代码，而不适用于 Mod 文件本身，也不适用于原版《玩具总动员 2》的游戏文件。您可以自由分发本应用程序的任何修改版本（换句话说，即其源代码），无论是否用于商业用途，但如果您这样做，您的修改版本本身必须保留 GNU GPL v3 许可证，以便继续尊重软件自由（这是强传染性开源开源的核心原则）。点击上方的许可证链接可获取更多信息。",
+        "credits_title": "致谢"
+    },
+    "resource_types": {
+        "levels": "关卡",
+        "bgm": "背景音乐",
+        "sfx": "音效",
+        "screens": "画面",
+        "cutscenes": "过场动画",
+        "dialogues": "对话"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "关卡",
+            "others": "其他背景音乐"
+        },
+        "cutscenes": {
+            "intro": "引入",
+            "movie_bits": "电影片段"
+        },
+        "screens": {
+            "misc": "杂项画面",
+            "levels_loading": "关卡加载"
+        }
+    },
+    "resource_item": {
+        "levels": "关卡",
+        "screens": "画面",
+        "bgm": "背景音乐",
+        "cutscenes": "过场动画"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "游戏启动 - 选择分辨率",
+            "bonus_movie_awarded": "奖励电影解锁",
+            "boss_defeated": "首领被击败",
+            "congrats_50tokens": "获得 50 枚代币",
+            "game_won": "游戏通关",
+            "loading": "加载中"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "制作人员名单",
+            "level_complete": "关卡完成",
+            "miniboss": "小首领",
+            "race": "比赛",
+            "gameover": "游戏结束",
+            "titlescreen": "标题画面",
+            "menus": "菜单"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activision 标志",
+            "logo_disney_interactive": "Disney Interactive 标志",
+            "travellers_tales": "Travellers Tales 标志",
+            "pixar_aliens_ts2": "第一支预告片 (皮克斯，外星人，玩具总动员 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "关卡 1 - 阿爾偷走胡迪",
+            "toy_gang_leaves_house": "关卡 2 - 玩具伙伴们离开家",
+            "rex_playing_game": "关卡 3 (奖励) - 抱抱龙玩游戏",
+            "toy_gang_across_street_night": "关卡 4 - 玩具伙伴们夜间过马路",
+            "woody_meets_jesse": "关卡 5 - 胡迪遇到翠丝",
+            "road_accident": "关卡 6 (奖励) - 交通事故",
+            "toy_gang_enters_atb": "关卡 7 - 玩具伙伴们进入阿爾的玩具仓库",
+            "buzz_meets_buzz": "关卡 8 - 巴斯光年遇到另一个巴斯",
+            "buzz_leaves_atb_zurg": "关卡 9 (奖励) - 巴斯离开玩具仓库 (扎克天王)",
+            "toy_gang_climb_elevator": "关卡 10 - 玩具伙伴们爬电梯",
+            "woody_playing_with_jesse": "关卡 11 - 胡迪与翠丝玩耍",
+            "zurg_confronts_buzz": "关卡 12 - 扎克天王对抗巴斯",
+            "buzz_drives_car": "关卡 12 (奖励) - 巴斯开车",
+            "toy_gang_enters_airport": "关卡 13 - 玩具伙伴们进入机场",
+            "saving_jesse": "关卡 14 - 营救翠丝",
+            "stinky_pete_defeated": "关卡 15 (奖励 1) - 邋遢彼得被击败",
+            "jumping_off_plane": "关卡 15 (奖励 2) - 跳下飞机",
+            "happy_ending": "结局动画"
+        }
+    }
+}

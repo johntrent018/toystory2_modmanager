@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "日本語"
+    },
+    "app_data": {
+        "title": "Modマネージャー – Toy Story 2 PC",
+        "tabs": {
+            "mod_list": "Modリスト",
+            "create_mod": "Mod作成",
+            "settings": "設定",
+            "help": "ヘルプ",
+            "about": "ツールについて"
+        }
+    },
+    "common": {
+        "error": "エラー",
+        "success": "成功",
+        "browse": "参照…"
+    },
+    "mod_list": {
+        "refresh": "リストを更新",
+        "empty": "Modが見つかりません。\n新しく作成するか、.zipアーカイブをインポートするか、「mods」フォルダに配置した後に ↻ をクリックしてください。",
+        "select_prompt": "左側のリストからModを選択してください。",
+        "by_author": "作成者: {author}",
+        "enable": "有効化",
+        "disable": "無効化",
+        "game_path_required": "Modを有効化または無効化するには、まず「設定」タブでゲームのインストールフォルダを指定してください。",
+        "description": "説明",
+        "no_description": "説明はありません。",
+        "gallery": "ギャラリー",
+        "no_images": "画像はありません。",
+        "conflict": {
+            "title": "Mod間の競合",
+            "intro": "注意: 「{name}」を有効化するには、一部のリソースが重複して変更されるため、まず以下の有効なModを無効化する必要があります:",
+            "entry": "• {name} ({author})\n   対象リソース: {resources}",
+            "question": "有効なModを完全に無効化しますか？"
+        },
+        "import": "Modをインポート",
+        "import_dialog": "インポートするModの .zip アーカイブを選択（複数可）",
+        "zip_files": "Zipアーカイブ",
+        "export": "エクスポート",
+        "export_dialog": "Modをエクスポート",
+        "exported": "Modがエクスポートされました: {path}",
+        "edit": "Modを編集",
+        "delete": "Modを削除",
+        "delete_title": "Modを削除",
+        "delete_confirm": "本当にMod「{name}」（{author}）を削除しますか？\n\nその .zip アーカイブは完全に削除されます。",
+        "delete_confirm_active": "このModは現在有効です: 削除する前にまず無効化（オリジナルファイルの復元）が行われます。",
+        "version": "バージョン {version}",
+        "warning": "作成者からの警告",
+        "drag_handle": "ドラッグして並べ替え",
+        "import_report": {
+            "title": "インポート結果",
+            "success_header": "インポート成功 ({count}):",
+            "success_entry": "• {name}",
+            "failure_header": "失敗 ({count}):",
+            "failure_entry": "• {file}: {reason}"
+        },
+        "search": "検索:",
+        "no_results": "検索条件に一致するModはありません。",
+        "affected_resources": "対象リソース",
+        "search_help": "名前で検索。ヒント: 「by:作成者」で作成者絞り込み、「version:1.2」でバージョン絞り込み。"
+    },
+    "create_mod": {
+        "info": "情報",
+        "name": "Mod名 *",
+        "author": "作成者 *",
+        "description": "説明",
+        "col_file": "ファイル",
+        "remove": "選択を解除",
+        "images": "画像（任意）",
+        "add_images": "画像を追加…",
+        "required_hint": "* 必須項目",
+        "create_button": "Modを作成",
+        "created": "Mod「{name}」が作成されました。",
+        "dialog_images": "画像を選択",
+        "image_files": "画像",
+        "all_files": "すべてのファイル",
+        "version": "バージョン",
+        "save_button": "変更を保存",
+        "cancel_edit": "編集をキャンセル",
+        "editing_banner": "Mod「{name}」を編集しています",
+        "saved": "「{name}」の変更が保存されました。",
+        "language": "コンテンツの言語",
+        "leave_title": "タブを離れますか？",
+        "leave_edit": "注意: 現在Mod「{name}」を編集しています。このタブを離れると、保存されていない変更は失われます。\n\n本当にタブを離れますか？",
+        "leave_create": "注意: このタブを離れると、この新しいModに入力された情報は失われます。\n\n本当にタブを離れますか？",
+        "conflict_intro": "注意: 「{name}」のリソースは、以下の有効なModによっても変更されています。変更を保存して適用するには、先にそれらを無効化する必要があります:",
+        "logo": "Modアイコン（任意）",
+        "logo_choose": "アイコンを選択…",
+        "logo_remove": "アイコンを削除",
+        "logo_dialog": "アイコンの画像を選択",
+        "images_hint": "画像をドラッグして順序を変更できます（または画像を選択して矢印キーを使用）。",
+        "move_up": "上へ移動",
+        "move_down": "下へ移動",
+        "no_images_yet": "画像はまだ追加されていません。",
+        "resources": "変更されたリソース *",
+        "coming_soon": "近日公開予定。",
+        "warning": "警告",
+        "choose_file": "ファイルを選択…",
+        "row_hint": "行をダブルクリックして別のファイルを選択します。1つの項目につき1ファイルのみです。",
+        "nothing_added_yet": "まだ何も追加されていません。",
+        "no_item_left": "(すべて追加済みです)",
+        "remove_item": "この項目を削除",
+        "dialog_file": "変更されたファイルを選択",
+        "dialog_change_file": "別のファイルを選択",
+        "files_of_type": "{type} ファイル"
+    },
+    "settings": {
+        "game_path": {
+            "title": "ゲームのインストールフォルダ",
+            "help": "Toy Story 2のインストールフォルダ（「data」フォルダを直接含んでいるフォルダ）を指定してください。Modの有効化・無効化に必要です（Modの作成には不要です）。",
+            "dialog_title": "ゲームのインストールフォルダを選択",
+            "status_valid": "✔ 有効なフォルダ: Modの有効化と無効化が可能です。",
+            "status_invalid": "✘ 有効なフォルダが指定されていません: Modの有効化および無効化はできません。",
+            "invalid_selection": "このフォルダには「data」サブフォルダが含まれていません。「data」が含まれているゲームのインストールフォルダを選択してください。"
+        },
+        "language": {
+            "title": "優先する言語",
+            "help": "インターフェースの言語（即座に適用されます）。また、作成するModのデフォルト言語になります。Modのタイトル、説明、警告の翻訳は、後で「Mod作成」タブから追加できます。お使いの言語に対応していないModは、英語が含まれていれば英語で、含まれていなければそのModのデフォルト言語で表示されます。"
+        }
+    },
+    "image_viewer": {
+        "title": "画像 {current} / {total}",
+        "load_failed": "この画像を表示できません。"
+    },
+    "errors": {
+        "author_required": "Modの作成者は必須です。",
+        "invalid_name": "名前と作成者には、少なくとも1つの文字または数字を含める必要があります。",
+        "file_not_found": "ファイルが見つかりません: {file}",
+        "bad_image": "「{file}」は対応している画像形式（png, jpg, gif, webp）ではありません。",
+        "duplicate_mod": "作成者「{author}」による「{name}」という名前のModは既に存在します。",
+        "invalid_mod": "アーカイブ「{file}」は有効なModではありません: mod.jsonが不完全か、整合性がありません。",
+        "read_failed": "アーカイブ「{file}」内の「{member}」を読み込めません。",
+        "write_failed": "「{path}」に書き込めません: {reason}",
+        "game_path_missing": "ゲームのインストールフォルダが指定されていないか、無効になっています（「設定」タブ）。",
+        "level_folder_missing": "ゲーム内にフォルダが見つかりません: {folder}",
+        "vanilla_missing": "オリジナルファイル「{file}」が mods/_vanilla 内に見つかりません。",
+        "not_zip": "« {file} » は有効な .zip アーカイブではありません。",
+        "no_metadata": "アーカイブ「{file}」に mod.json ファイルが含まれていません。",
+        "invalid_json": "「{file}」の mod.json ファイルが読み込めません（無効なJSON）。",
+        "missing_member": "無効なアーカイブ「{file}」: mod.jsonで「{member}」が宣言されていますが、このファイルがアーカイブ内に存在しません。",
+        "bad_image_path": "無効なアーカイブ「{file}」: 許可されていない画像パスです「{member}」。",
+        "bad_member": "无効なアーカイブ「{file}」: 「{member}」は使用可能なファイルではありません（フォルダ、またはサイズ超過）。",
+        "delete_failed": "「{path}」を削除できません: {reason}",
+        "default_name_required": "デフォルト言語（{language}）でのMod名は必須です。",
+        "invalid_i18n": "無効なアーカイブ「{file}」: 翻訳ファイル「{member}」が読み込めません。",
+        "invalid_language": "無効なアーカイブ「{file}」: 許可されていない言語コードです「{language}」。",
+        "missing_default_language": "無効なアーカイブ「{file}」: デフォルト言語「{language}」の翻訳ファイルが不足しています。",
+        "image_unreadable": "画像「{file}」を読み込めません。",
+        "game_file_missing": "ファイル「{file}」がゲームフォルダ内に見つからず、mods/_vanilla 内にバックアップも存在しません。",
+        "archive_corrupt": "アーカイブ「{file}」が破損しているため読み込めません: {reason}",
+        "wrong_extension": "「{file}」は {extension} 形式のファイルではありません。",
+        "no_item_selected": "項目が選択されていません。",
+        "already_added": "この項目には既にファイルが設定されています。",
+        "no_resource": "変更されたリソースを（ファイルと共に）少なくとも1つ追加してください。",
+        "bad_resource_path": "無効なアーカイブ「{file}」: リソース {resource} は「{expected}」ではなく「{member}」を指しています。",
+        "wrong_content": "「{file}」は期待される形式（{extension}）ではありません。",
+        "file_too_large": "「{file}」のサイズが大きすぎます（最大 {max} MB）。"
+    },
+    "levels": {
+        "1": "アンディの家",
+        "2": "アンディの近所",
+        "3": "爆撃",
+        "4": "工事現場",
+        "5": "路地と裏路地",
+        "6": "滑る床！",
+        "7": "アルのトイ・バーン",
+        "8": "アルのスペースランド",
+        "9": "トイ・バーンでの出会い",
+        "10": "エレベーターで上へ",
+        "11": "アル check の屋根裏部屋",
+        "12": "悪の帝王ザーグ",
+        "13": "空港への潜入",
+        "14": "ロード・ロデオ",
+        "15": "最終決戦"
+    },
+    "crop": {
+        "title": "アイコンを切り抜き",
+        "help": "正方形をドラッグして表示エリアを選択し、スライダーでサイズを調整してください。",
+        "zoom": "エリアのサイズ",
+        "ok": "確定",
+        "cancel": "キャンセル"
+    },
+    "help": {
+        "info_title": "情報",
+        "info_1": "Modを作成するには、「Mod作成」タブに移動し、「情報」セクションで少なくとも必須項目（星印付き）を入力してください。Modがゲームにどのように影響するかを示すスクリーンショットを添付することは必須ではありませんが、強く推奨されます。Modが作成されると、「Modリスト」タブの左側のリストに表示されます。",
+        "info_2": "アプリケーションのインターフェースに使用する言語に関係なく、Modの作成時や変更時に別の言語の翻訳情報を入力できます。これを行うには、「Mod作成」タブにある「コンテンツの言語」ドロップダウンリストから言語を切り替えるだけです。これにより、メモリ内に対象Mod用の言語ファイルが作成され、「Mod名」、「説明」、「警告」のフィールドがクリアされて、新しい言語の情報を入力できるようになります。これにより、言語ごとにウィンドウ下部の「変更を保存」をクリックすることなく、一度に何ヶ国語でも翻訳を作成できます。変更内容は、確定またはキャンセルするまでアプリケーションがメモリ内に一時的に保持します。",
+        "info_3": "Modの有効化または無効化は、「Modリスト」タブの右上にあるMod紹介が表示されているボタンをクリックして行えます。また、左側のリストにあるModをダブルクリックすることでも切り替えられます。Modが有効化されると、名前の横にあるインジケーターが赤から緑に変わります。",
+        "info_4": "Modを編集するには、「Modリスト」タブの左側リストにある、名前の横の鉛筆アイコンをクリックします。すると「Mod作成」画面に戻りますが、タブの上部に青字でメッセージが表示されている通り、今回は「編集モード」となります。Mod作成時と全く同じ操作を行うことができます。",
+        "info_5": "Modを削除するには、鉛筆アイコンの横にあるゴミ箱アイコンをクリックします。確認のポップアップウィンドウが表示されます。削除されたModの隠しバックアップはないため、本当に削除してよいか十分に確認してください。",
+        "faq_title": "よくある質問 (FAQ)",
+        "q1": "このアプリケーションは ToyTwoToolbox の代わりになりますか？",
+        "a1": "がいいえ、それを目的としたものではありません。ToyTwoToolbox は、テクスチャ、3Dモデル、その他のデータなど、NGNファイルの内容を編集するために使用されます。NGNファイルを変更せずに変更できる一部のゲームリソースを除き、それらをこのアプリケーションにアップロードするには、やはり ToyTwoToolbox を使ってNGNファイルを編集する必要があります。しかし、時間が経つにつれて、変更する一部のリソースにおいて、複数のNGNファイルにわたって1つのテクスチャを変更するだけで済むケースがあることに気づきました。そのため、私は現在、NGNファイルの内容を解析して、それらのリソースに対してシンプルなテクスチャを1つアップロードするだけで済む方法を熱心に研究しています。将来的には、Modマネージャーは ToyTwoToolbox が行わない処理を行えるようになり、NGNファイルの特定の基本的な変更タスクにおいて ToyTwoToolbox の代わりを務めることができるようになりますが、より複雑なデータの編集には、依然として ToyTwoToolbox の方が適しています。",
+        "q2": "このアプリケーションで作成されたModは、コミュニティによって制限解除された toy2.exe ファイルのバージョンでも動作しますか？",
+        "a2": "おさらいとして、「制限解除」とは、テクスチャの低解像度制限を解除するために変更された toy2.exe ファイルのことを指します。現在のところ、制限解除された toy2.exe を使用していても、Modマネージャーはテクスチャに関してNGNファイルを置き換えるだけなので、問題はありません。ただし、Modマネージャーには現在、テクスチャを処理する競合管理機能が実装されつつあるため、Mod化されたテクスチャが制限解除された toy2.exe ファイル向けのハイクオリティな高解像度テクスチャであるかどうかを自動的に検出する必要があります。もしそうである場合は、プレイヤーが該当のModをインストールできるように、制限解除版のゲームを所持しているかどうかを確認する必要があります。この確認は、プレイヤーが手動で操作を行うことなく自動的に実行されます。",
+        "q3": "連携している外部サーバーからModをダウンロードすることは可能ですか？",
+        "a3": "現時点ではできません。開発コストの面だけでなく、現段階ではあまり必要性がないと考えています。アプリケーションを介して各自で .zip に圧縮されたModを作成し、それらを手動でインポートおよびエクスポートしていただく必要があります。しかし、一般層へのModの普及をさらに推し進めるために、Modの「マーケットプレイス」というアイデア自体は非常に興味深いものです。",
+        "q4": "作成したModをアプリが対応している他の言語に翻訳する義務はありますか？",
+        "a4": "義務はありませんが、ほんの少しの手間でゲームのファンコミュニティをより豊かにすることができます。すべての言語に翻訳したくない場合は、母国語でなければ英語への翻訳だけに留めることも可能です。英語はアプリケーションのデフォルト言語であるため、Modがお使いの設定言語に対応していなくても、英語が含まれていればデフォルトで英語で表示されます。特定の言語への翻訳が難しい場合は、優れたオンライン翻訳ツール DeepL (https://deepl.com) を利用することを強くお勧めします。",
+        "q5": "アプリケーションで問題が発生しました。どのように報告すればよいですか？",
+        "a5": "アプリケーションのGitHubページで直接イシュー（チケット）を作成するか、コミュニティのDiscordサーバーで私にメッセージを送信してください。リンクは「ツールについて」タブに用意されています。"
+    },
+    "about": {
+        "version": "バージョン {version}",
+        "developed_by": "Application developed by {author} ({handle}).",
+        "thanks": "コミュニティの皆様（{discord}）に心より感謝申し上げます。",
+        "discord": "Discord",
+        "license_title": "ライセンス",
+        "license_name": "GNU General Public License v3",
+        "license_url": "https://gnu.org",
+        "license_note": "注意: このライセンスは、本アプリケーションのソースコードにのみ適用され、Modファイル自体やオリジナルの Toy Story 2 のゲームファイルには適用されません。商用利用の有無に関わらず、本アプリケーションの変更されたバージョン（つまり、そのソースコード）を自由に配布することができますが、その場合、ソフトウェアの自由を尊重し続けるために、配布する変更版自体も GNU GPL v3 ライセンスを維持する必要があります（これがコピーレフトの基本原則です）。詳細については、上記のライセンスリンクをクリックしてご確認ください。",
+        "credits_title": "クレジット"
+    },
+    "resource_types": {
+        "levels": "ステージ",
+        "bgm": "BGM",
+        "sfx": "効果音",
+        "screens": "画面",
+        "cutscenes": "ムービー",
+        "dialogues": "台詞"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "ステージ",
+            "others": "その他のBGM"
+        },
+        "cutscenes": {
+            "intro": "導入",
+            "movie_bits": "映画のワンシーン"
+        },
+        "screens": {
+            "misc": "各種画面",
+            "levels_loading": "ステージ読み込み"
+        }
+    },
+    "resource_item": {
+        "levels": "ステージ",
+        "screens": "画面",
+        "bgm": "BGM",
+        "cutscenes": "ムービー"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "ゲーム起動 - 解像度の選択",
+            "bonus_movie_awarded": "ボーナスムービー解禁",
+            "boss_defeated": "ボス撃破",
+            "congrats_50tokens": "トークン50個獲得",
+            "game_won": "ゲームクリア",
+            "loading": "読み込み中"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "スタッフロール",
+            "level_complete": "ステージクリア",
+            "miniboss": "中ボス",
+            "race": "レース",
+            "gameover": "ゲームオーバー",
+            "titlescreen": "タイトル画面",
+            "menus": "メニュー"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activision ロゴ",
+            "logo_disney_interactive": "Disney Interactive ロゴ",
+            "travellers_tales": "Travellers Tales ロゴ",
+            "pixar_aliens_ts2": "ファーストトレーラー (Pixar, エイリアン, Toy Story 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "ステージ1 - アル、ウッディを盗む",
+            "toy_gang_leaves_house": "ステージ2 - おもちゃの仲間たち、家を出る",
+            "rex_playing_game": "ステージ3 (ボーナス) - レックス、ゲームで遊ぶ",
+            "toy_gang_across_street_night": "ステージ4 - おもちゃの仲間たち、夜の通りを渡る",
+            "woody_meets_jesse": "ステージ5 - ウッディ、ジェシーと出会う",
+            "road_accident": "ステージ6 (ボーナス) - 交通事故",
+            "toy_gang_enters_atb": "ステージ7 - おもちゃの仲間たち、アルのトイ・バーンに入る",
+            "buzz_meets_buzz": "ステージ8 - バズ、バズと出会う",
+            "buzz_leaves_atb_zurg": "ステージ9 (ボーナス) - バズ、トイ・バーンを去る (ザーグ)",
+            "toy_gang_climb_elevator": "ステージ10 - おもちゃの仲間たち、エレベーターを登る",
+            "woody_playing_with_jesse": "ステージ11 - ウッディ、ジェシーと遊ぶ",
+            "zurg_confronts_buzz": "ステージ12 - ザーグ、バズと対峙する",
+            "buzz_drives_car": "ステージ12 (ボーナス) - バズ、車を運転する",
+            "toy_gang_enters_airport": "ステージ13 - おもちゃの仲間たち、空港に入る",
+            "saving_jesse": "ステージ14 - ジェシーの救出",
+            "stinky_pete_defeated": "ステージ15 (ボーナス1) - プロスペクター、敗れる",
+            "jumping_off_plane": "ステージ15 (ボーナス2) - 飛行機からの脱出",
+            "happy_ending": "エンディングムービー"
+        }
+    }
+}

@@ -1,0 +1,292 @@
+{
+    "_meta": {
+        "language_name": "繁體中文"
+    },
+    "app_data": {
+        "title": "Mod 管理器 – 玩具總動員 2 PC",
+        "tabs": {
+            "mod_list": "Mod 列表",
+            "create_mod": "創建 Mod",
+            "settings": "設置",
+            "help": "幫助",
+            "about": "關於"
+        }
+    },
+    "common": {
+        "error": "錯誤",
+        "success": "成功",
+        "browse": "瀏覽…"
+    },
+    "mod_list": {
+        "refresh": "刷新列表",
+        "empty": "未找到任何 Mod。\n請創建一個，或導入 .zip 壓縮包，或者將其拖入「mods」文件夾中，然後點擊 ↻。",
+        "select_prompt": "請在左側列表中選擇一個 Mod。",
+        "by_author": "作者：{author}",
+        "enable": "啟用",
+        "disable": "禁用",
+        "game_path_required": "請先在「設置」標籤頁中填寫遊戲安裝目錄，以便能夠啟用或禁用 Mod。",
+        "description": "描述",
+        "no_description": "暫無描述。",
+        "gallery": "圖庫",
+        "no_images": "暫無圖片。",
+        "conflict": {
+            "title": "Mod 衝突",
+            "intro": "注意：要啟用「{name}」，必須先禁用以下處於啟用狀態的 Mod，因為它們也會修改其部分資源：",
+            "entry": "• {name} ({author})\n   涉及的資源：{resources}",
+            "question": "您想完全禁用這些當前啟用的 Mod 嗎？"
+        },
+        "import": "導入 Mod",
+        "import_dialog": "選擇一個或多個要導入的 Mod .zip 壓縮包",
+        "zip_files": "Zip 壓縮包",
+        "export": "導出",
+        "export_dialog": "導出 Mod",
+        "exported": "Mod 已導出：{path}",
+        "edit": "修改 Mod",
+        "delete": "刪除 Mod",
+        "delete_title": "刪除 Mod",
+        "delete_confirm": "您確定要刪除 Mod「{name}」({author}) 嗎？\n\n其 .zip 壓縮包將被永久刪除。",
+        "delete_confirm_active": "此 Mod 當前處於啟用狀態：它將被先禁用（原版遊戲文件將被還原）。",
+        "version": "版本 {version}",
+        "warning": "作者警告",
+        "drag_handle": "拖拽以重新排序",
+        "import_report": {
+            "title": "導入結果",
+            "success_header": "成功導入的 Mod ({count})：",
+            "success_entry": "• {name}",
+            "failure_header": "失敗 ({count})：",
+            "failure_entry": "• {file}：{reason}"
+        },
+        "search": "搜索：",
+        "no_results": "沒有符合搜索條件的 Mod。",
+        "affected_resources": "涉及的資源",
+        "search_help": "按名稱搜索。提示：「by:作者」可按作者篩選，「version:1.2」可按版本篩選。"
+    },
+    "create_mod": {
+        "info": "信息",
+        "name": "Mod 名稱 *",
+        "author": "作者 *",
+        "description": "描述",
+        "col_file": "文件",
+        "remove": "取消選擇",
+        "images": "圖片（可選）",
+        "add_images": "添加圖片…",
+        "required_hint": "* 必填項",
+        "create_button": "創建 Mod",
+        "created": "Mod「{name}」已成功創建。",
+        "dialog_images": "選擇圖片",
+        "image_files": "圖片",
+        "all_files": "所有文件",
+        "version": "版本",
+        "save_button": "保存修改",
+        "cancel_edit": "取消修改",
+        "editing_banner": "正在修改 Mod「{name}」",
+        "saved": "「{name}」的修改已保存。",
+        "language": "內容語言",
+        "leave_title": "離開標籤頁？",
+        "leave_edit": "注意：您正在修改 Mod「{name}」。如果離開此標籤頁，未保存的修改將會丟失。\n\n您確定要離開嗎？",
+        "leave_create": "注意：如果離開此標籤頁，為此新 Mod 輸入的信息將會丟失。\n\n您確定要離開嗎？",
+        "conflict_intro": "注意：「{name}」的資源也受到了以下啟用狀態的 Mod 的修改。要保存並應用您的修改，必須先將它們禁用：",
+        "logo": "Mod 圖標（可選）",
+        "logo_choose": "選擇圖標…",
+        "logo_remove": "移除圖標",
+        "logo_dialog": "選擇圖標圖片",
+        "images_hint": "拖拽圖片可以改變其順序（或者選擇圖片後使用方向鍵）。",
+        "move_up": "上移",
+        "move_down": "下移",
+        "no_images_yet": "尚未添加任何圖片。",
+        "resources": "已修改的資源 *",
+        "coming_soon": "即將推出。",
+        "warning": "警告",
+        "choose_file": "選擇文件…",
+        "row_hint": "雙擊任一行以選擇另一個文件。每個元素只能對應一個文件。",
+        "nothing_added_yet": "尚未添加任何內容。",
+        "no_item_left": "(所有內容均已添加)",
+        "remove_item": "移除此元素",
+        "dialog_file": "選擇已修改的文件",
+        "dialog_change_file": "選擇另一個文件",
+        "files_of_type": "{type} 文件"
+    },
+    "settings": {
+        "game_path": {
+            "title": "遊戲安裝目錄",
+            "help": "請指定《玩具總動員 2》的安裝目錄：即直接包含「data」文件夾的那個目錄。此項對於啟用或禁用 Mod 是必需的（創建 Mod 不需要）。",
+            "dialog_title": "選擇遊戲安裝目錄",
+            "status_valid": "✔ 目錄有效：可以啟用和禁用 Mod。",
+            "status_invalid": "✘ 未填寫有效的目錄：無法啟用或禁用 Mod。",
+            "invalid_selection": "此目錄不包含「data」子文件夾。請選擇遊戲安裝目錄（包含「data」的目錄）。"
+        },
+        "language": {
+            "title": "首選語言",
+            "help": "界面語言（立即生效）。它也將作為您創建的 Mod 的默認語言。稍後您可以在「創建 Mod」標籤頁中添加名稱、描述和警告的翻譯。如果某個 Mod 不存在您所選語言的翻譯，但包含英文，則會默認顯示英文，否則顯示其自身的默認語言。"
+        }
+    },
+    "image_viewer": {
+        "title": "圖片 {current} / {total}",
+        "load_failed": "無法顯示該圖片。"
+    },
+    "errors": {
+        "author_required": "Mod 作者為必填項。",
+        "invalid_name": "名稱 shadow 和作者必須包含至少一個字母或數字。",
+        "file_not_found": "找不到文件：{file}",
+        "bad_image": "「{file}」不是受支持的圖片格式 (png, jpg, gif, webp)。",
+        "duplicate_mod": "已存在由「{author}」創建的名為「{name}」的 Mod。",
+        "invalid_mod": "壓縮包「{file}」不是有效的 Mod：mod.json 不完整或存在矛盾。",
+        "read_failed": "無法讀取壓縮包「{file}」中的「{member}」。",
+        "write_failed": "無法寫入「{path}」：{reason}",
+        "game_path_missing": "遊戲安裝目錄未填寫或已失效（請查看「設置」標籤頁）。",
+        "level_folder_missing": "遊戲中找不到文件夾：{folder}",
+        "vanilla_missing": "在 mods/_vanilla 中找不到原版遊戲文件「{file}」。",
+        "not_zip": "「{file}」不是有效的 .zip 壓縮包。",
+        "no_metadata": "壓縮包「{file}」中不包含 mod.json 文件。",
+        "invalid_json": "「{file}」的 mod.json 文件無法讀取（無效的 JSON）。",
+        "missing_member": "無效的壓縮包「{file}」：mod.json 聲明了「{member}」，但該文件在壓縮包中不存在。",
+        "bad_image_path": "無效的壓縮包「{file}」：未經授權的圖片路徑「{member}」。",
+        "bad_member": "無效的壓縮包「{file}」：「{member}」不是可用文件（文件夾或文件體積過大）。",
+        "delete_failed": "無法刪除「{path}」：{reason}",
+        "default_name_required": "在默認語言 ({language}) 下，Mod 名稱是必填的。",
+        "invalid_i18n": "無效的壓縮包「{file}」：翻譯文件「{member}」無法讀取。",
+        "invalid_language": "無效的壓縮包「{file}」：未經授權的語言代碼「{language}」。",
+        "missing_default_language": "無效的壓縮包「{file}」：缺少默認語言 ({language}) 的翻譯文件。",
+        "image_unreadable": "無法讀取圖片「{file}」。",
+        "game_file_missing": "在遊戲目錄中找不到文件「{file}」，且 mods/_vanilla 中不存在任何備份。",
+        "archive_corrupt": "壓縮包「{file}」已損壞，無法讀取：{reason}",
+        "wrong_extension": "「{file}」不是 {extension} 格式的文件。",
+        "no_item_selected": "未選擇任何元素。",
+        "already_added": "此元素已關聯一個文件。",
+        "no_resource": "請至少添加一個修改過的資源（連同其文件）。",
+        "bad_resource_path": "無效的壓縮包「{file}」：資源 {resource} 指向了「{member}」，而不是預期的「{expected}」。",
+        "wrong_content": "「{file}」不符合預期的格式 ({extension})。",
+        "file_too_large": "「{file}」體積過大（最大允許 {max} MB）。"
+    },
+    "levels": {
+        "1": "安迪的家",
+        "2": "安迪的街區",
+        "3": "轟炸",
+        "4": "建築工地",
+        "5": "小巷與陰溝",
+        "6": "好滑啊！",
+        "7": "阿爾的玩具倉庫",
+        "8": "阿爾的太空樂園",
+        "9": "玩具倉庫的大相遇",
+        "10": "乘坐電梯直上",
+        "11": "阿爾的閣樓",
+        "12": "邪惡的扎克天王",
+        "13": "潛入機場",
+        "14": "公路羅迪歐",
+        "15": "最終對決"
+    },
+    "crop": {
+        "title": "裁剪圖標",
+        "help": "拖動裁剪方框選擇可見區域，並用滑塊調整其大小。",
+        "zoom": "區域大小",
+        "ok": "確定",
+        "cancel": "取消"
+    },
+    "help": {
+        "info_title": "信息",
+        "info_1": "要創建一個 Mod，請前往「創建 Mod」標籤頁，並至少填寫「信息」部分中的必填信息（帶星號標記）。不強制要求為 Mod 附帶展示其對遊戲影響的截圖，但強烈推薦這樣做。Mod 創建完成後，它將顯示在「Mod 列表」標籤頁左側的列表中。",
+        "info_2": "無論您首選的應用程序界面語言是什麼，都可以在創建或修改 Mod 時輸入 regional 另一種語言的信息翻譯。為此，只需在「創建 Mod」標籤頁上的「內容語言」下拉列表中更改語言即可。隨後系統會在內存中為該 Mod 創建一個語言文件，同時「Mod 名稱」、「描述」和「作者警告」字段將被清空，以便您輸入該新語言的信息。這樣一來，您可以一次性完成多種語言的翻譯，而無需在每種語言完成後點擊窗口底部的「保存修改」，因為在您確認或取消之前，應用程序會將您的臨時修改保留在內存中。",
+        "info_3": "要啟用或禁用某個 Mod，可以點擊「Mod 列表」標籤頁右上角展示 Mod 簡介處的按鈕。您也可以在左側列表中雙擊該 Mod。當 Mod 被啟用時，其名稱旁邊的指示燈會從紅色變為綠色。",
+        "info_4": "要修改某個 Mod，請點擊「Mod 列表」標籤頁左側列表中該 Mod 名稱旁邊的鉛筆圖標。隨後您將被帶回「創建 Mod」屏幕，但正如標籤頁頂部顯示的藍色文本所示，這次是處於「修改模式」。您可以執行與創建 Mod 時完全相同的操作。",
+        "info_5": "要刪除某個 Mod，請點擊鉛筆圖標旁邊的垃圾桶。隨後會彈出一个窗口請求確認。被刪除的 Mod 沒有隱藏備份，因此請務必確認您確實想要刪除該 Mod。",
+        "faq_title": "常見問題 (FAQ)",
+        "q1": "這個應用程序能替代 ToyTwoToolbox 嗎？",
+        "a1": "不能，而且這不是我們的目標。ToyTwoToolbox 用於修改 NGN 文件的內容，包括紋理、3D 模型和其他數據。除了某些無需修改 NGN 文件即可更改的游戏資源外，您仍然需要通過 ToyTwoToolbox 來修改 NGN 才能將其上傳到本應用程序中。然而，隨著時間的推移，我發現對於某些需要修改的資源，在多個 NGN 文件中其實只需要更換一張紋理。因此，我正在積極學習如何解析 NGN 文件的內容，以便今後對於這些資源只需上傳一張簡單的紋理即可。所以，Mod 管理器最終將能實現 ToyTwoToolbox 所不具備的功能，並在某些基礎的 NGN 文件修改任務中替代 ToyTwoToolbox，但後者在處理更複雜的數值和數據修改時仍然更為適用。",
+        "q2": "本應用程序創建的 Mod 是否兼容由社區解鎖限制的 toy2.exe 文件版本？",
+        "a2": "順帶提醒一下，我所說的「解鎖限制」是指經過修改以移除低分辨率紋理限制的 toy2.exe 文件。目前，如果您擁有「解鎖限制版」的 toy2.exe，是完全沒有問題的，因為 Mod 管理器在紋理方面只執行 NGN 文件的替換。不過，Mod 管理器目前正在開發衝突管理器，它將支持紋理識別，因此它自然需要自動檢測修改後的紋理是否是面向「解鎖限制版」toy2.exe 文件的高分辨率紋理。如果是，則需要自動驗證玩家是否擁有「解鎖限制版」的遊戲，以便能夠安裝相關 Mod。這一驗證過程將自動完成，無需玩家進行任何手動操作。",
+        "q3": "是否可以從關聯的遠程服務器下載 Mod？",
+        "a3": "目前還不可以，而且我认为這在目前階段沒有太大意義，況且在開發成本上非常高昂。目前只能滿足於通過應用程序自己創建壓縮為 .zip 的 Mod，並進行手動的導入和導出。不過，建立一個 Mod「創意工坊/市場」的想法仍然很有趣，這能進一步推動 Mod 在普通玩家群體中的普及。",
+        "q4": "我有義務把我的 Mod 翻譯成應用程序支持的其他語言嗎？",
+        "a4": "沒有人強求您這樣做，但這是一些小小的工作，卻能極大地豐富遊戲粉絲社區。如果您不想翻譯成應用程序的所有語言，如果您不會目標語言，可以僅限制翻譯成英文。英文是應用程序的默認語言，因此如果某個 Mod 擁有英文版本，但在您於設置中選擇的語言里不可用，該 Mod 將默認以英文顯示。如果您在翻譯某種語言時遇到困難，我只能向您推薦優秀的在線翻譯工具 DeepL (https://www.deepl.com)。",
+        "q5": "我在使用應用程序時遇到了問題，該如何反饋？",
+        "a5": "您可以直接在應用程序的 GitHub 頁面上提交 Issue，或者在社區的 Discord 服務器上給我發送消息。相關鏈接均可在「關於」標籤頁中找到。"
+    },
+    "about": {
+        "version": "版本 {version}",
+        "developed_by": "應用程序開發者：{author} ({handle})。",
+        "thanks": "特別感謝位於 {discord} 上的玩具總動員 2 社區。",
+        "discord": "Discord",
+        "license_title": "許可證",
+        "license_name": "GNU GPL v3 開源許可證",
+        "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "license_note": "注意：此許可證僅適用於本應用程序的源代碼，而不適用於 Mod 文件本身，也不適用於原版《玩具總動員 2》的遊戲文件。您可以自由分發本應用程序的任何修改版本（換句話說，即其源代碼），無論是否用於商業用途，但如果您這樣做，您的修改版本本身必須保留 GNU GPL v3 許可證，以便繼續尊重軟件自由（這是強傳染性開源的核心原則）。點擊上方的許可證鏈接可獲取更多信息。",
+        "credits_title": "致謝"
+    },
+    "resource_types": {
+        "levels": "關卡",
+        "bgm": "背景音樂",
+        "sfx": "音效",
+        "screens": "畫面",
+        "cutscenes": "過場動畫",
+        "dialogues": "對話"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "關卡",
+            "others": "其他背景音樂"
+        },
+        "cutscenes": {
+            "intro": "引入",
+            "movie_bits": "電影片段"
+        },
+        "screens": {
+            "misc": "雜項畫面",
+            "levels_loading": "關卡加載"
+        }
+    },
+    "resource_item": {
+        "levels": "關卡",
+        "screens": "畫面",
+        "bgm": "背景音樂",
+        "cutscenes": "過場動畫"
+    },
+    "screens": {
+        "misc": {
+            "intro_choose_resolution": "遊戲啟動 - 選擇分辨率",
+            "bonus_movie_awarded": "獎勵電影解鎖",
+            "boss_defeated": "首領被擊敗",
+            "congrats_50tokens": "獲得 50 枚代幣",
+            "game_won": "遊戲通關",
+            "loading": "加載中"
+        }
+    },
+    "bgm": {
+        "others": {
+            "credits": "製作人員名單",
+            "level_complete": "關卡完成",
+            "miniboss": "小首领",
+            "race": "比賽",
+            "gameover": "遊戲結束",
+            "titlescreen": "標題畫面",
+            "menus": "菜單"
+        }
+    },
+    "cutscenes": {
+        "intro": {
+            "logo_activision": "Activision 標誌",
+            "logo_disney_interactive": "Disney Interactive 标志",
+            "travellers_tales": "Travellers Tales 標誌",
+            "pixar_aliens_ts2": "第一支預告片 (皮克斯，外星人，玩具總動員 2)"
+        },
+        "movie_bits": {
+            "al_stealing_woody": "關卡 1 - 阿爾偷走胡迪",
+            "toy_gang_leaves_house": "關卡 2 - 玩具夥伴們離開家",
+            "rex_playing_game": "關卡 3 (獎勵) - 抱抱龍玩遊戲",
+            "toy_gang_across_street_night": "關卡 4 - 玩具夥伴們夜間過馬路",
+            "woody_meets_jesse": "關卡 5 - 胡迪遇到翠絲",
+            "road_accident": "關卡 6 (獎勵) - 交通事故",
+            "toy_gang_enters_atb": "關卡 7 - 玩具夥伴們進入阿爾的玩具倉庫",
+            "buzz_meets_buzz": "關卡 8 - 巴斯光年遇到另一個巴斯",
+            "buzz_leaves_atb_zurg": "關卡 9 (獎勵) - 巴斯離開玩具倉庫 (扎克天王)",
+            "toy_gang_climb_elevator": "關卡 10 - 玩具夥伴們爬電梯",
+            "woody_playing_with_jesse": "關卡 11 - 胡迪與翠絲玩耍",
+            "zurg_confronts_buzz": "關卡 12 - 扎克天王對抗巴斯",
+            "buzz_drives_car": "關卡 12 (獎勵) - 巴斯開車",
+            "toy_gang_enters_airport": "關卡 13 - 玩具夥伴們進入機場",
+            "saving_jesse": "關卡 14 - 營救翠絲",
+            "stinky_pete_defeated": "關卡 15 (獎勵 1) - 邋遢彼得被擊敗",
+            "jumping_off_plane": "關卡 15 (獎勵 2) - 跳下飛機",
+            "happy_ending": "結局動畫"
+        }
+    }
+}
