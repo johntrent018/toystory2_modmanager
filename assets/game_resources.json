@@ -53,35 +53,49 @@
         },
         "levels": {
             "common": {
-                "buzz": {
-                    "buzjmp1": "data/sfx/buzjmp1.wav",
-                    "buzfall1": "data/sfx/buzfall1.wav",
-                    "buzpush1": "data/sfx/buzpush1.wav",
-                    "BuzzClimb": "data/sfx/BuzzClimb.wav",
-                    "Buzshake": "data/sfx/Buzshake.wav",
-                    "Buzskid": "data/sfx/Buzskid.wav",
-                    "Buzwing": "data/sfx/Buzwing.wav",
-                    "BuzSpin": "data/sfx/BuzSpin.wav",
-                    "BuzTSpin": "data/sfx/BuzTSpin.wav",
-                    "BuzWhirl": "data/sfx/BuzWhirl.wav",
-                    "BuzDizzy": "data/sfx/BuzDizzy.wav",
-                    "BuzStomp": "data/sfx/BuzStomp.wav",
-                    "BuzLasr": "data/sfx/BuzLasr.wav",
-                    "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
-                    "BuzYLasr": "data/sfx/BuzYLasr.wav",
-                    "DiscFire": "data/sfx/DiscFire.wav",
-                    "buzjmp3": "data/sfx/buzjmp3.wav",
-                    "buzdie1": "data/sfx/buzdie1.wav",
-                    "BootInch": "data/sfx/BootInch.wav",
-                    "bootloop": "data/sfx/bootloop.wav",
-                    "BUZZINF": "data/sfx/BUZZINF.wav"
+                "characters": {
+                    "buzz": {
+                        "buzjmp1": "data/sfx/buzjmp1.wav",
+                        "buzfall1": "data/sfx/buzfall1.wav",
+                        "buzpush1": "data/sfx/buzpush1.wav",
+                        "BuzzClimb": "data/sfx/BuzzClimb.wav",
+                        "Buzshake": "data/sfx/Buzshake.wav",
+                        "Buzskid": "data/sfx/Buzskid.wav",
+                        "Buzwing": "data/sfx/Buzwing.wav",
+                        "BuzSpin": "data/sfx/BuzSpin.wav",
+                        "BuzTSpin": "data/sfx/BuzTSpin.wav",
+                        "BuzWhirl": "data/sfx/BuzWhirl.wav",
+                        "BuzDizzy": "data/sfx/BuzDizzy.wav",
+                        "BuzStomp": "data/sfx/BuzStomp.wav",
+                        "BuzLasr": "data/sfx/BuzLasr.wav",
+                        "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
+                        "BuzYLasr": "data/sfx/BuzYLasr.wav",
+                        "DiscFire": "data/sfx/DiscFire.wav",
+                        "buzjmp3": "data/sfx/buzjmp3.wav",
+                        "buzdie1": "data/sfx/buzdie1.wav",
+                        "BootInch": "data/sfx/BootInch.wav",
+                        "bootloop": "data/sfx/bootloop.wav",
+                        "BUZZINF": "data/sfx/BUZZINF.wav"
+                    },
+                    "rc_car": {
+                        "CarEngin": "data/sfx/CarEngin.wav",
+                        "CarSkid": "data/sfx/CarSkid.wav"
+                    }
                 },
-                "rc_car": {
-                    "CarEngin": "data/sfx/CarEngin.wav",
-                    "CarSkid": "data/sfx/CarSkid.wav"
+                "mobs": {
+                    "red_robot": {
+                        "RobBoing": "data/sfx/RobBoing.wav"
+                    },
+                    "copter_robot": {
+                        "RobCoptr": "data/sfx/RobCoptr.wav",
+                        "Rob2lasr": "data/sfx/Rob2lasr.wav"
+                    }
                 },
                 "hud": {
                     "50coins": "data/sfx/50coins.wav"
+                },
+                "others": {
+                    "PzzaTokn": "data/sfx/PzzaTokn.wav"
                 }
             },
             "1": {
@@ -92,13 +106,16 @@
             "2": {
                 "Level02": "data/sfx/Level02.wav",
                 "Inflate": "data/sfx/Inflate.wav",
-                "KiteBoss": "data/sfx/KiteBoss.wav"
+                "KiteBoss": "data/sfx/KiteBoss.wav",
+                "Mower": "data/sfx/Mower.wav"
             },
             "3": {
                 "Level03": "data/sfx/Level03.wav"
             },
             "4": {
-                "Level04": "data/sfx/Level04.wav"
+                "Level04": "data/sfx/Level04.wav",
+                "PistonDn": "data/sfx/PistonDn.wav",
+                "PistonUp": "data/sfx/PistonUp.wav"
             },
             "5": {
                 "Level05": "data/sfx/Level05.wav",
@@ -133,6 +150,7 @@
             },
             "11": {
                 "Level11": "data/sfx/Level11.wav",
+                "RabChomp": "data/sfx/RabChomp.wav",
                 "Cannon": "data/sfx/Cannon.wav",
                 "BathWatr": "data/sfx/BathWatr.wav"
             },

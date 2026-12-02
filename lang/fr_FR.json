@@ -298,36 +298,50 @@
 		},
 		"levels": {
 			"common": {
-				"buzz": {
-					"buzjmp1": "Buzz saute",
-					"buzfall1": "Buzz chute",
-					"buzpush1": "Buzz pousse quelque chose",
-					"BuzClimb": "Buzz grimpe à la corde",
-					"Buzshake": "Buzz est déséquilibré",
-					"Buzskid": "Buzz court et change rapidement de sens",
-					"Buzwing": "Buzz déploie ses ailes",
-					"BuzSpin": "Buzz tournoie (quand ?)",
-					"BuzTSpin": "Buzz tournoie une fois",
-					"BuzWhirl": "Attaque toupie de Buzz",
-					"BuzDizzy": "Buzz est tout étourdi",
-					"BuzStomp": "Buzz saute et écrase le sol",
-					"BuzLasr": "Buzz tire un laser rouge normal",
-					"BuzPwrUp": "Buzz charge son tir",
-					"BuzYLasr": "Buzz tire un laser jaune chargé",
-					"DiscFire": "Buzz tire un disque",
-					"buzjmp3": "Buzz prend des dégâts",
-					"buzdie1": "Buzz meurt",
-					"BootInch": "Buzz touche une RocketBoot",
-					"bootloop": "Bruit constant des RocketBoot",
-					"BUZZINF": "Vers l'infini et au-delà !"
+				"characters": {
+					"buzz": {
+						"buzjmp1": "Buzz saute",
+						"buzfall1": "Buzz chute",
+						"buzpush1": "Buzz pousse quelque chose",
+						"BuzClimb": "Buzz grimpe à la corde",
+						"Buzshake": "Buzz est déséquilibré",
+						"Buzskid": "Buzz court et change rapidement de sens",
+						"Buzwing": "Buzz déploie ses ailes",
+						"BuzSpin": "Buzz tournoie (quand ?)",
+						"BuzTSpin": "Buzz tournoie une fois",
+						"BuzWhirl": "Attaque toupie de Buzz",
+						"BuzDizzy": "Buzz est tout étourdi",
+						"BuzStomp": "Buzz saute et écrase le sol",
+						"BuzLasr": "Buzz tire un laser rouge normal",
+						"BuzPwrUp": "Buzz charge son tir",
+						"BuzYLasr": "Buzz tire un laser jaune chargé",
+						"DiscFire": "Buzz tire un disque",
+						"buzjmp3": "Buzz prend des dégâts",
+						"buzdie1": "Buzz meurt",
+						"BootInch": "Buzz touche une RocketBoot",
+						"bootloop": "Bruit constant des RocketBoot",
+						"BUZZINF": "Vers l'infini et au-delà !"
+					},
+					"rc_car": {
+						"CarEngin": "Karting quand il roule",
+						"CarSkid": "Karting quand il dérape"
+					}
 				},
-				"rc_car": {
-					"CarEngin": "Karting quand il roule",
-					"CarSkid": "Karting quand il dérape"
-				},
+                "mobs": {
+                    "red_robot": {
+                        "RobBoing": "Saut du robot rouge"
+                    },
+                    "copter_robot": {
+                        "RobCoptr": "Hélice du robot bleu hélicoptère",
+                        "Rob2lasr": "Tirs du robot bleu hélicoptère"
+                    }
+                },
 				"hud": {
 					"50coins": "50 pièces récoltées sur l'ATH"
-				}
+				},
+                "others": {
+                    "PzzaTokn": "Jeton Pizza Planet qui apparaît"
+                }
 			},
 			"1": {
 				"Level01": "Bruitages sur l'écran de choix du niveau",
@@ -337,13 +351,16 @@
 			"2": {
 				"Level02": "Bruitages sur l'écran de choix du niveau",
 				"Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
-                "KiteBoss": "Rire du boss Cerf-Volant"
+                "KiteBoss": "Rire du boss Cerf-Volant",
+				"Mower": "Tondeuse à gazon"
 			},
 			"3": {
 				"Level03": "Bruitages sur l'écran de choix du niveau"
 			},
 			"4": {
-				"Level04": "Bruitages sur l'écran de choix du niveau"
+				"Level04": "Bruitages sur l'écran de choix du niveau",
+				"PistonUp": "Pistons qui remontent",
+				"PistonDn": "Pistons qui écrasent"
 			},
 			"5": {
 				"Level05": "Bruitages sur l'écran de choix du niveau",
@@ -377,6 +394,7 @@
 			},
 			"11": {
 				"Level11": "Bruitages sur l'écran de choix du niveau",
+				"RabChomp": "Bruit de mâchouille des lapins",
 				"Cannon": "Boulet de canon tiré",
 				"BathWatr": "Le niveau de l'eau change"
 			},
