@@ -69,6 +69,7 @@
                     "BuzLasr": "data/sfx/BuzLasr.wav",
                     "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
                     "BuzYLasr": "data/sfx/BuzYLasr.wav",
+                    "DiscFire": "data/sfx/DiscFire.wav",
                     "buzjmp3": "data/sfx/buzjmp3.wav",
                     "buzdie1": "data/sfx/buzdie1.wav",
                     "BootInch": "data/sfx/BootInch.wav",
@@ -84,52 +85,68 @@
                 }
             },
             "1": {
-
+                "Level01": "data/sfx/Level01.wav",
+                "ElecDril": "data/sfx/ElecDril.wav",
+                "ElecSaw": "data/sfx/ElecSaw.wav"
             },
             "2": {
-
+                "Level02": "data/sfx/Level02.wav",
+                "Inflate": "data/sfx/Inflate.wav",
+                "KiteBoss": "data/sfx/KiteBoss.wav"
             },
             "3": {
-
+                "Level03": "data/sfx/Level03.wav"
             },
             "4": {
-
+                "Level04": "data/sfx/Level04.wav"
             },
             "5": {
+                "Level05": "data/sfx/Level05.wav",
+                "DuckQuak": "data/sfx/DuckQuak.wav",
                 "Ballon": "data/sfx/Ballon.wav",
                 "Clown2": "data/sfx/Clown2.wav"
             },
             "6": {
+                "Level06": "data/sfx/Level06.wav",
                 "BigWind": "data/sfx/BigWind.wav",
                 "AllBoss": "data/sfx/AllBoss.wav"
             },
             "7": {
+                "Level07": "data/sfx/Level07.wav",
+                "Cockerel": "data/sfx/Cockerel.wav",
+                "Chicken": "data/sfx/Chicken.wav",
+                "ChickSqk": "data/sfx/ChickSqk.wav",
                 "BaskBall": "data/sfx/BaskBall.wav"
             },
             "8": {
+                "Level08": "data/sfx/Level08.wav",
                 "BuggyEng": "data/sfx/BuggyEng.wav"
             },
             "9": {
-
+                "Level09": "data/sfx/Level09.wav"
             },
             "10": {
-
+                "Level10": "data/sfx/Level10.wav",
+                "MouseSqk": "data/sfx/MouseSqk.wav",
+                "LiftLoop": "data/sfx/LiftLoop.wav",
+                "LIFTSTOP": "data/sfx/LIFTSTOP.wav"
             },
             "11": {
+                "Level11": "data/sfx/Level11.wav",
                 "Cannon": "data/sfx/Cannon.wav",
                 "BathWatr": "data/sfx/BathWatr.wav"
             },
             "12": {
-
+                "Level12": "data/sfx/Level12.wav"
             },
             "13": {
-
+                "Level13": "data/sfx/Level13.wav"
             },
             "14": {
-
+                "Level14": "data/sfx/Level14.wav"
             },
             "15": {
-
+                "Level15": "data/sfx/Level15.wav"
             }
         }
     },

@@ -314,6 +314,7 @@
 					"BuzLasr": "Buzz tire un laser rouge normal",
 					"BuzPwrUp": "Buzz charge son tir",
 					"BuzYLasr": "Buzz tire un laser jaune chargé",
+					"DiscFire": "Buzz tire un disque",
 					"buzjmp3": "Buzz prend des dégâts",
 					"buzdie1": "Buzz meurt",
 					"BootInch": "Buzz touche une RocketBoot",
@@ -328,34 +329,69 @@
 					"50coins": "50 pièces récoltées sur l'ATH"
 				}
 			},
-			"1": {},
-			"2": {},
-			"3": {},
-			"4": {},
+			"1": {
+				"Level01": "Bruitages sur l'écran de choix du niveau",
+				"ElecDril": "Perceuses dans le garage",
+				"ElecSaw": "Scies dans le garage"
+			},
+			"2": {
+				"Level02": "Bruitages sur l'écran de choix du niveau",
+				"Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
+                "KiteBoss": "Rire du boss Cerf-Volant"
+			},
+			"3": {
+				"Level03": "Bruitages sur l'écran de choix du niveau"
+			},
+			"4": {
+				"Level04": "Bruitages sur l'écran de choix du niveau"
+			},
 			"5": {
+				"Level05": "Bruitages sur l'écran de choix du niveau",
+				"DuckQuak": "Canard (Maman + bébés)",
 				"Ballon": "Ballons qui se gonflent",
-				"Clown2": "Rire du boss clown"
+				"Clown2": "Rire du boss Clown"
 			},
 			"6": {
-				"BigWind": "Vent sur l'écran de choix du niveau",
-				"AllBoss": "Rire du boss poubelle"
+				"Level06": "Bruitages sur l'écran de choix du niveau",
+				"AllBoss": "Rire du boss Poubelle"
 			},
 			"7": {
+				"Level07": "Bruitages sur l'écran de choix du niveau",
+                "Cockerel": "Papa Coq",
+                "Chicken": "Maman Poule",
+                "ChickSqk": "Bébé Poussin",
 				"BaskBall": "Ballon de basket-ball qui rebondit"
 			},
 			"8": {
+				"Level08": "Bruitages sur l'écran de choix du niveau",
 				"BuggyEng": "Moteur du Buggy du boss"
 			},
-			"9": {},
-			"10": {},
+			"9": {
+				"Level09": "Bruitages sur l'écran de choix du niveau"
+			},
+			"10": {
+				"Level10": "Bruitages sur l'écran de choix du niveau",
+				"MouseSqk": "Bruit des souriceaux",
+                "LiftLoop": "Ascenseur qui bouge",
+                "LIFTSTOP": "Ascenseur qui s'arrête"
+			},
 			"11": {
+				"Level11": "Bruitages sur l'écran de choix du niveau",
 				"Cannon": "Boulet de canon tiré",
 				"BathWatr": "Le niveau de l'eau change"
 			},
-			"12": {},
-			"13": {},
-			"14": {},
-			"15": {}
+			"12": {
+				"Level12": "Bruitages sur l'écran de choix du niveau"
+			},
+			"13": {
+				"Level13": "Bruitages sur l'écran de choix du niveau"
+			},
+			"14": {
+				"Level14": "Bruitages sur l'écran de choix du niveau"
+			},
+			"15": {
+				"Level15": "Bruitages sur l'écran de choix du niveau"
+			}
 		}
 	}
 }
