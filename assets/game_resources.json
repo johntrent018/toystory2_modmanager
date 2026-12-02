@@ -45,6 +45,93 @@
         }
     },
     "sfx": {
+        "interface": {
+            "buzbrth1": "data/sfx/buzbrth1.wav",
+            "buzbrth2": "data/sfx/buzbrth2.wav",
+            "BoxFall": "data/sfx/BoxFall.wav",
+            "Cancel": "data/sfx/Cancel.wav"
+        },
+        "levels": {
+            "common": {
+                "buzz": {
+                    "buzjmp1": "data/sfx/buzjmp1.wav",
+                    "buzfall1": "data/sfx/buzfall1.wav",
+                    "buzpush1": "data/sfx/buzpush1.wav",
+                    "BuzzClimb": "data/sfx/BuzzClimb.wav",
+                    "Buzshake": "data/sfx/Buzshake.wav",
+                    "Buzskid": "data/sfx/Buzskid.wav",
+                    "Buzwing": "data/sfx/Buzwing.wav",
+                    "BuzSpin": "data/sfx/BuzSpin.wav",
+                    "BuzTSpin": "data/sfx/BuzTSpin.wav",
+                    "BuzWhirl": "data/sfx/BuzWhirl.wav",
+                    "BuzDizzy": "data/sfx/BuzDizzy.wav",
+                    "BuzStomp": "data/sfx/BuzStomp.wav",
+                    "BuzLasr": "data/sfx/BuzLasr.wav",
+                    "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
+                    "BuzYLasr": "data/sfx/BuzYLasr.wav",
+                    "buzjmp3": "data/sfx/buzjmp3.wav",
+                    "buzdie1": "data/sfx/buzdie1.wav",
+                    "BootInch": "data/sfx/BootInch.wav",
+                    "bootloop": "data/sfx/bootloop.wav",
+                    "BUZZINF": "data/sfx/BUZZINF.wav"
+                },
+                "rc_car": {
+                    "CarEngin": "data/sfx/CarEngin.wav",
+                    "CarSkid": "data/sfx/CarSkid.wav"
+                },
+                "hud": {
+                    "50coins": "data/sfx/50coins.wav"
+                }
+            },
+            "1": {
+
+            },
+            "2": {
+
+            },
+            "3": {
+
+            },
+            "4": {
+
+            },
+            "5": {
+                "Ballon": "data/sfx/Ballon.wav",
+                "Clown2": "data/sfx/Clown2.wav"
+            },
+            "6": {
+                "BigWind": "data/sfx/BigWind.wav",
+                "AllBoss": "data/sfx/AllBoss.wav"
+            },
+            "7": {
+                "BaskBall": "data/sfx/BaskBall.wav"
+            },
+            "8": {
+                "BuggyEng": "data/sfx/BuggyEng.wav"
+            },
+            "9": {
+
+            },
+            "10": {
+
+            },
+            "11": {
+                "Cannon": "data/sfx/Cannon.wav",
+                "BathWatr": "data/sfx/BathWatr.wav"
+            },
+            "12": {
+
+            },
+            "13": {
+
+            },
+            "14": {
+
+            },
+            "15": {
+
+            }
+        }
     },
     "cutscenes": {
         "intro": {

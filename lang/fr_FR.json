@@ -288,5 +288,86 @@
       "jumping_off_plane": "Niveau 15 (Bonus 2) - Saut de l'avion",
       "happy_ending": "Cinématique de fin"
     }
+  },
+  "sfx": {
+    "interface": {
+      "buzbrth1": "Déplacement du curseur dans les menus",
+      "buzbrth2": "Déplacement du curseur dans les menus (2)",
+      "BoxFall": "Validation et retour au menu précédent",
+      "Cancel": "Annulation et retour au menu précédent"
+    },
+    "levels": {
+      "common": {
+        "buzz": {
+          "buzjmp1": "Buzz saute",
+          "buzfall1": "Buzz chute",
+          "buzpush1": "Buzz pousse quelque chose",
+          "BuzClimb": "Buzz grimpe à la corde",
+          "Buzshake": "Buzz est déséquilibré",
+          "Buzskid": "Buzz court et change rapidement de sens",
+          "Buzwing": "Buzz déploie ses ailes",
+          "BuzSpin": "Buzz tournoie (quand ?)",
+          "BuzTSpin": "Buzz tournoie une fois",
+          "BuzWhirl": "Attaque toupie de Buzz",
+          "BuzDizzy": "Buzz est tout étourdi",
+          "BuzStomp": "Buzz saute et écrase le sol",
+          "BuzLasr": "Buzz tire un laser rouge normal",
+          "BuzPwrUp": "Buzz charge son tir",
+          "BuzYLasr": "Buzz tire un laser jaune chargé",
+          "buzjmp3": "Buzz prend des dégâts",
+          "buzdie1": "Buzz meurt",
+          "BootInch": "Buzz touche une RocketBoot",
+          "bootloop": "Bruit constant des RocketBoot",
+          "BUZZINF": "Vers l'infini et au-delà !"
+        },
+        "rc_car": {
+          "CarEngin": "Karting quand il roule",
+          "CarSkid": "Karting quand il dérape"
+        },
+        "hud": {
+          "50coins": "50 pièces récoltées sur l'ATH"
+        }
+      },
+      "1": {},
+      "2": {},
+      "3": {},
+      "4": {},
+      "5": {
+        "Ballon": "Ballons qui se gonflent",
+        "Clown2": "Rire du boss clown"
+      },
+      "6": {
+        "BigWind": "Vent sur l'écran de choix du niveau",
+        "AllBoss": "Rire du boss poubelle"
+      },
+      "7": {
+        "BaskBall": "Ballon de basket-ball qui rebondit"
+      },
+      "8": {
+        "BuggyEng": "Moteur du Buggy du boss"
+      },
+      "9": {
+
+      },
+      "10": {
+
+      },
+      "11": {
+        "Cannon": "Boulet de canon tiré",
+        "BathWatr": "Le niveau de l'eau change"
+      },
+      "12": {
+
+      },
+      "13": {
+
+      },
+      "14": {
+
+      },
+      "15": {
+
+      }
+    }
   }
 }
