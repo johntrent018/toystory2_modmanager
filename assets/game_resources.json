@@ -49,50 +49,135 @@
             "buzbrth1": "data/sfx/buzbrth1.wav",
             "buzbrth2": "data/sfx/buzbrth2.wav",
             "BoxFall": "data/sfx/BoxFall.wav",
-            "Cancel": "data/sfx/Cancel.wav"
+            "Cancel": "data/sfx/Cancel.wav",
+            "Pickup1": "data/sfx/Pickup1.wav",
+            "Pickup5": "data/sfx/Pickup5.wav"
+        },
+        "characters": {
+            "buzz": {
+                "buzjmp1": "data/sfx/buzjmp1.wav",
+                "buzfall1": "data/sfx/buzfall1.wav",
+                "Splat": "data/sfx/Splat.wav",
+                "buzpush1": "data/sfx/buzpush1.wav",
+                "BuzzClimb": "data/sfx/BuzzClimb.wav",
+                "Buzshake": "data/sfx/Buzshake.wav",
+                "Buzskid": "data/sfx/Buzskid.wav",
+                "Buzwing": "data/sfx/Buzwing.wav",
+                "BuzSpin": "data/sfx/BuzSpin.wav",
+                "BuzTSpin": "data/sfx/BuzTSpin.wav",
+                "BuzWhirl": "data/sfx/BuzWhirl.wav",
+                "BuzDizzy": "data/sfx/BuzDizzy.wav",
+                "BuzStomp": "data/sfx/BuzStomp.wav",
+                "SprngJmp": "data/sfx/SprngJmp.wav",
+                "BuzLasr": "data/sfx/BuzLasr.wav",
+                "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
+                "BuzYLasr": "data/sfx/BuzYLasr.wav",
+                "buzjmp3": "data/sfx/buzjmp3.wav",
+                "buzdie1": "data/sfx/buzdie1.wav",
+                "BootInch": "data/sfx/BootInch.wav",
+                "bootloop": "data/sfx/bootloop.wav",
+                "DiscFire": "data/sfx/DiscFire.wav",
+                "GrapHook": "data/sfx/GrapHook.wav",
+                "GrapLoop": "data/sfx/GrapLoop.wav",
+                "GravBoot": "data/sfx/GravBoot.wav",
+                "UnderWatr": "data/sfx/UnderWatr.wav",
+                "BUZZINF": "data/sfx/BUZZINF.wav"
+            },
+            "rex": {
+
+            },
+            "hamm": {
+
+            },
+            "bopeep": {
+                "USBOP2": "data/sfx/USBOP2.wav",
+                "USBOP4": "data/sfx/USBOP4.wav",
+                "USBOP5": "data/sfx/USBOP5.wav"
+            },
+            "rc_car": {
+                "CarEngin": "data/sfx/CarEngin.wav",
+                "CarSkid": "data/sfx/CarSkid.wav"
+            },
+            "mrpotatohead": {
+
+            },
+            "seargent": {
+
+            },
+            "slinky": {
+
+            },
+            "foremane_tike": {
+
+            },
+            "mother_duck": {
+
+            },
+            "mother_chicken": {
+                "Chicken": "data/sfx/Chicken.wav"
+            },
+            "dad_chicken": {
+                "Cockerel": "data/sfx/Cockerel.wav"
+            },
+            "alien_mothership": {
+
+            },
+            "ufo": {
+                "UfoLoop": "data/sfx/UfoLoop.wav"
+            },
+            "mother_mouse": {
+                
+            },
+            "dad_mouse": {
+
+            },
+            "jessie": {
+
+            },
+            "bullseye": {
+                "HorsShoe": "data/sfx/HorsShoe.wav"
+            },
+            "pilot_tike": {
+
+            },
+            "rocky_gibraltar": {
+
+            },
+            "luggage_tike": {
+
+            }
+        },
+        "enemies": {
+            "mobs": {
+                "copter_robot": {
+                    "RobCoptr": "data/sfx/RobCoptr.wav",
+                    "Rob2lasr": "data/sfx/Rob2lasr.wav"
+                },
+                "red_robot": {
+                    "RobBoing": "data/sfx/RobBoing.wav"
+                },
+                "flying_chicken": {},
+                "boxplane": {
+                    "ToyPlane": "data/sfx/ToyPlane.wav"
+                }
+            },
+            "bosses": {
+                "KiteBoss": "data/sfx/KiteBoss.wav",
+                "Clown2": "data/sfx/Clown2.wav",
+                "AllBoss": "data/sfx/AllBoss.wav",
+                "TrashLid": "data/sfx/TrashLid.wav",
+                "BuggyEng": "data/sfx/BuggyEng.wav",
+                "SpdrMove": "data/sfx/SpdrMove.wav",
+                "SpdrRoar": "data/sfx/SpdrRoar.wav",
+                "SprdDie": "data/sfx/SprdDie.wav"
+            }
         },
         "levels": {
             "common": {
-                "characters": {
-                    "buzz": {
-                        "buzjmp1": "data/sfx/buzjmp1.wav",
-                        "buzfall1": "data/sfx/buzfall1.wav",
-                        "buzpush1": "data/sfx/buzpush1.wav",
-                        "BuzzClimb": "data/sfx/BuzzClimb.wav",
-                        "Buzshake": "data/sfx/Buzshake.wav",
-                        "Buzskid": "data/sfx/Buzskid.wav",
-                        "Buzwing": "data/sfx/Buzwing.wav",
-                        "BuzSpin": "data/sfx/BuzSpin.wav",
-                        "BuzTSpin": "data/sfx/BuzTSpin.wav",
-                        "BuzWhirl": "data/sfx/BuzWhirl.wav",
-                        "BuzDizzy": "data/sfx/BuzDizzy.wav",
-                        "BuzStomp": "data/sfx/BuzStomp.wav",
-                        "BuzLasr": "data/sfx/BuzLasr.wav",
-                        "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
-                        "BuzYLasr": "data/sfx/BuzYLasr.wav",
-                        "DiscFire": "data/sfx/DiscFire.wav",
-                        "buzjmp3": "data/sfx/buzjmp3.wav",
-                        "buzdie1": "data/sfx/buzdie1.wav",
-                        "BootInch": "data/sfx/BootInch.wav",
-                        "bootloop": "data/sfx/bootloop.wav",
-                        "BUZZINF": "data/sfx/BUZZINF.wav"
-                    },
-                    "rc_car": {
-                        "CarEngin": "data/sfx/CarEngin.wav",
-                        "CarSkid": "data/sfx/CarSkid.wav"
-                    }
-                },
-                "mobs": {
-                    "red_robot": {
-                        "RobBoing": "data/sfx/RobBoing.wav"
-                    },
-                    "copter_robot": {
-                        "RobCoptr": "data/sfx/RobCoptr.wav",
-                        "Rob2lasr": "data/sfx/Rob2lasr.wav"
-                    }
-                },
                 "hud": {
-                    "50coins": "data/sfx/50coins.wav"
+                    "50coins": "data/sfx/50coins.wav",
+                    "TextBox1": "data/sfx/TextBox1.wav",
+                    "TextBox2": "data/sfx/TextBox2.wav"
                 },
                 "others": {
                     "PzzaTokn": "data/sfx/PzzaTokn.wav"
@@ -105,8 +190,9 @@
             },
             "2": {
                 "Level02": "data/sfx/Level02.wav",
+                "SoldrHuh": "data/sfx/SoldrHuh.wav",
+                "SoldrYes": "data/sfx/SoldrYes.wav",
                 "Inflate": "data/sfx/Inflate.wav",
-                "KiteBoss": "data/sfx/KiteBoss.wav",
                 "Mower": "data/sfx/Mower.wav"
             },
             "3": {
@@ -120,24 +206,21 @@
             "5": {
                 "Level05": "data/sfx/Level05.wav",
                 "DuckQuak": "data/sfx/DuckQuak.wav",
-                "Ballon": "data/sfx/Ballon.wav",
-                "Clown2": "data/sfx/Clown2.wav"
+                "Ballon": "data/sfx/Ballon.wav"
             },
             "6": {
-                "Level06": "data/sfx/Level06.wav",
-                "BigWind": "data/sfx/BigWind.wav",
-                "AllBoss": "data/sfx/AllBoss.wav"
+                "Level06": "data/sfx/Level06.wav"
             },
             "7": {
                 "Level07": "data/sfx/Level07.wav",
-                "Cockerel": "data/sfx/Cockerel.wav",
-                "Chicken": "data/sfx/Chicken.wav",
                 "ChickSqk": "data/sfx/ChickSqk.wav",
-                "BaskBall": "data/sfx/BaskBall.wav"
+                "BaskBall": "data/sfx/BaskBall.wav",
+                "TennisBl": "data/sfx/TennisBl.wav"
             },
             "8": {
                 "Level08": "data/sfx/Level08.wav",
-                "BuggyEng": "data/sfx/BuggyEng.wav"
+                "USALI01": "data/sfx/USALI01.wav",
+                "USALI02": "data/sfx/USALI02.wav"
             },
             "9": {
                 "Level09": "data/sfx/Level09.wav"
@@ -152,16 +235,19 @@
                 "Level11": "data/sfx/Level11.wav",
                 "RabChomp": "data/sfx/RabChomp.wav",
                 "Cannon": "data/sfx/Cannon.wav",
+                "ToyTrain": "data/sfx/ToyTrain.wav",
                 "BathWatr": "data/sfx/BathWatr.wav"
             },
             "12": {
                 "Level12": "data/sfx/Level12.wav"
             },
             "13": {
-                "Level13": "data/sfx/Level13.wav"
+                "Level13": "data/sfx/Level13.wav",
+                "PickAxe": "data/sfx/PickAxe.wav"
             },
             "14": {
-                "Level14": "data/sfx/Level14.wav"
+                "Level14": "data/sfx/Level14.wav",
+                "Helicopt": "data/sfx/Helicopt.wav"
             },
             "15": {
                 "Level15": "data/sfx/Level15.wav"

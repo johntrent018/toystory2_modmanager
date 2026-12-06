@@ -294,50 +294,135 @@
 			"buzbrth1": "Déplacement du curseur dans les menus",
 			"buzbrth2": "Déplacement du curseur dans les menus (2)",
 			"BoxFall": "Validation et retour au menu précédent",
-			"Cancel": "Annulation et retour au menu précédent"
+			"Cancel": "Annulation et retour au menu précédent",
+            "Pickup1": "Sélection dans le menu Pause",
+            "Pickup5": "Retour en arrière dans le menu Pause"
+		},
+		"characters": {
+			"buzz": {
+				"buzjmp1": "Buzz saute",
+				"buzfall1": "Buzz chute",
+				"Splat": "Buzz patauge dans la boue/sable",
+				"buzpush1": "Buzz pousse quelque chose",
+				"BuzClimb": "Buzz grimpe à la corde",
+				"Buzshake": "Buzz est déséquilibré",
+				"Buzskid": "Buzz court et change rapidement de sens",
+				"Buzwing": "Buzz déploie ses ailes",
+				"BuzSpin": "Buzz tournoie (quand ?)",
+				"BuzTSpin": "Buzz tournoie une fois",
+				"BuzWhirl": "Attaque toupie de Buzz",
+				"BuzDizzy": "Buzz est tout étourdi",
+				"BuzStomp": "Buzz saute et écrase le sol",
+				"SprngJmp": "Buzz est catapulté",
+				"BuzLasr": "Buzz tire un laser rouge normal",
+				"BuzPwrUp": "Buzz charge son tir",
+				"BuzYLasr": "Buzz tire un laser jaune chargé",
+				"buzjmp3": "Buzz prend des dégâts",
+				"buzdie1": "Buzz meurt",
+				"BootInch": "Buzz touche une Rocket boot",
+				"bootloop": "Bruit constant des Rocket boot",
+				"DiscFire": "Buzz tire un disque",
+				"GrapHook": "Le grappin agrippe une cible",
+				"GrapLoop": "Le grappin tire Buzz vers la cible",
+				"GravBoot": "Bruit des Hover boots",
+				"UnderWatr": "Bruit d'ambiance sous l'eau",
+				"BUZZINF": "Vers l'infini et au-delà !"
+			},
+			"rex": {
+
+            },
+            "hamm": {
+
+            },
+            "bopeep": {
+                "USBOP2": "La bergère appelle Buzz",
+                "USBOP4": "La bergère demande à Buzz de trouver ses moutons",
+                "USBOP5": "La bergère remercie Buzz de l'avoir aidé"
+            },
+            "rc_car": {
+                "CarEngin": "data/sfx/CarEngin.wav",
+                "CarSkid": "data/sfx/CarSkid.wav"
+            },
+            "mrpotatohead": {
+
+            },
+            "seargent": {
+
+            },
+            "slinky": {
+
+            },
+            "foremane_tike": {
+
+            },
+            "mother_duck": {
+
+            },
+            "mother_chicken": {
+                "Chicken": "Maman Poule"
+            },
+            "dad_chicken": {
+                "Cockerel": "Papa Coq"
+            },
+            "alien_mothership": {
+
+            },
+            "ufo": {
+                "UfoLoop": "Bruit de l'ovni durant la course"
+            },
+            "mother_mouse": {
+                
+            },
+            "dad_mouse": {
+
+            },
+            "jessie": {
+
+            },
+            "bullseye": {
+				"HorsShoe": "Bruit de Pile-Poil"
+            },
+            "pilot_tike": {
+
+            },
+            "rocky_gibraltar": {
+
+            },
+            "luggage_tike": {
+
+            }
+		},
+		"enemies": {
+			"mobs": {
+				"copter_robot": {
+					"RobCoptr": "data/sfx/RobCoptr.wav",
+					"Rob2lasr": "data/sfx/Rob2lasr.wav"
+				},
+				"red_robot": {
+					"RobBoing": "data/sfx/RobBoing.wav"
+				},
+				"flying_chicken": {},
+				"boxplane": {
+					"ToyPlane": "data/sfx/ToyPlane.wav"
+				}
+			},
+			"bosses": {
+                "KiteBoss": "Rire du boss Cerf-Volant",
+				"Clown2": "Rire du boss Clown",
+				"AllBoss": "Rire du boss Poubelle",
+                "TrashLid": "Couvercle de poubelle du boss",
+				"BuggyEng": "Moteur du Buggy du boss",
+                "SpdrMove": "Boss araignée qui se déplace",
+                "SpdrRoar": "Boss araignée qui crie",
+                "SprdDie": "Boss araignée qui meurt"
+			}
 		},
 		"levels": {
 			"common": {
-				"characters": {
-					"buzz": {
-						"buzjmp1": "Buzz saute",
-						"buzfall1": "Buzz chute",
-						"buzpush1": "Buzz pousse quelque chose",
-						"BuzClimb": "Buzz grimpe à la corde",
-						"Buzshake": "Buzz est déséquilibré",
-						"Buzskid": "Buzz court et change rapidement de sens",
-						"Buzwing": "Buzz déploie ses ailes",
-						"BuzSpin": "Buzz tournoie (quand ?)",
-						"BuzTSpin": "Buzz tournoie une fois",
-						"BuzWhirl": "Attaque toupie de Buzz",
-						"BuzDizzy": "Buzz est tout étourdi",
-						"BuzStomp": "Buzz saute et écrase le sol",
-						"BuzLasr": "Buzz tire un laser rouge normal",
-						"BuzPwrUp": "Buzz charge son tir",
-						"BuzYLasr": "Buzz tire un laser jaune chargé",
-						"DiscFire": "Buzz tire un disque",
-						"buzjmp3": "Buzz prend des dégâts",
-						"buzdie1": "Buzz meurt",
-						"BootInch": "Buzz touche une RocketBoot",
-						"bootloop": "Bruit constant des RocketBoot",
-						"BUZZINF": "Vers l'infini et au-delà !"
-					},
-					"rc_car": {
-						"CarEngin": "Karting quand il roule",
-						"CarSkid": "Karting quand il dérape"
-					}
-				},
-                "mobs": {
-                    "red_robot": {
-                        "RobBoing": "Saut du robot rouge"
-                    },
-                    "copter_robot": {
-                        "RobCoptr": "Hélice du robot bleu hélicoptère",
-                        "Rob2lasr": "Tirs du robot bleu hélicoptère"
-                    }
-                },
 				"hud": {
-					"50coins": "50 pièces récoltées sur l'ATH"
+					"50coins": "50 pièces récoltées sur l'ATH",
+                    "TextBox1": "Boîte de dialogue qui apparaît",
+                    "TextBox2": "Boîte de dialogue qui disparaît"
 				},
                 "others": {
                     "PzzaTokn": "Jeton Pizza Planet qui apparaît"
@@ -350,8 +435,9 @@
 			},
 			"2": {
 				"Level02": "Bruitages sur l'écran de choix du niveau",
+				"SoldrHuh": "Cri d'un petit soldat",
+				"SoldrYes": "Petit soldat récolté",
 				"Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
-                "KiteBoss": "Rire du boss Cerf-Volant",
 				"Mower": "Tondeuse à gazon"
 			},
 			"3": {
@@ -365,23 +451,21 @@
 			"5": {
 				"Level05": "Bruitages sur l'écran de choix du niveau",
 				"DuckQuak": "Canard (Maman + bébés)",
-				"Ballon": "Ballons qui se gonflent",
-				"Clown2": "Rire du boss Clown"
+				"Ballon": "Ballons qui se gonflent"
 			},
 			"6": {
-				"Level06": "Bruitages sur l'écran de choix du niveau",
-				"AllBoss": "Rire du boss Poubelle"
+				"Level06": "Bruitages sur l'écran de choix du niveau"
 			},
 			"7": {
 				"Level07": "Bruitages sur l'écran de choix du niveau",
-                "Cockerel": "Papa Coq",
-                "Chicken": "Maman Poule",
                 "ChickSqk": "Bébé Poussin",
-				"BaskBall": "Ballon de basket-ball qui rebondit"
+				"BaskBall": "Ballon de basket-ball qui rebondit",
+                "TennisBl": "Balle de tennis tirée"
 			},
 			"8": {
 				"Level08": "Bruitages sur l'écran de choix du niveau",
-				"BuggyEng": "Moteur du Buggy du boss"
+                "USALI01": "Bruit n°1 des aliens quand on les récolte",
+                "USALI02": "Bruit n°2 des aliens quand on les récolte"
 			},
 			"9": {
 				"Level09": "Bruitages sur l'écran de choix du niveau"
@@ -396,16 +480,19 @@
 				"Level11": "Bruitages sur l'écran de choix du niveau",
 				"RabChomp": "Bruit de mâchouille des lapins",
 				"Cannon": "Boulet de canon tiré",
+                "ToyTrain": "Train qui siffle",
 				"BathWatr": "Le niveau de l'eau change"
 			},
 			"12": {
 				"Level12": "Bruitages sur l'écran de choix du niveau"
 			},
 			"13": {
-				"Level13": "Bruitages sur l'écran de choix du niveau"
+				"Level13": "Bruitages sur l'écran de choix du niveau",
+				"PickAxe": "Pioche de Papy Pépite"
 			},
 			"14": {
-				"Level14": "Bruitages sur l'écran de choix du niveau"
+				"Level14": "Bruitages sur l'écran de choix du niveau",
+				"Helicopt": "Bruit de l'hélicoptère"
 			},
 			"15": {
 				"Level15": "Bruitages sur l'écran de choix du niveau"
