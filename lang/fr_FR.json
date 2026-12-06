@@ -251,7 +251,7 @@
       "game_won": "Jeu fini",
       "loading": "Chargement"
     },
-    "loading_levels_label": "Chargement - {level}"
+    "loading_levels_label": "{level}"
   },
   "bgm": {
     "others": {

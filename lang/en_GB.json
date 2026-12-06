@@ -251,7 +251,7 @@
 			"game_won": "Game won",
 			"loading": "Loading"
 		},
-		"loading_levels_label": "Loading - {level}"
+		"loading_levels_label": "{level}"
 	},
 	"bgm": {
 		"others": {
