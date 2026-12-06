@@ -253,15 +253,18 @@
 	},
 	"sfx": {
 		"interface": {
+			"_name": "Éléments sonores des menus",
 			"buzbrth1": "Déplacement du curseur dans les menus",
 			"buzbrth2": "Déplacement du curseur dans les menus (2)",
 			"BoxFall": "Validation et retour au menu précédent",
 			"Cancel": "Annulation et retour au menu précédent",
-            "Pickup1": "Sélection dans le menu Pause",
-            "Pickup5": "Retour en arrière dans le menu Pause"
+			"Pickup1": "Sélection dans le menu Pause",
+			"Pickup5": "Retour en arrière dans le menu Pause"
 		},
 		"characters": {
+			"_name": "Personnages",
 			"buzz": {
+				"_name": "Buzz l'éclair",
 				"buzjmp1": "Buzz saute",
 				"buzfall1": "Buzz chute",
 				"Splat": "Buzz patauge dans la boue/sable",
@@ -290,93 +293,121 @@
 				"UnderWatr": "Bruit d'ambiance sous l'eau",
 				"BUZZINF": "Vers l'infini et au-delà !"
 			},
-			"rex": {
-
-            },
-            "hamm": {
-
-            },
-            "bopeep": {
-                "USBOP2": "La bergère appelle Buzz",
-                "USBOP4": "La bergère demande à Buzz de trouver ses moutons",
-                "USBOP5": "La bergère remercie Buzz de l'avoir aidé"
-            },
-            "rc_car": {
-                "CarEngin": "data/sfx/CarEngin.wav",
-                "CarSkid": "data/sfx/CarSkid.wav"
-            },
-            "mrpotatohead": {
-
-            },
-            "seargent": {
-
-            },
-            "slinky": {
-
-            },
-            "foremane_tike": {
-
-            },
-            "mother_duck": {
-
-            },
-            "mother_chicken": {
-                "Chicken": "Maman Poule"
-            },
-            "dad_chicken": {
-                "Cockerel": "Papa Coq"
-            },
-            "alien_mothership": {
-
-            },
-            "ufo": {
-                "UfoLoop": "Bruit de l'ovni durant la course"
-            },
-            "mother_mouse": {
-                
-            },
-            "dad_mouse": {
-
-            },
-            "jessie": {
-
-            },
-            "bullseye": {
-				"HorsShoe": "Bruit de Pile-Poil"
-            },
-            "pilot_tike": {
-
-            },
-            "rocky_gibraltar": {
-
-            },
-            "luggage_tike": {
-
-            }
+			"bopeep": {
+				"_name": "Bo la bergère",
+				"USBOP2": "La bergère appelle Buzz",
+				"USBOP4": "La bergère demande à Buzz de trouver ses moutons",
+				"USBOP5": "La bergère remercie Buzz de l'avoir aidé"
+			},
+			"rc_car": {
+				"_name": "Karting la voiture de course",
+				"CarEngin": "data/sfx/CarEngin.wav",
+				"CarSkid": "data/sfx/CarSkid.wav"
+			},
+			"mother_chicken": {
+				"_name": "Maman Poule",
+				"Chicken": "Maman Poule qui fait côt-côt quand on lui parle"
+			},
+			"dad_chicken": {
+				"_name": "Papa Coq",
+				"Cockerel": "Papa Coq qui chante quand on lui parle"
+			},
+			"ufo": {
+				"_name": "L'alien qui fait la course",
+				"UfoLoop": "Bruit de l'ovni durant la course"
+			},
+			"bullseye": {
+				"_name": "Pile-Poil",
+				"HorsShoe": "Pile-Poil qui hennit quand on lui parle"
+			}
 		},
 		"enemies": {
-			"mobs": {
+			"_name": "Ennemis",
+			"elements": {
 				"copter_robot": {
+					"_name": "Robot bleu qui vole",
 					"RobCoptr": "data/sfx/RobCoptr.wav",
 					"Rob2lasr": "data/sfx/Rob2lasr.wav"
 				},
-				"red_robot": {
-					"RobBoing": "data/sfx/RobBoing.wav"
+				"jumper": {
+					"_name": "Robot rouge qui bondit",
+					"RobBoing": "Robot rouge qui bondit"
 				},
-				"flying_chicken": {},
-				"boxplane": {
-					"ToyPlane": "data/sfx/ToyPlane.wav"
+				"lawnmower": {
+
+				},
+				"zurgcar": {
+
+				},
+				"laser_chicken": {
+
+				},
+				"planebox": {
+					"_name": "Avion à réaction jaune sortant de sa boîte",
+					"ToyPlane": "Avion à réaction jaune sortant de sa boîte"
+				},
+				"bomber_boat": {
+
+				},
+				"zurg_warrior": {
+
+				},
+				"snake": {
+
+				},
+				"tinrobot": {
+					"_name": "Robot en fer blanc",
+					"RobHit": "Robot qui subit des dégâts par Buzz",
+					"RoboWhir": "Robot qui poursuit Buzz",
+					"RobWind": "Clé dans le dos du robot qui le remonte"
+				},
+				"zurgkite": {
+					"_name": "Cerf-volant Zurg",
+					"KiteBoss": "Rire du boss Cerf-Volant"
+				},
+				"bomberplane": {
+					"_name": "Bombardier"
+				},
+				"jackhammer": {
+					"_name": "Marteau-piqueur"
+				},
+				"clown": {
+					"_name": "Toupie-Clown",
+					"Clown2": "Rire du boss Toupie-Clown"
+				},
+				"slime_monster": {
+					"_name": "Monstre Poubelle",
+					"AllBoss": "Rire du boss",
+					"TrashLid": "Couvercle de la poubelle qui tombe au sol"
+				},
+				"buggybuzz": {
+					"_name": "Dinosaure"
+				},
+				"buggy_buzz": {
+					"_name": "Buzz l'éclair en Buggy",
+					"BuggyEng": "Moteur du Buggy du boss"
+				},
+				"laser_mothership": {
+					"_name": "Vaisseau-mère"
+				},
+				"spider_gunro": {
+					"_name": "Araignée",
+					"SpdrMove": "Boss araignée qui se déplace",
+					"SpdrRoar": "Boss araignée qui crie",
+					"SprdDie": "Boss araignée qui meurt"
+				},
+				"outlaw": {
+					"_name": "Hors-la-loi"
+				},
+				"emperor_zurg": {
+					"_name": "Le maléfique empereur Zurg"
+				},
+				"stinkypete": {
+					"_name": "Papy Pépite"
+				},
+				"blacksmith": {
+					"_name": "Maréchal ferrant"
 				}
-			},
-			"bosses": {
-                "KiteBoss": "Rire du boss Cerf-Volant",
-				"Clown2": "Rire du boss Clown",
-				"AllBoss": "Rire du boss Poubelle",
-                "TrashLid": "Couvercle de poubelle du boss",
-				"BuggyEng": "Moteur du Buggy du boss",
-                "SpdrMove": "Boss araignée qui se déplace",
-                "SpdrRoar": "Boss araignée qui crie",
-                "SprdDie": "Boss araignée qui meurt"
 			}
 		},
 		"levels": {

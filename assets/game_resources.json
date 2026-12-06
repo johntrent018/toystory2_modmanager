@@ -46,6 +46,7 @@
     },
     "sfx": {
         "interface": {
+			"_icon": false,
             "buzbrth1": "data/sfx/buzbrth1.wav",
             "buzbrth2": "data/sfx/buzbrth2.wav",
             "BoxFall": "data/sfx/BoxFall.wav",
@@ -55,6 +56,7 @@
         },
         "characters": {
             "buzz": {
+                "_icon": "assets/icons/characters/buzz.ico",
                 "buzjmp1": "data/sfx/buzjmp1.wav",
                 "buzfall1": "data/sfx/buzfall1.wav",
                 "Splat": "data/sfx/Splat.wav",
@@ -83,112 +85,142 @@
                 "UnderWatr": "data/sfx/UnderWatr.wav",
                 "BUZZINF": "data/sfx/BUZZINF.wav"
             },
-            "rex": {
-
-            },
-            "hamm": {
-
-            },
             "bopeep": {
+                "_icon": "assets/icons/characters/bopeep.ico",
                 "USBOP2": "data/sfx/USBOP2.wav",
                 "USBOP4": "data/sfx/USBOP4.wav",
                 "USBOP5": "data/sfx/USBOP5.wav"
             },
             "rc_car": {
+                "_icon": "assets/icons/characters/rc_car.ico",
                 "CarEngin": "data/sfx/CarEngin.wav",
                 "CarSkid": "data/sfx/CarSkid.wav"
             },
-            "mrpotatohead": {
-
-            },
-            "seargent": {
-
-            },
-            "slinky": {
-
-            },
-            "foremane_tike": {
-
-            },
-            "mother_duck": {
-
-            },
             "mother_chicken": {
+                "_icon": "assets/icons/characters/mother_chicken.ico",
                 "Chicken": "data/sfx/Chicken.wav"
             },
             "dad_chicken": {
+                "_icon": "assets/icons/characters/dad_chicken.ico",
                 "Cockerel": "data/sfx/Cockerel.wav"
             },
-            "alien_mothership": {
-
-            },
             "ufo": {
+                "_icon": "assets/icons/characters/ufo.ico",
                 "UfoLoop": "data/sfx/UfoLoop.wav"
             },
-            "mother_mouse": {
-                
-            },
-            "dad_mouse": {
-
-            },
-            "jessie": {
-
-            },
             "bullseye": {
+                "_icon": "assets/icons/characters/bullseye.ico",
                 "HorsShoe": "data/sfx/HorsShoe.wav"
-            },
-            "pilot_tike": {
-
-            },
-            "rocky_gibraltar": {
-
-            },
-            "luggage_tike": {
-
             }
         },
         "enemies": {
-            "mobs": {
-                "copter_robot": {
-                    "RobCoptr": "data/sfx/RobCoptr.wav",
-                    "Rob2lasr": "data/sfx/Rob2lasr.wav"
-                },
-                "red_robot": {
-                    "RobBoing": "data/sfx/RobBoing.wav"
-                },
-                "flying_chicken": {},
-                "boxplane": {
-                    "ToyPlane": "data/sfx/ToyPlane.wav"
-                }
+            "_icon": false,
+            "copter_robot": {
+                "_icon": "assets/icons/enemies/copter_robot.ico",
+                "RobCoptr": "data/sfx/RobCoptr.wav",
+                "Rob2lasr": "data/sfx/Rob2lasr.wav"
             },
-            "bosses": {
-                "KiteBoss": "data/sfx/KiteBoss.wav",
-                "Clown2": "data/sfx/Clown2.wav",
+            "jumper": {
+                "_icon": "assets/icons/enemies/jumper.ico",
+                "RobBoing": "data/sfx/RobBoing.wav"
+            },
+            "lawnmower": {
+                "_icon": "assets/icons/enemies/lawnmower.ico"
+            },
+            "zurgcar": {
+                "_icon": "assets/icons/enemies/zurgcar.ico"
+            },
+            "laser_chicken": {
+                "_icon": "assets/icons/enemies/laser_chicken.ico"
+            },
+            "planebox": {
+                "_icon": "assets/icons/enemies/planebox.ico",
+                "ToyPlane": "data/sfx/ToyPlane.wav"
+            },
+            "bomber_boat": {
+                "_icon": "assets/icons/enemies/bomber_boat.ico"
+            },
+            "zurg_warrior": {
+                "_icon": "assets/icons/enemies/zurg_warrior.ico"
+            },
+            "snake": {
+                "_icon": "assets/icons/enemies/snake.ico"
+            },
+            "tinrobot": {
+                "_icon": "assets/icons/enemies/tinrobot.ico",
+                "RobHit": "data/sfx/RobHit.wav",
+                "RoboWhir": "data/sfx/RoboWhir.wav",
+                "RobWind": "data/sfx/RobWind.wav"
+            },
+            "zurgkite": {
+                "_icon": "assets/icons/enemies/zurgkite.ico",
+                "KiteBoss": "data/sfx/KiteBoss.wav"
+            },
+            "bomberplane": {
+                "_icon": "assets/icons/enemies/bomberplane.ico"
+            },
+            "jackhammer": {
+                "_icon": "assets/icons/enemies/jackhammer.ico"
+            },
+            "clown": {
+                "_icon": "assets/icons/enemies/clown.ico",
+                "Clown2": "data/sfx/Clown2.wav"
+            },
+            "slime_monster": {
+                "_icon": "assets/icons/enemies/slime.ico",
                 "AllBoss": "data/sfx/AllBoss.wav",
-                "TrashLid": "data/sfx/TrashLid.wav",
-                "BuggyEng": "data/sfx/BuggyEng.wav",
+                "TrashLid": "data/sfx/TrashLid.wav"
+            },
+            "dinosaur": {
+                "_icon": "assets/icons/enemies/dinosaur.ico"
+            },
+            "buggybuzz": {
+                "_icon": "assets/icons/enemies/buggybuzz.ico",
+                "BuggyEng": "data/sfx/BuggyEng.wav"
+            },
+            "laser_mothership": {
+                "_icon": "assets/icons/enemies/laser_mothership.ico"
+            },
+            "spider_gunro": {
+                "_icon": "assets/icons/enemies/spider_gunro.ico",
                 "SpdrMove": "data/sfx/SpdrMove.wav",
                 "SpdrRoar": "data/sfx/SpdrRoar.wav",
                 "SprdDie": "data/sfx/SprdDie.wav"
+            },
+            "outlaw": {
+                "_icon": "assets/icons/enemies/outlaw.ico"
+            },
+            "emperor_zurg": {
+                "_icon": "assets/icons/enemies/emperor_zurg.ico"
+            },
+            "stinkypete": {
+                "_icon": "assets/icons/enemies/stinkypete.ico"
+            },
+            "blacksmith": {
+                "_icon": "assets/icons/enemies/blacksmit.ico"
             }
         },
         "levels": {
             "common": {
                 "hud": {
+                    "_icon": false,
                     "50coins": "data/sfx/50coins.wav",
                     "TextBox1": "data/sfx/TextBox1.wav",
                     "TextBox2": "data/sfx/TextBox2.wav"
                 },
                 "others": {
+                    "_icon": false,
                     "PzzaTokn": "data/sfx/PzzaTokn.wav"
                 }
             },
             "1": {
+                "_icon": false,
                 "Level01": "data/sfx/Level01.wav",
                 "ElecDril": "data/sfx/ElecDril.wav",
                 "ElecSaw": "data/sfx/ElecSaw.wav"
             },
             "2": {
+                "_icon": false,
                 "Level02": "data/sfx/Level02.wav",
                 "SoldrHuh": "data/sfx/SoldrHuh.wav",
                 "SoldrYes": "data/sfx/SoldrYes.wav",
@@ -196,42 +228,51 @@
                 "Mower": "data/sfx/Mower.wav"
             },
             "3": {
+                "_icon": false,
                 "Level03": "data/sfx/Level03.wav"
             },
             "4": {
+                "_icon": false,
                 "Level04": "data/sfx/Level04.wav",
                 "PistonDn": "data/sfx/PistonDn.wav",
                 "PistonUp": "data/sfx/PistonUp.wav"
             },
             "5": {
+                "_icon": false,
                 "Level05": "data/sfx/Level05.wav",
                 "DuckQuak": "data/sfx/DuckQuak.wav",
                 "Ballon": "data/sfx/Ballon.wav"
             },
             "6": {
+                "_icon": false,
                 "Level06": "data/sfx/Level06.wav"
             },
             "7": {
+                "_icon": false,
                 "Level07": "data/sfx/Level07.wav",
                 "ChickSqk": "data/sfx/ChickSqk.wav",
                 "BaskBall": "data/sfx/BaskBall.wav",
                 "TennisBl": "data/sfx/TennisBl.wav"
             },
             "8": {
+                "_icon": false,
                 "Level08": "data/sfx/Level08.wav",
                 "USALI01": "data/sfx/USALI01.wav",
                 "USALI02": "data/sfx/USALI02.wav"
             },
             "9": {
+                "_icon": false,
                 "Level09": "data/sfx/Level09.wav"
             },
             "10": {
+                "_icon": false,
                 "Level10": "data/sfx/Level10.wav",
                 "MouseSqk": "data/sfx/MouseSqk.wav",
                 "LiftLoop": "data/sfx/LiftLoop.wav",
                 "LIFTSTOP": "data/sfx/LIFTSTOP.wav"
             },
             "11": {
+                "_icon": false,
                 "Level11": "data/sfx/Level11.wav",
                 "RabChomp": "data/sfx/RabChomp.wav",
                 "Cannon": "data/sfx/Cannon.wav",
@@ -239,17 +280,21 @@
                 "BathWatr": "data/sfx/BathWatr.wav"
             },
             "12": {
+                "_icon": false,
                 "Level12": "data/sfx/Level12.wav"
             },
             "13": {
+                "_icon": false,
                 "Level13": "data/sfx/Level13.wav",
                 "PickAxe": "data/sfx/PickAxe.wav"
             },
             "14": {
+                "_icon": false,
                 "Level14": "data/sfx/Level14.wav",
                 "Helicopt": "data/sfx/Helicopt.wav"
             },
             "15": {
+                "_icon": false,
                 "Level15": "data/sfx/Level15.wav"
             }
         }
