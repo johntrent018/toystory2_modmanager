@@ -156,7 +156,9 @@
     "no_resource": "Ajoutez au moins une ressource modifiée (avec son fichier).",
     "bad_resource_path": "Archive « {file} » invalide : la ressource {resource} pointe vers « {member} » au lieu de « {expected} ».",
     "wrong_content": "« {file} » n'a pas le format attendu ({extension}).",
-    "file_too_large": "« {file} » est trop volumineux (maximum {max} Mo)."
+    "file_too_large": "« {file} » est trop volumineux (maximum {max} Mo).",
+    "bmp_wrong_format": "« {file} » doit être un BMP de {width}×{height} pixels, {bits} bits, non compressé (trouvé : {found}).",
+    "ngn_invalid": "Le fichier NGN « {file} » du jeu n'a pas pu être modifié : {reason}"
   },
   "levels": {
     "1": "La maison d'Andy",
@@ -231,7 +233,7 @@
     },
     "screens": {
       "misc": "Écrans divers",
-      "levels_loading": "Chargement des niveaux"
+      "loading_levels": "Écrans de chargement des niveaux"
     }
   },
   "resource_item": {
@@ -248,7 +250,8 @@
       "congrats_50tokens": "50 jetons obtenus",
       "game_won": "Jeu fini",
       "loading": "Chargement"
-    }
+    },
+    "loading_levels_label": "Chargement - {level}"
   },
   "bgm": {
     "others": {

@@ -19,6 +19,8 @@ def resource_label(lang: LanguageManager, resource_id: ResourceId) -> str:
     """
     if resource_id.category in ("levels", "bgm/levels"):  # la musique d'un niveau porte le nom du niveau
         return lang.level_label(int(resource_id.key))
+    if resource_id.category == "screens/loading_levels":  # « Chargement - 5. Ruelles et caniveaux »
+        return lang.t("screens.loading_levels_label", level=lang.level_label(int(resource_id.key)))
     return lang.t(f"{resource_id.category.replace('/', '.')}.{resource_id.key}")
 
 

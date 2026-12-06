@@ -13,7 +13,7 @@ from app.models.logo import LOGO_NAME, build_logo_png, load_image
 from app.models.mod import IMAGE_EXTENSIONS, Mod, ModTexts, slugify
 from app.models.mod_activator import ModActivator
 from app.models.mod_repository import ModRepository
-from app.models.file_checks import has_expected_signature
+from app.models.file_checks import bmp_problem, has_expected_signature
 from app.models.mod_repository import MAX_MEMBER_SIZE, ModRepository
 
 
@@ -169,6 +169,13 @@ class CreateModController:
             return None, t("errors.wrong_content", file=path.name, extension=resource.extension)
         if path.stat().st_size > MAX_MEMBER_SIZE:
             return None, t("errors.file_too_large", file=path.name, max=MAX_MEMBER_SIZE // (1024 * 1024))
+        rule = resource.patch_rule
+        if rule is not None:  # texture à injecter dans un NGN : même format que l'originale
+            with open(path, "rb") as file:
+                problem = bmp_problem(file.read(54), rule.width, rule.height, rule.bits)
+            if problem:
+                return None, t("errors.bmp_wrong_format", file=path.name, width=rule.width, height=rule.height,
+                               bits=rule.bits, found=problem)
         return path, None
 
     def add_resource(self, resource_id: ResourceId | None, file_text: str) -> str | None:

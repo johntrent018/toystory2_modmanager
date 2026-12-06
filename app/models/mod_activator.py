@@ -6,6 +6,7 @@ import os
 import shutil
 import zipfile
 import zlib
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Iterable
 
@@ -14,24 +15,37 @@ from app.game_path_manager import GamePath_Manager
 from app.models.errors import ModError
 from app.models.mod import Mod
 from app.models.mod_repository import ModRepository
-from app.models.resource_table import ResourceId, get_resources
+from app.models.ngn import NgnError, apply_texture_patches
+from app.models.resource_table import Resource, ResourceId, get_resources
+
+
+@dataclass
+class _Task:
+    """Ce qu'il faut écrire dans UN fichier du jeu. / What must be written into ONE game file."""
+
+    owner: Resource                       # la ressource propriétaire du fichier (donne son chemin et sa sauvegarde)
+    target: Path                          # fichier du jeu
+    mode: str                             # "vanilla" | "provider" | "patched"
+    provider: tuple[Mod, str] | None = None                       # (mod, chemin interne) du fichier entier qui remplace
+    patches: list[tuple[str, Mod, str]] = field(default_factory=list)  # (texture, mod, chemin interne du BMP)
 
 
 class ModActivator:
-    """Installe les fichiers d'un mod dans le jeu, ou remet les fichiers d'origine.
-    Installs a mod's files into the game, or puts the original files back.
+    """Fait en sorte que les fichiers du jeu reflètent l'ensemble des mods ACTIFS.
+    Makes the game files reflect the whole set of ACTIVE mods.
 
-    Principe de la sauvegarde (aucune copie des fichiers d'origine n'est livrée avec l'appli) :
-      - ACTIVATION : avant d'écraser un fichier du jeu, on en garde l'original dans
-        mods/_vanilla/<catégorie>/<clé>.<ext> (seulement si cette sauvegarde n'existe pas déjà :
-        une sauvegarde existante n'est JAMAIS écrasée, c'est l'original) ;
-      - DÉSACTIVATION : on recopie la sauvegarde dans le jeu. La sauvegarde est conservée
-        (la réactiver ou activer un autre mod sur la même ressource évite de la refaire).
+    Principe (1.7.0) : pour chaque fichier du jeu concerné, on CALCULE son contenu final à partir de l'état
+    souhaité (« quels mods seront actifs ? ») au lieu d'appliquer des changements un par un :
+      - aucun mod ne le touche            → l'original (sauvegarde de mods/_vanilla) ;
+      - un mod fournit le fichier entier  → ce fichier (« provider ») ;
+      - des mods modifient des textures   → le fichier de base (provider, sinon l'original) dans lequel on
+        remplace les textures demandées (« patched »).
+    Ainsi, un mod de niveau complet et un mod d'écran de chargement peuvent être actifs ENSEMBLE sur le même NGN,
+    dans n'importe quel ordre d'activation et de désactivation.
 
-    Les écritures se font en deux temps : tous les fichiers sont d'abord copiés sous un nom
-    temporaire à côté de leur destination, puis renommés d'un coup. Un problème de lecture ou
-    d'écriture pendant la copie laisse donc le jeu intact. Les fichiers sont copiés en flux
-    (jamais chargés entièrement en mémoire) : prévu pour de gros fichiers (musiques, vidéos).
+    Sauvegardes : avant d'écraser un fichier du jeu pour la première fois, l'original est copié dans
+    mods/_vanilla/<catégorie>/<clé>.<ext> ; une sauvegarde existante n'est JAMAIS écrasée.
+    Écriture en deux temps : tout est d'abord écrit sous un nom temporaire puis renommé d'un coup.
     """
 
     def __init__(self, repository: ModRepository, game_path_manager: GamePath_Manager, bus: EventBus) -> None:
@@ -68,6 +82,11 @@ class ModActivator:
         """Ce mod est-il actif ? / Is this mod active?"""
         return mod_id in self._load_active_ids()
 
+    def _active_mods(self) -> list[Mod]:
+        """Les mods actifs, dans l'ordre d'activation (les archives disparues sont ignorées)."""
+        by_id = {mod.mod_id: mod for mod in self._repo.list_mods()}
+        return [by_id[mod_id] for mod_id in self._load_active_ids() if mod_id in by_id]
+
     def get_conflicts(self, mod: Mod, all_mods: list[Mod]) -> list[Mod]:
         """Mods ACTIFS (autres que `mod`) qui touchent au moins une ressource en commun.
         Active mods (other than `mod`) sharing at least one resource with it.
@@ -89,45 +108,50 @@ class ModActivator:
     # -------------------------------------------------------------- opérations
 
     def activate(self, mod: Mod) -> None:
-        """Installe les NGN du mod dans le jeu (en sauvegardant les originaux au passage).
-        Install the mod's NGN files (backing up the originals on the way).
+        """Active le mod : les fichiers du jeu sont recalculés avec lui. / Enable the mod.
 
         Raises:
             ModError: chemin du jeu absent, archive illisible, écriture impossible…
         """
-        self._apply(mod, install=set(mod.resource_ids), restore=set())
+        active_after = [m for m in self._active_mods() if m.mod_id != mod.mod_id] + [mod]
+        self._apply(self._owners(mod.resource_ids), active_after)
         self._set_active(mod.mod_id, True)
 
     def deactivate(self, mod: Mod) -> None:
-        """Remet les fichiers d'origine (sauvegardés dans mods/_vanilla) à la place de ceux du mod.
-        Put the original files (backed up in mods/_vanilla) back in place of the mod's.
+        """Désactive le mod : les fichiers du jeu sont recalculés SANS lui (les autres mods actifs restent).
+        Disable the mod: game files are recomputed WITHOUT it (other active mods stay).
 
         Raises:
             ModError: chemin du jeu absent, sauvegarde manquante, écriture impossible…
         """
-        self._apply(None, install=set(), restore=set(mod.resource_ids))
+        active_after = [m for m in self._active_mods() if m.mod_id != mod.mod_id]
+        self._apply(self._owners(mod.resource_ids), active_after)
         self._set_active(mod.mod_id, False)
 
     def check_replace(self, old_mod: Mod, new_resources: Iterable[ResourceId]) -> None:
         """Vérifie, AVANT d'enregistrer, que `replace_active` pourra réussir (sans rien modifier).
         Check, BEFORE saving, that `replace_active` will succeed (changing nothing).
         """
-        new_set = set(new_resources)
-        self._preflight(self._require_game_path(), install=new_set, restore=set(old_mod.resource_ids) - new_set)
+        game_path = self._require_game_path()
+        owners = self._owners(old_mod.resource_ids) | self._owners(new_resources)
+        for owner_id in owners:
+            owner = self._table.by_id(owner_id)
+            target = game_path / owner.game_path
+            if not target.parent.is_dir():
+                raise ModError("errors.level_folder_missing", folder=str(target.parent))
+            if not self._vanilla_file(owner).is_file() and not target.is_file():
+                raise ModError("errors.game_file_missing", file=owner.game_path.as_posix())
 
     def replace_active(self, old_mod: Mod, new_mod: Mod) -> None:
         """Applique au jeu la nouvelle version d'un mod ACTIF et le garde actif.
         Apply the new version of an ACTIVE mod to the game and keep it active.
 
-        - ressources de la nouvelle version : fichiers du mod copiés dans le jeu ;
-        - ressources retirées du mod : fichiers d'origine restaurés ;
-        - l'identifiant actif est remplacé (il change si le nom ou l'auteur a changé).
-
-        Le jeu charge un NGN au lancement du niveau : écraser le fichier pendant une partie
-        n'est pas gênant, la nouvelle version sera prise en compte au prochain lancement du niveau.
+        Les fichiers touchés par l'ancienne OU la nouvelle version sont recalculés avec la nouvelle version
+        (les ressources retirées retrouvent donc leur original). L'identifiant actif est remplacé
+        (il change si le nom ou l'auteur a changé).
         """
-        removed = set(old_mod.resource_ids) - set(new_mod.resource_ids)
-        self._apply(new_mod, install=set(new_mod.resource_ids), restore=removed)
+        active_after = [m for m in self._active_mods() if m.mod_id not in (old_mod.mod_id, new_mod.mod_id)] + [new_mod]
+        self._apply(self._owners(old_mod.resource_ids) | self._owners(new_mod.resource_ids), active_after)
         ids = [i for i in self._load_active_ids() if i not in (old_mod.mod_id, new_mod.mod_id)]
         ids.append(new_mod.mod_id)
         self._save_active_ids(ids)
@@ -135,75 +159,110 @@ class ModActivator:
 
     # ----------------------------------------------------------- cœur du travail
 
-    def _game_file(self, game_path: Path, resource_id: ResourceId) -> Path:
-        return game_path / self._table.by_id(resource_id).game_path
-
-    def _vanilla_file(self, resource_id: ResourceId) -> Path:
-        return self._repo.vanilla_dir / self._table.by_id(resource_id).vanilla_path
-
-    def _preflight(self, game_path: Path, install: set[ResourceId], restore: set[ResourceId]) -> dict[ResourceId, Path]:
-        """Toutes les vérifications, sans rien modifier. Renvoie les fichiers cibles du jeu.
-        All checks, changing nothing. Returns the game's target files.
+    def _owners(self, resource_ids: Iterable[ResourceId]) -> set[ResourceId]:
+        """Fichiers du jeu à recalculer (désignés par leur ressource « propriétaire »).
+        Une ressource fichier entier → elle-même ; une ressource patch → les fichiers de `patch_targets`.
         """
-        targets = {rid: self._game_file(game_path, rid) for rid in install | restore}
-        for target in targets.values():
-            if not target.parent.is_dir():  # sinon ce n'est pas le bon dossier de jeu
-                raise ModError("errors.level_folder_missing", folder=str(target.parent))
-        for rid in restore:  # restaurer exige une sauvegarde
-            vanilla = self._vanilla_file(rid)
-            if not vanilla.is_file():
-                raise ModError("errors.vanilla_missing", file=vanilla.relative_to(self._repo.vanilla_dir).as_posix())
-        for rid in install:  # installer exige de pouvoir sauvegarder l'original (ou d'en avoir déjà une)
-            if not self._vanilla_file(rid).is_file() and not targets[rid].is_file():
-                raise ModError("errors.game_file_missing", file=targets[rid].relative_to(game_path).as_posix())
-        return targets
+        owners: set[ResourceId] = set()
+        for resource_id in resource_ids:
+            owners.update(self._table.by_id(resource_id).patch_targets)
+        return owners
 
-    def _apply(self, mod: Mod | None, install: set[ResourceId], restore: set[ResourceId]) -> None:
-        """Installe les ressources `install` (depuis `mod`) et restaure les ressources `restore`.
-        Install resources `install` (from `mod`) and restore resources `restore`.
+    def _vanilla_file(self, owner: Resource) -> Path:
+        return self._repo.vanilla_dir / owner.vanilla_path
+
+    def _plan(self, game_path: Path, owners: set[ResourceId], active_after: list[Mod]) -> list[_Task]:
+        """Pour chaque fichier concerné : que doit-il contenir une fois `active_after` actifs ?"""
+        tasks = []
+        for owner_id in sorted(owners):
+            owner = self._table.by_id(owner_id)
+            provider = None
+            if not owner.is_patch:  # une ressource patch n'a pas de « fichier entier » fourni par un mod
+                provider = next(((m, m.all_resources[owner_id]) for m in active_after if owner_id in m.all_resources), None)
+            patches = []
+            for mod in active_after:
+                for resource_id, member in mod.all_resources.items():
+                    resource = self._table.by_id(resource_id)
+                    if resource.is_patch and owner_id in resource.patch_targets:
+                        patches.append((resource.patch_rule.texture, mod, member))
+            mode = "patched" if patches else ("provider" if provider else "vanilla")
+            tasks.append(_Task(owner, game_path / owner.game_path, mode, provider, patches))
+        return tasks
+
+    def _preflight(self, tasks: list[_Task]) -> None:
+        """Toutes les vérifications, sans rien modifier. / All checks, changing nothing."""
+        for task in tasks:
+            if not task.target.parent.is_dir():  # sinon ce n'est pas le bon dossier de jeu
+                raise ModError("errors.level_folder_missing", folder=str(task.target.parent))
+            vanilla = self._vanilla_file(task.owner)
+            if task.mode == "vanilla" and not vanilla.is_file():  # restaurer exige une sauvegarde
+                raise ModError("errors.vanilla_missing", file=vanilla.relative_to(self._repo.vanilla_dir).as_posix())
+            if task.mode != "vanilla" and not vanilla.is_file() and not task.target.is_file():
+                # modifier exige de pouvoir sauvegarder l'original (ou d'en avoir déjà une)
+                raise ModError("errors.game_file_missing", file=task.owner.game_path.as_posix())
+
+    def _apply(self, owners: set[ResourceId], active_after: list[Mod]) -> None:
+        """Recalcule et écrit les fichiers `owners` pour l'état `active_after` (en deux temps).
+        Recompute and write the `owners` files for the `active_after` state (two-phase).
         """
         game_path = self._require_game_path()
-        targets = self._preflight(game_path, install, restore)
+        tasks = self._plan(game_path, owners, active_after)
+        self._preflight(tasks)
 
         staged: list[tuple[Path, Path]] = []  # (copie temporaire, destination)
         try:
-            # 1) Sauvegarde des originaux qui vont être écrasés (sans rien écraser côté jeu).
-            for rid in install:
-                self._backup_if_needed(rid, targets[rid])
-            # 2) Copie temporaire de TOUT ce qui doit être écrit.
-            if install and mod is not None:
-                with zipfile.ZipFile(mod.archive_path) as archive:
-                    for rid in sorted(install):
-                        temp = self._temp_name(targets[rid])
-                        staged.append((temp, targets[rid]))
-                        self._copy_from_archive(archive, mod, mod.all_resources[rid], temp)
-            for rid in sorted(restore):
-                temp = self._temp_name(targets[rid])
-                staged.append((temp, targets[rid]))
-                self._copy_file(self._vanilla_file(rid), temp)
+            # 1) Sauvegarde des originaux qui vont être modifiés (sans rien écraser côté jeu).
+            for task in tasks:
+                if task.mode != "vanilla":
+                    self._backup_if_needed(task.owner, task.target)
+            # 2) Contenu final de chaque fichier, écrit sous un nom temporaire.
+            for task in tasks:
+                temp = self._temp_name(task.target)
+                staged.append((temp, task.target))
+                self._write_content(task, temp)
             # 3) Seulement maintenant, on met tout en place d'un coup.
             for temp, target in staged:
                 os.replace(temp, target)
         except ModError:
             self._discard(staged)
             raise
-        except (zipfile.BadZipFile, zlib.error, EOFError) as err:  # données de l'archive abîmées
+        except (zipfile.BadZipFile, zlib.error, EOFError) as err:  # données d'une archive abîmées
             self._discard(staged)
-            name = mod.archive_path.name if mod is not None else ""
-            raise ModError("errors.archive_corrupt", file=name, reason=str(err)) from err
+            raise ModError("errors.archive_corrupt", file="", reason=str(err)) from err
         except OSError as err:  # écriture ou lecture de fichier impossible
             self._discard(staged)
             raise ModError("errors.write_failed", path=str(game_path), reason=str(err)) from err
 
-    def _backup_if_needed(self, rid: int, target: Path) -> None:
+    def _write_content(self, task: _Task, temp: Path) -> None:
+        """Écrit dans `temp` le contenu final du fichier décrit par `task`. / Write the final content."""
+        vanilla = self._vanilla_file(task.owner)
+        if task.mode == "vanilla":
+            shutil.copyfile(vanilla, temp)  # copie par blocs
+        elif task.mode == "provider":
+            mod, member = task.provider
+            with zipfile.ZipFile(mod.archive_path) as archive:
+                self._copy_from_archive(archive, mod, member, temp)
+        else:  # "patched" : fichier de base, puis remplacement des textures demandées
+            if task.provider:
+                mod, member = task.provider
+                base = self._read_member(mod, member)
+            else:
+                base = vanilla.read_bytes()
+            patches = [(texture, self._read_member(mod, member)) for texture, mod, member in task.patches]
+            try:
+                temp.write_bytes(apply_texture_patches(base, patches))
+            except NgnError as err:
+                raise ModError("errors.ngn_invalid", file=task.target.name, reason=str(err)) from err
+
+    def _backup_if_needed(self, owner: Resource, target: Path) -> None:
         """Garde l'original du jeu dans mods/_vanilla, s'il n'y est pas déjà. / Back up the original."""
-        vanilla = self._vanilla_file(rid)
+        vanilla = self._vanilla_file(owner)
         if vanilla.is_file():
             return  # déjà sauvegardé : on ne touche JAMAIS à une sauvegarde existante
         vanilla.parent.mkdir(parents=True, exist_ok=True)
         temp = self._temp_name(vanilla)
         try:
-            self._copy_file(target, temp)
+            shutil.copyfile(target, temp)
             os.replace(temp, vanilla)
         except OSError as err:
             temp.unlink(missing_ok=True)
@@ -222,17 +281,28 @@ class ModActivator:
         return target.with_name(target.name + ".tmp")
 
     @staticmethod
-    def _copy_file(source: Path, destination: Path) -> None:
-        shutil.copyfile(source, destination)  # copie en flux, par blocs
+    def _read_member(mod: Mod, member: str) -> bytes:
+        """Contenu d'un (petit) fichier de l'archive d'un mod. / Content of a (small) archive file."""
+        try:
+            with zipfile.ZipFile(mod.archive_path) as archive:
+                return archive.read(member)
+        except KeyError as err:
+            raise ModError("errors.read_failed", file=mod.archive_path.name, member=member) from err
+        except (zipfile.BadZipFile, zlib.error, EOFError) as err:
+            raise ModError("errors.archive_corrupt", file=mod.archive_path.name, reason=str(err)) from err
 
-    def _copy_from_archive(self, archive: zipfile.ZipFile, mod: Mod, member: str, destination: Path) -> None:
+    @staticmethod
+    def _copy_from_archive(archive: zipfile.ZipFile, mod: Mod, member: str, destination: Path) -> None:
         """Extrait UN fichier de l'archive vers `destination`, en flux. / Stream one file out of the archive."""
         try:
             source = archive.open(member)
         except KeyError as err:
             raise ModError("errors.read_failed", file=mod.archive_path.name, member=member) from err
-        with source, open(destination, "wb") as output:
-            shutil.copyfileobj(source, output)
+        try:
+            with source, open(destination, "wb") as output:
+                shutil.copyfileobj(source, output)
+        except (zipfile.BadZipFile, zlib.error, EOFError) as err:  # données de l'archive abîmées
+            raise ModError("errors.archive_corrupt", file=mod.archive_path.name, reason=str(err)) from err
 
     @staticmethod
     def _discard(staged: list[tuple[Path, Path]]) -> None:

@@ -84,21 +84,21 @@
             "loading": "data/gfx/loading.ngn"
         },
         "loading_levels": {
-            "1": "gfx/levela.ngn",
-            "2": "gfx/levelb.ngn",
-            "3": "gfx/levelc.ngn",
-            "4": "gfx/level2a.ngn",
-            "5": "gfx/level2b.ngn",
-            "6": "gfx/level2c.ngn",
-            "7": "gfx/level3a.ngn",
-            "8": "gfx/level3b.ngn",
-            "9": "gfx/level3c.ngn",
-            "10": "gfx/level4a.ngn",
-            "11": "gfx/level14b.ngn",
-            "12": "gfx/level14c.ngn",
-            "13": "gfx/level15a.ngn",
-            "14": "gfx/level15b.ngn",
-            "15": "gfx/level15c.ngn"
+            "1": "data/gfx/levela.ngn",
+            "2": "data/gfx/levelb.ngn",
+            "3": "data/gfx/levelc.ngn",
+            "4": "data/gfx/level2a.ngn",
+            "5": "data/gfx/level2b.ngn",
+            "6": "data/gfx/level2c.ngn",
+            "7": "data/gfx/level3a.ngn",
+            "8": "data/gfx/level3b.ngn",
+            "9": "data/gfx/level3c.ngn",
+            "10": "data/gfx/level4a.ngn",
+            "11": "data/gfx/level4b.ngn",
+            "12": "data/gfx/level4c.ngn",
+            "13": "data/gfx/level5a.ngn",
+            "14": "data/gfx/level5b.ngn",
+            "15": "data/gfx/level5c.ngn"
         }
     }
 }

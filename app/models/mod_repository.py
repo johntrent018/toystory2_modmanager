@@ -13,8 +13,8 @@ from app.models.file_source import FileSource
 from app.language_manager import LANGUAGE_ALIASES, LANGUAGE_CODE_RE
 from app.models.logo import LOGO_NAME
 from app.models.resource_table import ResourceId, get_resources
-from app.models.mod import (I18N_DIR, IMAGE_EXTENSIONS, META_FILE, SCHEMA_VERSION, Mod, ModTexts,
-                            make_mod_id)
+from app.models.mod import (I18N_DIR, IMAGE_EXTENSIONS, META_FILE, SCHEMA_VERSION, Mod, ModTexts, make_mod_id)
+from app.models.file_checks import bmp_problem
 
 MAX_MEMBER_SIZE = 512 * 1024 * 1024  # taille max (décompressée) d'un fichier d'archive : 512 Mo
 MAX_JSON_SIZE = 1024 * 1024          # taille max d'un fichier JSON (mod.json, i18n/*.json) : 1 Mo
@@ -136,6 +136,13 @@ class ModRepository:
                 raise ModError("errors.bad_resource_path", file=file_name,
                                resource=f"{resource_id.category}/{resource_id.key}", member=member, expected=expected)
             check_exists(member)
+            rule = table.by_id(resource_id).patch_rule
+            if rule is not None:  # ressource patch : le BMP fourni doit avoir EXACTEMENT le format de la texture d'origine
+                with archive.open(member) as bmp:
+                    problem = bmp_problem(bmp.read(54), rule.width, rule.height, rule.bits)
+                if problem:
+                    raise ModError("errors.bmp_wrong_format", file=file_name, width=rule.width, height=rule.height,
+                                   bits=rule.bits, found=problem)
 
         for member in mod.images + ([mod.logo] if mod.logo else []):
             if not ModRepository._is_safe_image_member(member):
