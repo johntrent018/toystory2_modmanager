@@ -55,6 +55,7 @@
             "Pickup5": "data/sfx/Pickup5.wav"
         },
         "characters": {
+            "_icon": false,
             "buzz": {
                 "_icon": "assets/icons/characters/buzz.ico",
                 "buzjmp1": "data/sfx/buzjmp1.wav",
@@ -76,20 +77,44 @@
                 "BuzYLasr": "data/sfx/BuzYLasr.wav",
                 "buzjmp3": "data/sfx/buzjmp3.wav",
                 "buzdie1": "data/sfx/buzdie1.wav",
-                "BootInch": "data/sfx/BootInch.wav",
+                "Bootlnch": "data/sfx/Bootlnch.wav",
                 "bootloop": "data/sfx/bootloop.wav",
                 "DiscFire": "data/sfx/DiscFire.wav",
                 "GrapHook": "data/sfx/GrapHook.wav",
                 "GrapLoop": "data/sfx/GrapLoop.wav",
                 "GravBoot": "data/sfx/GravBoot.wav",
-                "UnderWatr": "data/sfx/UnderWatr.wav",
+                "UndrWatr": "data/sfx/UndrWatr.wav",
                 "BUZZINF": "data/sfx/BUZZINF.wav"
+            },
+            "rex": {
+                "_icon": "assets/icons/characters/rex.ico",
+                "usrex01": "data/sfx/usrex01.wav",
+                "usrex04": "data/sfx/usrex04.wav",
+                "usrex05": "data/sfx/usrex05.wav",
+                "usrex12": "data/sfx/usrex12.wav",
+                "usrex13": "data/sfx/usrex13.wav",
+                "usrex14": "data/sfx/usrex14.wav",
+                "usrex15": "data/sfx/usrex15.wav",
+                "usrex20": "data/sfx/usrex20.wav",
+                "usrex21": "data/sfx/usrex21.wav",
+                "USrex22": "data/sfx/USrex22.wav"
+            },
+            "hamm": {
+                "_icon": "assets/icons/characters/hamm.ico",
+                "USHAMM01": "data/sfx/USHAMM01.wav",
+                "USHAMM02": "data/sfx/USHAMM02.wav",
+                "USHAMM03": "data/sfx/USHAMM03.wav",
+                "USHAMM04": "data/sfx/USHAMM04.wav",
+                "USHAMM05": "data/sfx/USHAMM05.wav",
+                "USHAMM06": "data/sfx/USHAMM06.wav",
+                "USHAMM17": "data/sfx/USHAMM17.wav",
+                "USHAMM18": "data/sfx/USHAMM18.wav"
             },
             "bopeep": {
                 "_icon": "assets/icons/characters/bopeep.ico",
-                "USBOP2": "data/sfx/USBOP2.wav",
-                "USBOP4": "data/sfx/USBOP4.wav",
-                "USBOP5": "data/sfx/USBOP5.wav"
+                "USBOP02": "data/sfx/USBOP02.wav",
+                "USBOP04": "data/sfx/USBOP04.wav",
+                "USBOP05": "data/sfx/USBOP05.wav"
             },
             "rc_car": {
                 "_icon": "assets/icons/characters/rc_car.ico",

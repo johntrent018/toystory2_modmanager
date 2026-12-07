@@ -285,7 +285,7 @@
 				"Buzshake": "Buzz est déséquilibré",
 				"Buzskid": "Buzz court et change rapidement de sens",
 				"Buzwing": "Buzz déploie ses ailes",
-				"BuzSpin": "Buzz tournoie (quand ?)",
+				"BuzSpin": "Buzz tournoie quand il est soufflé en l'air",
 				"BuzTSpin": "Buzz tournoie une fois",
 				"BuzWhirl": "Attaque toupie de Buzz",
 				"BuzDizzy": "Buzz est tout étourdi",
@@ -296,25 +296,48 @@
 				"BuzYLasr": "Buzz tire un laser jaune chargé",
 				"buzjmp3": "Buzz prend des dégâts",
 				"buzdie1": "Buzz meurt",
-				"BootInch": "Buzz touche une Rocket boot",
+				"Bootlnch": "Buzz est propulsé par une Rocket boot",
 				"bootloop": "Bruit constant des Rocket boot",
 				"DiscFire": "Buzz tire un disque",
 				"GrapHook": "Le grappin agrippe une cible",
 				"GrapLoop": "Le grappin tire Buzz vers la cible",
 				"GravBoot": "Bruit des Hover boots",
-				"UnderWatr": "Bruit d'ambiance sous l'eau",
+				"UndrWatr": "Bruit d'ambiance sous l'eau",
 				"BUZZINF": "Vers l'infini et au-delà !"
 			},
+            "rex": {
+				"_name": "Rex",
+                "usrex01": "Hey Buzz, over here !",
+                "usrex04": "I know what you have to do !",
+                "usrex05": "Here's what you should do !",
+                "usrex12": "Buzz ! BUZZ !!!",
+                "usrex13": "Over heeere !",
+                "usrex14": "Buzz !!!",
+                "usrex15": "Listen to that !",
+                "usrex20": "Oh, I know how to get the next token, Buzz !",
+                "usrex21": "Hey, Buzz ! Need a hint ?"
+            },
+            "hamm": {
+				"_name": "Bayonne le cochon-tirelire",
+                "USHAMM01": "Hey there, Buzz !",
+                "USHAMM02": "* Exclamation de joie *",
+                "USHAMM03": "Buzzy-boy !",
+                "USHAMM04": "Buzz ! Over here !",
+                "USHAMM05": "Need some coins here, Buzz !",
+                "USHAMM06": "Aye, Buzz !",
+                "USHAMM017": "Ah, that's the ticket. Here you go, Buzzy-boy !",
+                "USHAMM18": "Way to go, Buzz !"
+            },
 			"bopeep": {
 				"_name": "Bo la bergère",
-				"USBOP2": "La bergère appelle Buzz",
-				"USBOP4": "La bergère demande à Buzz de trouver ses moutons",
-				"USBOP5": "La bergère remercie Buzz de l'avoir aidé"
+				"USBOP02": "La bergère appelle Buzz",
+				"USBOP04": "La bergère demande à Buzz de trouver ses moutons",
+				"USBOP05": "La bergère remercie Buzz de l'avoir aidé"
 			},
 			"rc_car": {
 				"_name": "Karting la voiture de course",
-				"CarEngin": "data/sfx/CarEngin.wav",
-				"CarSkid": "data/sfx/CarSkid.wav"
+				"CarEngin": "Karting qui roule",
+				"CarSkid": "Karting qui dérape ou prend un virage"
 			},
 			"mother_chicken": {
 				"_name": "Maman Poule",
@@ -431,11 +454,13 @@
 		"levels": {
 			"common": {
 				"hud": {
+					"_name": "Affichage Tête Haute",
 					"50coins": "50 pièces récoltées sur l'ATH",
                     "TextBox1": "Boîte de dialogue qui apparaît",
                     "TextBox2": "Boîte de dialogue qui disparaît"
 				},
                 "others": {
+					"_name": "Autres sons",
                     "PzzaTokn": "Jeton Pizza Planet qui apparaît"
                 }
 			},
