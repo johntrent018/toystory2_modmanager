@@ -223,6 +223,18 @@
 		"bgm": "Musique",
 		"cutscenes": "Cinématique"
 	},
+	"sfx_panel": {
+		"hint": "Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono).",
+		"replace": "Remplacer…", "change": "Changer…", "remove": "Retirer le remplacement",
+		"dialog": "Choisir le fichier .wav de remplacement",
+		"empty": "Aucun son à afficher : les textes des effets sonores ne sont pas encore disponibles dans cette langue."
+	},
+	"player": {
+		"play": "Lecture",
+		"pause": "Pause",
+		"replay": "Réécouter",
+		"unavailable": "Aperçu indisponible (son introuvable ou format non lisible)"
+	},
 	"levels": {
 		"1": "La maison d'Andy",
 		"2": "Le quartier d'Andy",
@@ -279,7 +291,7 @@
 				"BuzDizzy": "Buzz est tout étourdi",
 				"BuzStomp": "Buzz saute et écrase le sol",
 				"SprngJmp": "Buzz est catapulté",
-				"BuzLasr": "Buzz tire un laser rouge normal",
+				"BuzLaser": "Buzz tire un laser rouge normal",
 				"BuzPwrUp": "Buzz charge son tir",
 				"BuzYLasr": "Buzz tire un laser jaune chargé",
 				"buzjmp3": "Buzz prend des dégâts",
@@ -334,26 +346,32 @@
 					"RobBoing": "Robot rouge qui bondit"
 				},
 				"lawnmower": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"zurgcar": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"laser_chicken": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"planebox": {
 					"_name": "Avion à réaction jaune sortant de sa boîte",
 					"ToyPlane": "Avion à réaction jaune sortant de sa boîte"
 				},
 				"bomber_boat": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"zurg_warrior": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"snake": {
-
+					"_name": "À remplir",
+					"NomDuFichierWav": "À remplir"
 				},
 				"tinrobot": {
 					"_name": "Robot en fer blanc",

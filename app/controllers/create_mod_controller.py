@@ -16,6 +16,7 @@ from app.models.mod_repository import ModRepository
 from app.models.file_checks import has_expected_signature
 from app.models.mod_repository import MAX_MEMBER_SIZE, ModRepository
 
+PREVIEW_MAX_SIZE = 32 * 1024 * 1024  # au-delà, pas d'aperçu audio (les effets sonores sont courts)
 
 class CreateModController:
     """Garde l'état du formulaire (niveaux, images, textes par langue), le valide, crée ou modifie le mod.
@@ -183,6 +184,35 @@ class CreateModController:
             return error
         self._resources[resource_id] = FileSource(path=path)
         return None
+
+    def set_resource_file(self, resource_id: ResourceId, file_text: str) -> str | None:
+        """Associe un fichier à une ressource, qu'elle ait déjà un fichier ou non (ajout ou remplacement)."""
+        if resource_id in self._resources:
+            return self.change_resource_file(resource_id, file_text)
+        return self.add_resource(resource_id, file_text)
+
+    def resource_file(self, resource_id: ResourceId) -> FileSource | None:
+        """Le fichier choisi pour cette ressource, ou None."""
+        return self._resources.get(resource_id)
+
+    def preview_wav(self, resource: Resource) -> bytes | None:
+        """Le WAV à écouter pour ce son : le fichier de remplacement choisi, sinon l'original du jeu.
+        None si rien n'est disponible (jeu non configuré, fichier absent, fichier trop gros pour un aperçu).
+        """
+        source = self._resources.get(resource.id)
+        try:
+            if source is not None:
+                if source.path is not None and source.path.stat().st_size > PREVIEW_MAX_SIZE:
+                    return None
+                if source.member is not None and self._editing is not None:
+                    return self._repo.read_file(self._editing, source.member)
+                return source.read(None)
+            original = self._activator.original_file(resource)
+            if original is None or original.stat().st_size > PREVIEW_MAX_SIZE:
+                return None
+            return original.read_bytes()
+        except (OSError, KeyError, ModError):
+            return None
 
     def change_resource_file(self, resource_id: ResourceId, file_text: str) -> str | None:
         """Remplace le fichier d'une ressource déjà ajoutée. / Replace the file of an added resource."""

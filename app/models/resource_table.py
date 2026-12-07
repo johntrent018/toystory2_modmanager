@@ -12,7 +12,7 @@ Les dictionnaires imbriqués forment les dossiers (catégories) ; les textes son
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -86,16 +86,29 @@ class Resource:
         """
         return Path(*self.category) / f"{self.key}{self.game_path.suffix}"
 
+@dataclass
+class ResourceGroup:
+    """Un « dossier » du JSON de ressources : son chemin, son icône (optionnelle) et son contenu."""
+
+    path: tuple[str, ...]                      # ex. ("sfx", "characters", "buzz")
+    icon: str | None                           # valeur de "_icon" (chemin relatif de l'icône), ou None
+    children: list["ResourceGroup | Resource"] = field(default_factory=list)
 
 class ResourceTable:
     """Accès aux ressources par catégorie et par clé. / Access to resources by category and key."""
 
     def __init__(self, data: dict[str, Any]) -> None:
+        self._data = data
         self._resources: dict[tuple[tuple[str, ...], str], Resource] = {}
+        self._icons: dict[tuple[str, ...], str] = {}  # catégorie → chemin de l'icône du groupe (clé "_icon")
         self._walk(data, ())
 
     def _walk(self, node: dict[str, Any], category: tuple[str, ...]) -> None:
         for key, value in node.items():
+            if key.startswith("_"):  # métadonnées d'un groupe (ex. "_icon"), pas une ressource
+                if key == "_icon" and isinstance(value, str):
+                    self._icons[category] = value
+                continue
             if isinstance(value, dict):
                 self._walk(value, category + (key,))  # un sous-objet = un sous-dossier
             elif isinstance(value, str):
@@ -108,7 +121,10 @@ class ResourceTable:
     def load(cls) -> "ResourceTable":
         """Lit assets/game_resources.json. / Read assets/game_resources.json."""
         with open(resource_path(RESOURCES_FILE), encoding="utf-8") as file:
-            return cls(json.load(file))
+            table = cls(json.load(file))
+        if not table._resources:  # un fichier valide mais « vide » est forcément une erreur : on le dit clairement
+            raise ValueError(f"{RESOURCES_FILE} ne contient aucune ressource exploitable")
+        return table
 
     def get(self, category: tuple[str, ...], key: str) -> Resource | None:
         """Ressource d'une catégorie, ou None. / A category's resource, or None."""
@@ -133,6 +149,21 @@ class ResourceTable:
         found = [r for (cat, _key), r in self._resources.items()
                  if cat[0] == top and "/".join(cat) not in HIDDEN_CATEGORIES]
         return sorted(found, key=lambda r: int(r.key)) if top == "levels" else found
+
+    def tree(self, top: str) -> "ResourceGroup":
+        """Arbre des groupes et ressources d'un type, dans l'ordre du JSON (ex. "sfx")."""
+        def build(node: dict[str, Any], path: tuple[str, ...]) -> ResourceGroup:
+            group = ResourceGroup(path, self._icons.get(path))
+            for key, value in node.items():
+                if key.startswith("_"):
+                    continue
+                if isinstance(value, dict):
+                    group.children.append(build(value, path + (key,)))
+                elif isinstance(value, str) and (path, key) in self._resources:
+                    group.children.append(self._resources[(path, key)])
+            return group
+
+        return build(self._data.get(top, {}), (top,))
 
     # ----------------------------------------------------------------- niveaux
 

@@ -138,6 +138,10 @@ class Tooltip:
         for sequence in ("<Leave>", "<ButtonPress>", "<Destroy>"):
             widget.bind(sequence, self._hide, add="+")
 
+    def set_text(self, text: str) -> None:
+        """Change le texte de l'infobulle. / Change the tooltip text."""
+        self._text = text
+
     def _schedule(self, _event: tk.Event) -> None:
         self._hide()
         self._after_id = self._widget.after(self._delay, self._show)
@@ -185,6 +189,7 @@ class IconButton(tk.Label):
         size: int = 18,
         background: str | None = None,
     ) -> None:
+        self._colors = (color, hover_color, size)
         self._normal_image = make_icon(icon, color, size)
         self._hover_image = make_icon(icon, hover_color, size)
         super().__init__(parent, image=self._normal_image, cursor="hand2", borderwidth=0, padx=3, pady=3,
@@ -193,8 +198,19 @@ class IconButton(tk.Label):
         self.bind("<Enter>", lambda _e: self.configure(image=self._hover_image))
         self.bind("<Leave>", lambda _e: self.configure(image=self._normal_image))
         self.bind("<Button-1>", lambda _e: self._command())
-        if tooltip:
-            Tooltip(self, tooltip)
+        self._tooltip = Tooltip(self, tooltip) if tooltip else None
+
+    def set_icon(self, icon: str, tooltip: str | None = None) -> None:
+        """Change l'icône (ex. lecture → pause) et, si fourni, le texte de l'infobulle."""
+        color, hover_color, size = self._colors
+        self._normal_image = make_icon(icon, color, size)
+        self._hover_image = make_icon(icon, hover_color, size)
+        self.configure(image=self._normal_image)
+        if tooltip is not None:
+            if self._tooltip is None:
+                self._tooltip = Tooltip(self, tooltip)
+            else:
+                self._tooltip.set_text(tooltip)
 
 
 class Avatar(tk.Canvas):
