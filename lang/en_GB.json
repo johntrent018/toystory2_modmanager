@@ -156,7 +156,9 @@
 		"no_resource": "Add at least one modified resource (with its file).",
 		"bad_resource_path": "Invalid archive “{file}”: resource {resource} points to “{member}” instead of “{expected}”.",
 		"wrong_content": "“{file}” does not have the expected format ({extension}).",
-		"file_too_large": "“{file}” is too large (maximum {max} MB)."
+		"file_too_large": "“{file}” is too large (maximum {max} MB).",
+		"bmp_wrong_format": "“{file}” must be an uncompressed {width}×{height} pixel, {bits}-bit BMP (found: {found}).",
+		"ngn_invalid": "The game's NGN file “{file}” could not be modified: {reason}"
 	},
 	"levels": {
 		"1": "Andy's House",
@@ -237,7 +239,7 @@
 		},
 		"screens": {
 			"misc": "Miscellaneous screens",
-			"levels_loading": "Level loading screens"
+			"loading_levels": "Level loading screens"
 		}
 	},
 	"screens": {
@@ -248,7 +250,8 @@
 			"congrats_50tokens": "Congratulations on 50 tokens",
 			"game_won": "Game won",
 			"loading": "Loading"
-		}
+		},
+		"loading_levels_label": "{level}"
 	},
 	"bgm": {
 		"others": {

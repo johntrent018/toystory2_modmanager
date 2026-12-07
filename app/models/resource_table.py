@@ -23,11 +23,28 @@ RESOURCES_FILE = "assets/game_resources.json"
 # Extension du fichier QUE L'UTILISATEUR FOURNIT, quand elle diffère de celle du fichier du jeu.
 # Les cinématiques du jeu sont des vidéos MPG cachées derrière l'extension .dll : l'utilisateur fournit
 # un .mpg, et l'appli l'installe sous le nom .dll attendu (le renommage se fait à l'installation).
-UPLOAD_EXTENSIONS = {"cutscenes": ".mpg"}
+UPLOAD_EXTENSIONS = {"cutscenes": ".mpg", "screens/loading_levels": ".bmp"}
 
-# Catégories présentes dans le JSON mais pas (encore) proposées dans l'interface.
-HIDDEN_CATEGORIES = {"screens/levels_loading"}
+# Catégories présentes dans le JSON mais pas proposées dans l'interface (aucune pour l'instant).
+HIDDEN_CATEGORIES: set[str] = set()
 
+
+@dataclass(frozen=True)
+class TexturePatchRule:
+    """Une ressource « PATCH » ne remplace pas un fichier du jeu : elle remplace UNE TEXTURE à l'intérieur de NGN.
+
+    Exemple : l'écran de chargement d'un niveau est la texture `tex37` (BMP 800x600, 24 bits) de DEUX NGN :
+    celui du dossier gfx (le chemin de la ressource elle-même) et celui du niveau (catégorie `levels`, même clé).
+    """
+
+    texture: str                 # nom de la texture à remplacer dans chaque NGN (ex. "tex37")
+    width: int                   # format exigé du BMP fourni = celui de la texture d'origine
+    height: int
+    bits: int
+    also: tuple[str, ...] = ()   # autres catégories dont la MÊME clé désigne un NGN à modifier aussi
+
+
+PATCH_RULES = {"screens/loading_levels": TexturePatchRule("tex37", 800, 600, 24, also=("levels",))}
 
 @dataclass(frozen=True, order=True)
 class ResourceId:
@@ -61,9 +78,27 @@ class Resource:
     @property
     def extension(self) -> str:
         """Extension du fichier que l'utilisateur fournit, en minuscules (ex. ".ngn", ".bmp", ".mpg").
-        C'est celle du fichier du jeu, sauf exception (UPLOAD_EXTENSIONS : cinématiques .mpg → .dll).
+        C'est celle du fichier du jeu, sauf exception (UPLOAD_EXTENSIONS).
         """
-        return UPLOAD_EXTENSIONS.get(self.category[0], self.game_path.suffix.lower())
+        category = "/".join(self.category)
+        return UPLOAD_EXTENSIONS.get(category) or UPLOAD_EXTENSIONS.get(self.category[0], self.game_path.suffix.lower())
+
+    @property
+    def patch_rule(self) -> TexturePatchRule | None:
+        """Règle de patch de texture de cette catégorie, ou None si c'est une ressource « fichier entier »."""
+        return PATCH_RULES.get("/".join(self.category))
+
+    @property
+    def is_patch(self) -> bool:
+        return self.patch_rule is not None
+
+    @property
+    def patch_targets(self) -> list[ResourceId]:
+        """Ressources dont le FICHIER DU JEU doit être modifié (pour un patch : le sien + ceux de `also`)."""
+        rule = self.patch_rule
+        if rule is None:
+            return [self.id]
+        return [self.id] + [ResourceId(category, self.key) for category in rule.also]
 
     @property
     def archive_member(self) -> str:
