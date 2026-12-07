@@ -158,23 +158,6 @@
 		"wrong_content": "“{file}” does not have the expected format ({extension}).",
 		"file_too_large": "“{file}” is too large (maximum {max} MB)."
 	},
-	"levels": {
-		"1": "Andy's House",
-		"2": "Andy's Neighbourhood",
-		"3": "Bombs Away",
-		"4": "Construction Yard",
-		"5": "Alleys and Gullies",
-		"6": "Slime Time",
-		"7": "Al's Toy Barn",
-		"8": "Al's Spaceland",
-		"9": "Toy Barn Encounter",
-		"10": "Elevator Hop",
-		"11": "Al's Penthouse",
-		"12": "The Evil Emperor Zurg",
-		"13": "Airport Infiltration",
-		"14": "Tarmac Trouble",
-		"15": "Final Showdown"
-	},
 	"crop": {
 		"title": "Crop the icon",
 		"help": "Drag the square to choose the visible area, and use the slider to change its size.",
@@ -239,6 +222,23 @@
 			"misc": "Miscellaneous screens",
 			"levels_loading": "Level loading screens"
 		}
+	},
+	"levels": {
+		"1": "Andy's House",
+		"2": "Andy's Neighbourhood",
+		"3": "Bombs Away",
+		"4": "Construction Yard",
+		"5": "Alleys and Gullies",
+		"6": "Slime Time",
+		"7": "Al's Toy Barn",
+		"8": "Al's Spaceland",
+		"9": "Toy Barn Encounter",
+		"10": "Elevator Hop",
+		"11": "Al's Penthouse",
+		"12": "The Evil Emperor Zurg",
+		"13": "Airport Infiltration",
+		"14": "Tarmac Trouble",
+		"15": "Final Showdown"
 	},
 	"screens": {
 		"misc": {
