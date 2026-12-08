@@ -12,7 +12,7 @@ Les dictionnaires imbriqués forment les dossiers (catégories) ; les textes son
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -27,6 +27,10 @@ UPLOAD_EXTENSIONS = {"cutscenes": ".mpg", "screens/loading_levels": ".bmp"}
 
 # Catégories présentes dans le JSON mais pas proposées dans l'interface (aucune pour l'instant).
 HIDDEN_CATEGORIES: set[str] = set()
+
+# Durée maximale (en secondes) d'un fichier audio fourni, par type de ressource.
+# Les musiques d'origine durent de 10 s à 3 min 16 s : 5 minutes laissent de la marge sans alourdir le jeu.
+AUDIO_MAX_SECONDS = {"bgm": 300.0}
 
 
 @dataclass(frozen=True)
@@ -62,7 +66,6 @@ class ResourceId:
         """Première partie de la catégorie ("bgm/levels" → "bgm"). / First part of the category."""
         return self.category.split("/")[0]
 
-
 @dataclass(frozen=True)
 class Resource:
     """Un fichier du jeu pouvant être remplacé par un mod. / A game file a mod can replace."""
@@ -70,6 +73,7 @@ class Resource:
     category: tuple[str, ...]  # chemin de dossiers dans le JSON, ex. ("bgm", "levels")
     key: str                   # nom de la ressource dans le JSON, ex. "3" ou "menus"
     game_path: Path            # chemin du fichier, relatif à la racine du jeu
+    icon: str | bool | None = None  # icône PROPRE à cette ressource (chemin) ; False = aucune ; None = celle du groupe
 
     @property
     def id(self) -> ResourceId:
@@ -78,10 +82,15 @@ class Resource:
     @property
     def extension(self) -> str:
         """Extension du fichier que l'utilisateur fournit, en minuscules (ex. ".ngn", ".bmp", ".mpg").
-        C'est celle du fichier du jeu, sauf exception (UPLOAD_EXTENSIONS).
+        C'est celle du fichier du jeu, sauf exception (UPLOAD_EXTENSIONS : cinématiques .mpg → .dll).
         """
         category = "/".join(self.category)
         return UPLOAD_EXTENSIONS.get(category) or UPLOAD_EXTENSIONS.get(self.category[0], self.game_path.suffix.lower())
+
+    @property
+    def max_seconds(self) -> float | None:
+        """Durée audio maximale autorisée pour le fichier fourni (None : pas de limite). / Max audio length."""
+        return AUDIO_MAX_SECONDS.get(self.category[0])
 
     @property
     def patch_rule(self) -> TexturePatchRule | None:
@@ -121,23 +130,49 @@ class Resource:
         """
         return Path(*self.category) / f"{self.key}{self.game_path.suffix}"
 
+@dataclass
+class ResourceGroup:
+    """Un « dossier » du JSON de ressources : son chemin, son icône (optionnelle) et son contenu."""
+
+    path: tuple[str, ...]                      # ex. ("sfx", "characters", "buzz")
+    icon: str | None                           # valeur de "_icon" (chemin relatif de l'icône), ou None
+    children: list["ResourceGroup | Resource"] = field(default_factory=list)
 
 class ResourceTable:
     """Accès aux ressources par catégorie et par clé. / Access to resources by category and key."""
 
     def __init__(self, data: dict[str, Any]) -> None:
+        self._data = data
         self._resources: dict[tuple[tuple[str, ...], str], Resource] = {}
+        self._icons: dict[tuple[str, ...], str] = {}  # catégorie → chemin de l'icône du groupe (clé "_icon")
         self._walk(data, ())
 
     def _walk(self, node: dict[str, Any], category: tuple[str, ...]) -> None:
+        """Parcourt le JSON. Une valeur peut être :
+          - un texte                         → une ressource (le chemin du fichier du jeu) ;
+          - un objet avec "_path"            → une ressource avec métadonnées : {"_path": "...", "_icon": "..."} ;
+          - tout autre objet                 → un sous-dossier (groupe) ;
+        et les clés commençant par « _ » sont des métadonnées (ex. "_icon" : l'icône du groupe).
+        """
         for key, value in node.items():
-            if isinstance(value, dict):
+            if key.startswith("_"):  # métadonnées d'un groupe (ex. "_icon"), pas une ressource
+                if key == "_icon" and isinstance(value, str):
+                    self._icons[category] = value
+                continue
+            if isinstance(value, dict) and isinstance(value.get("_path"), str):
+                self._add(category, key, value["_path"], value.get("_icon"))
+            elif isinstance(value, dict):
                 self._walk(value, category + (key,))  # un sous-objet = un sous-dossier
             elif isinstance(value, str):
-                game_path = Path(value)
-                if game_path.is_absolute() or ".." in game_path.parts:
-                    raise ValueError(f"Chemin de ressource non autorisé dans {RESOURCES_FILE} : {value!r}")
-                self._resources[(category, key)] = Resource(category, key, game_path)
+                self._add(category, key, value, None)
+
+    def _add(self, category: tuple[str, ...], key: str, path_text: str, icon: object) -> None:
+        """Enregistre une ressource après avoir vérifié son chemin. / Register a resource after checking its path."""
+        game_path = Path(path_text)
+        if game_path.is_absolute() or ".." in game_path.parts:
+            raise ValueError(f"Chemin de ressource non autorisé dans {RESOURCES_FILE} : {path_text!r}")
+        own_icon = icon if isinstance(icon, str) or icon is False else None  # texte = icône ; false = aucune ; sinon héritée
+        self._resources[(category, key)] = Resource(category, key, game_path, own_icon)
 
     @classmethod
     def load(cls) -> "ResourceTable":
@@ -160,6 +195,24 @@ class ResourceTable:
         wanted = tuple(category.split("/"))
         found = [r for (cat, _key), r in self._resources.items() if cat == wanted]
         return sorted(found, key=lambda r: int(r.key)) if category == "levels" else found
+
+    def tree(self, top: str) -> "ResourceGroup":
+        """Arbre des groupes et ressources d'un type, dans l'ordre du JSON (ex. "sfx").
+        Tree of groups and resources of a type, in JSON order.
+        """
+        def build(node: dict[str, Any], path: tuple[str, ...]) -> ResourceGroup:
+            group = ResourceGroup(path, self._icons.get(path))
+            for key, value in node.items():
+                if key.startswith("_"):
+                    continue
+                is_resource_object = isinstance(value, dict) and isinstance(value.get("_path"), str)
+                if isinstance(value, dict) and not is_resource_object:
+                    group.children.append(build(value, path + (key,)))
+                elif (path, key) in self._resources:
+                    group.children.append(self._resources[(path, key)])
+            return group
+
+        return build(self._data.get(top, {}), (top,))
 
     def in_group(self, top: str) -> list[Resource]:
         """Ressources d'un TYPE (première partie de la catégorie : "bgm" → bgm/levels + bgm/others),

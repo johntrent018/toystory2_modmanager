@@ -87,6 +87,15 @@ def _draw_arrow_down(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
     _round_line(draw, [(12 * u, 4 * u), (12 * u, 19 * u)], width, color)
     _round_line(draw, [(5.5 * u, 12.5 * u), (12 * u, 19 * u), (18.5 * u, 12.5 * u)], width, color)
 
+def _draw_play(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Triangle « lecture ». / Play triangle."""
+    draw.polygon([(7 * u, 4 * u), (19 * u, 12 * u), (7 * u, 20 * u)], fill=color)
+
+
+def _draw_pause(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Deux barres « pause ». / Pause bars."""
+    draw.rounded_rectangle((6 * u, 4 * u, 10 * u, 20 * u), radius=u, fill=color)
+    draw.rounded_rectangle((14 * u, 4 * u, 18 * u, 20 * u), radius=u, fill=color)
 
 DRAWERS: dict[str, Callable[[ImageDraw.ImageDraw, float, str], None]] = {
     "refresh": _draw_refresh,
@@ -95,6 +104,8 @@ DRAWERS: dict[str, Callable[[ImageDraw.ImageDraw, float, str], None]] = {
     "warning": _draw_warning,
     "arrow_up": _draw_arrow_up,
     "arrow_down": _draw_arrow_down,
+    "play": _draw_play,
+    "pause": _draw_pause,
 }
 
 

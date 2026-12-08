@@ -105,6 +105,18 @@ class ModActivator:
             if other.mod_id != exclude_id and other.mod_id in active_ids and wanted & set(other.resource_ids)
         ]
 
+    def original_file(self, resource: Resource) -> Path | None:
+        """Fichier ORIGINAL d'une ressource : la sauvegarde de mods/_vanilla si elle existe, sinon le fichier du jeu.
+        None si aucun des deux n'est disponible. Sert à écouter le son d'origine avant de le remplacer.
+        """
+        backup = self._repo.vanilla_dir / resource.vanilla_path
+        if backup.is_file():
+            return backup
+        game_path = self._game_path_manager.get_path()
+        if game_path is not None and (game_path / resource.game_path).is_file():
+            return game_path / resource.game_path
+        return None
+
     # -------------------------------------------------------------- opérations
 
     def activate(self, mod: Mod) -> None:

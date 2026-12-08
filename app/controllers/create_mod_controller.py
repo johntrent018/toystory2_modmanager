@@ -12,10 +12,9 @@ from app.models.resource_table import Resource, ResourceId, get_resources
 from app.models.logo import LOGO_NAME, build_logo_png, load_image
 from app.models.mod import IMAGE_EXTENSIONS, Mod, ModTexts, slugify
 from app.models.mod_activator import ModActivator
-from app.models.mod_repository import ModRepository
-from app.models.file_checks import bmp_problem, has_expected_signature
 from app.models.mod_repository import MAX_MEMBER_SIZE, ModRepository
-
+from app.models.file_checks import bmp_problem, has_expected_signature
+from app.models.audio import format_time, read_wav_info
 
 class CreateModController:
     """Garde l'état du formulaire (niveaux, images, textes par langue), le valide, crée ou modifie le mod.
@@ -158,7 +157,9 @@ class CreateModController:
         return [(r, self._resources[r.id]) for r in get_resources().in_group(top) if r.id in self._resources]
 
     def _check_file(self, file_text: str, resource: Resource) -> tuple[Path | None, str | None]:
-        """Vérifie le fichier choisi : il existe, a la bonne extension, le bon format et une taille raisonnable."""
+        """Vérifie le fichier choisi : il existe, a la bonne extension, le bon format et une taille raisonnable.
+        Check the picked file: it exists, has the right extension, format and a sane size.
+        """
         t = self._lang.t
         path = Path(file_text)
         if path.suffix.lower() != resource.extension:
@@ -169,6 +170,11 @@ class CreateModController:
             return None, t("errors.wrong_content", file=path.name, extension=resource.extension)
         if path.stat().st_size > MAX_MEMBER_SIZE:
             return None, t("errors.file_too_large", file=path.name, max=MAX_MEMBER_SIZE // (1024 * 1024))
+        if resource.max_seconds is not None:  # audio : durée limitée (ex. musiques : 5 minutes)
+            info = read_wav_info(path)
+            if info is not None and info.duration > resource.max_seconds:
+                return None, t("errors.audio_too_long", file=path.name, duration=format_time(info.duration),
+                               max=format_time(resource.max_seconds))
         rule = resource.patch_rule
         if rule is not None:  # texture à injecter dans un NGN : même format que l'originale
             with open(path, "rb") as file:
@@ -190,6 +196,39 @@ class CreateModController:
             return error
         self._resources[resource_id] = FileSource(path=path)
         return None
+
+    def set_resource_file(self, resource_id: ResourceId, file_text: str) -> str | None:
+        """Associe un fichier à une ressource, qu'elle ait déjà un fichier ou non (ajout ou remplacement)."""
+        if resource_id in self._resources:
+            return self.change_resource_file(resource_id, file_text)
+        return self.add_resource(resource_id, file_text)
+
+    def resource_file(self, resource_id: ResourceId) -> FileSource | None:
+        """Le fichier choisi pour cette ressource, ou None."""
+        return self._resources.get(resource_id)
+
+    def original_audio(self, resource: Resource) -> Path | None:
+        """Le fichier audio ORIGINAL du jeu pour cette ressource (sauvegarde _vanilla, sinon fichier du jeu).
+        None si le jeu n'est pas configuré ou si le fichier est absent. L'appelant ne lit que ce dont il a besoin.
+        """
+        return self._activator.original_file(resource)
+
+    def replacement_audio(self, resource: Resource) -> Path | bytes | None:
+        """Le fichier audio de REMPLACEMENT choisi pour cette ressource, ou None s'il n'y en a pas.
+        Un fichier du disque est renvoyé comme chemin (lu seulement au moment de l'écoute) ; un fichier
+        déjà dans l'archive du mod en cours de modification est renvoyé en octets.
+        """
+        source = self._resources.get(resource.id)
+        if source is None:
+            return None
+        try:
+            if source.path is not None:
+                return source.path
+            if source.member is not None and self._editing is not None:
+                return self._repo.read_file(self._editing, source.member)
+            return source.read(None)
+        except (OSError, KeyError, ModError):
+            return None
 
     def change_resource_file(self, resource_id: ResourceId, file_text: str) -> str | None:
         """Remplace le fichier d'une ressource déjà ajoutée. / Replace the file of an added resource."""

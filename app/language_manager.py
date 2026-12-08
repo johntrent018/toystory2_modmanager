@@ -113,6 +113,10 @@ class LanguageManager:
             return key
         return text.format(**params) if params else text
 
+    def has(self, key: str) -> bool:
+        """Cette clé existe-t-elle (langue courante ou langue de secours) ? / Does this key exist?"""
+        return self._lookup(self._translations, key) is not None or self._lookup(self._fallback, key) is not None
+
     @staticmethod
     def _lookup(tree: dict[str, Any], key: str) -> str | None:
         node: Any = tree

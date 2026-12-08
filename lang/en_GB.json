@@ -158,7 +158,8 @@
 		"wrong_content": "“{file}” does not have the expected format ({extension}).",
 		"file_too_large": "“{file}” is too large (maximum {max} MB).",
 		"bmp_wrong_format": "“{file}” must be an uncompressed {width}×{height} pixel, {bits}-bit BMP (found: {found}).",
-		"ngn_invalid": "The game's NGN file “{file}” could not be modified: {reason}"
+		"ngn_invalid": "The game's NGN file “{file}” could not be modified: {reason}",
+		"audio_too_long": "“{file}” lasts {duration}: the maximum duration is {max}."
 	},
 	"levels": {
 		"1": "Andy's House",
@@ -241,6 +242,24 @@
 			"misc": "Miscellaneous screens",
 			"loading_levels": "Level loading screens"
 		}
+	},
+	"sfx_panel": {
+		"hint": "Listen to a sound with the player, then replace it with a .wav file (the game handles stereo poorly: prefer a mono sound).",
+		"replace": "Replace…", "change": "Change…", "remove": "Remove the replacement",
+		"dialog": "Choose the replacement .wav file",
+		"empty": "No sound to display: the sound effect texts are not available in this language yet."
+	},
+	"player": {
+		"play": "Play",
+		"pause": "Pause",
+		"replay": "Listen again",
+  		"unavailable": "Preview unavailable (sound not found or unreadable format)"
+	},
+	"audio_panel": {
+		"col_description": "Description",
+		"col_original": "Original resource",
+		"col_modified": "Modified resource",
+		"hint_bgm": "Listen to a track with the player, then replace it with a .wav file of 5 minutes maximum."
 	},
 	"screens": {
 		"misc": {
