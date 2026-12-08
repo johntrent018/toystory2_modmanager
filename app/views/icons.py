@@ -87,6 +87,7 @@ def _draw_arrow_down(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
     _round_line(draw, [(12 * u, 4 * u), (12 * u, 19 * u)], width, color)
     _round_line(draw, [(5.5 * u, 12.5 * u), (12 * u, 19 * u), (18.5 * u, 12.5 * u)], width, color)
 
+
 def _draw_play(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
     """Triangle « lecture ». / Play triangle."""
     draw.polygon([(7 * u, 4 * u), (19 * u, 12 * u), (7 * u, 20 * u)], fill=color)
@@ -97,15 +98,28 @@ def _draw_pause(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
     draw.rounded_rectangle((6 * u, 4 * u, 10 * u, 20 * u), radius=u, fill=color)
     draw.rounded_rectangle((14 * u, 4 * u, 18 * u, 20 * u), radius=u, fill=color)
 
+
+def _draw_chevron_right(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Chevron « > » (groupe replié). / Right chevron (collapsed group)."""
+    _round_line(draw, [(9 * u, 5 * u), (16 * u, 12 * u), (9 * u, 19 * u)], 2.6 * u, color)
+
+
+def _draw_chevron_down(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Chevron « v » (groupe déplié). / Down chevron (expanded group)."""
+    _round_line(draw, [(5 * u, 9 * u), (12 * u, 16 * u), (19 * u, 9 * u)], 2.6 * u, color)
+
+
 DRAWERS: dict[str, Callable[[ImageDraw.ImageDraw, float, str], None]] = {
     "refresh": _draw_refresh,
+    "play": _draw_play,
+    "pause": _draw_pause,
     "pencil": _draw_pencil,
     "trash": _draw_trash,
     "warning": _draw_warning,
     "arrow_up": _draw_arrow_up,
     "arrow_down": _draw_arrow_down,
-    "play": _draw_play,
-    "pause": _draw_pause,
+    "chevron_right": _draw_chevron_right,
+    "chevron_down": _draw_chevron_down,
 }
 
 
