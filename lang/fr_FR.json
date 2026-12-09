@@ -223,6 +223,12 @@
 		"cutscenes": "Cinématiques",
 		"dialogues": "Dialogues"
 	},
+	"resource_item": {
+		"levels": "Niveau",
+		"screens": "Écran",
+		"bgm": "Musique",
+		"cutscenes": "Cinématique"
+	},
 	"resource_groups": {
 		"bgm": {
 			"levels": "Niveaux",
@@ -236,12 +242,6 @@
 			"misc": "Écrans divers",
 			"loading_levels": "Écrans de chargement des niveaux"
 		}
-	},
-	"resource_item": {
-		"levels": "Niveau",
-		"screens": "Écran",
-		"bgm": "Musique",
-		"cutscenes": "Cinématique"
 	},
 	"sfx_panel": {
 		"hint": "Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono).",
@@ -285,6 +285,34 @@
 			"menus": "Menus"
 		}
 	},
+	"cutscenes": {
+		"intro": {
+			"logo_activision": "Logo Activision",
+			"logo_disney_interactive": "Logo Disney Interactive",
+			"travellers_tales": "Logo Travellers Tales",
+			"pixar_aliens_ts2": "Premier trailer (Pixar, aliens, Toy Story 2)"
+		},
+		"movie_bits": {
+			"al_stealing_woody": "Niveau 1 - Al vole Woody",
+			"toy_gang_leaves_house": "Niveau 2 - La bande de jouets quitte la maison",
+			"rex_playing_game": "Niveau 3 (Bonus) - Rex joue à un jeu",
+			"toy_gang_across_street_night": "Niveau 4 - La bande de jouets traverse la rue de nuit",
+			"woody_meets_jesse": "Niveau 5 - Woody rencontre Jessie",
+			"road_accident": "Niveau 6 (Bonus) - Accident de la route",
+			"toy_gang_enters_atb": "Niveau 7 - La bande de jouets entre dans la ferme aux jouets d'Al",
+			"buzz_meets_buzz": "Niveau 8 - Buzz rencontre Buzz",
+			"buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz quitte la ferme aux jouets (Zurg)",
+			"toy_gang_climb_elevator": "Niveau 10 - La bande de jouets monte dans l'ascenseur",
+			"woody_playing_with_jesse": "Niveau 11 - Woody joue avec Jessie",
+			"zurg_confronts_buzz": "Niveau 12 - Zurg affronte Buzz",
+			"buzz_drives_car": "Niveau 12 (Bonus) - Buzz conduit la voiture",
+			"toy_gang_enters_airport": "Niveau 13 - La bande de jouets entre dans l'aéroport",
+			"saving_jesse": "Niveau 14 - Sauver Jessie",
+			"stinky_pete_defeated": "Niveau 15 (Bonus 1) - Le Prospecteur est vaincu",
+			"jumping_off_plane": "Niveau 15 (Bonus 2) - Saut de l'avion",
+			"happy_ending": "Cinématique de fin"
+		}
+	},
 	"sfx": {
 		"interface": {
 			"_name": "Éléments sonores des menus",
@@ -301,7 +329,8 @@
 				"_name": "Buzz l'éclair",
 				"buzjmp1": "Buzz saute",
 				"buzfall1": "Buzz chute",
-				"Splat": "Buzz patauge dans la boue/sable",
+				"Splat": "Buzz tombe dans la boue/sable",
+				"WetStepL": "Buzz marche dans la boue/sable",
 				"buzpush1": "Buzz pousse quelque chose",
 				"BuzClimb": "Buzz grimpe à la corde",
 				"Buzshake": "Buzz est déséquilibré",
@@ -353,20 +382,44 @@
 			},
 			"bopeep": {
 				"_name": "Bo la bergère",
-				"USBOP02": "La bergère appelle Buzz",
-				"USBOP04": "La bergère demande à Buzz de trouver ses moutons",
-				"USBOP05": "La bergère remercie Buzz de l'avoir aidé"
+				"USBOP02": "Hey, Buuuuuzz !",
+				"USBOP04": "Can you find my sheep ?",
+				"USBOP05": "Thanks Buzz !"
 			},
-			"rc_car": {
+			"rc": {
 				"_name": "Karting la voiture de course",
 				"CarEngin": "Karting qui roule",
 				"CarSkid": "Karting qui dérape ou prend un virage"
 			},
-			"mother_chicken": {
+			"mrpotatohead": {
+				"_name": "Mr. Patate",
+				"USMRP01": "Hey, Buzz !",
+				"USMRP02": "Hey, over here, Buzz !",
+				"USMRP06": "Buzz, come here !",
+				"USMRP09": "Okay Buzz ! This time it looks like we got some fancy fast boots !",
+				"USMRP10": "Looks like we got ourselves some bouncy boots !",
+				"USMRP11": "Every kid wants *gibberish* I got it : the Buzz Lightyear's disk launcher !",
+				"USMRP12": "*gibberish*",
+				"USMRP31": "So here's the deal : you help me find my missing spot and we're in business !"
+			},
+            "sergeant": {
+				"_name": "Sergent",
+                "ussarg01": "*gibberish*, space ranger !",
+                "ussarg05": "My troop is dispersed around the battlefield",
+                "ussarg07": "Bravo, space ranger ! Excellent job !"
+            },
+			"slinky": {
+				"_name": "Zig-Zag",
+				"USLIN01": "Ha ha ha ha ! *gibberish*",
+				"USLIN13": "Aye, Buzz !",
+				"USLIN15": "Ready to race ?",
+				"USLIN17": "Great *gibberish* Buzz !"
+			},
+			"mama_chicken": {
 				"_name": "Maman Poule",
 				"Chicken": "Maman Poule qui fait côt-côt quand on lui parle"
 			},
-			"dad_chicken": {
+			"papa_chicken": {
 				"_name": "Papa Coq",
 				"Cockerel": "Papa Coq qui chante quand on lui parle"
 			},
@@ -377,7 +430,18 @@
 			"bullseye": {
 				"_name": "Pile-Poil",
 				"HorsShoe": "Pile-Poil qui hennit quand on lui parle"
-			}
+			},
+			"jessie": {
+				"_name": "Jessie la cow-girl",
+                "USJESS01": "*gibberish, space ranger !",
+                "USJESS03": "Yee-haw, you did it !",
+                "USJESS06": "Howdy Buzz ?!",
+                "USJESS07": "Over here, Buzz !"
+			},
+            "tikes": {
+				"_name": "Mini-bonhommes",
+				"Yippee": "Petit cri de joie des mini-bonhommes"
+            }
 		},
 		"enemies": {
 			"_name": "Ennemis",
@@ -391,37 +455,43 @@
 				"RobBoing": "Robot rouge qui bondit"
 			},
 			"lawnmower": {
-				"_name": "À remplir",
+				"_name": "Tondeuse à gazon",
 				"NomDuFichierWav": "À remplir"
 			},
 			"zurgcar": {
-				"_name": "À remplir",
+				"_name": "Voiture Zurg",
 				"NomDuFichierWav": "À remplir"
 			},
-			"laser_chicken": {
-				"_name": "À remplir",
+			"flying_chicken": {
+				"_name": "Poulet volant",
 				"NomDuFichierWav": "À remplir"
 			},
 			"planebox": {
-				"_name": "Avion à réaction jaune sortant de sa boîte",
-				"ToyPlane": "Avion à réaction jaune sortant de sa boîte"
+				"_name": "Boîte à avions",
+				"ToyPlane": "Bruit de l'avion à réaction en vol"
 			},
-			"bomber_boat": {
-				"_name": "À remplir",
+			"zurgboat": {
+				"_name": "Bâteau Zurg",
 				"NomDuFichierWav": "À remplir"
 			},
-			"zurg_warrior": {
-				"_name": "À remplir",
+			"zurg_soldier": {
+				"_name": "Soldat de Zurg",
 				"NomDuFichierWav": "À remplir"
 			},
 			"snake": {
-				"_name": "À remplir",
+				"_name": "Serpent à sonnette",
 				"NomDuFichierWav": "À remplir"
 			},
+            "vulture": {
+                "_name": "Vautour",
+                "VultFlap": "Battement d'ailes du vautour",
+                "VultSq1": "Vautour blessé",
+                "VultDie": "Vautour qui meurt"
+            },
 			"tinrobot": {
 				"_name": "Robot en fer blanc",
-				"RobHit": "Robot qui subit des dégâts par Buzz",
-				"RoboWhir": "Robot qui poursuit Buzz",
+				"RobHit": "Robot qui subit des dégâts",
+				"RoboWhir": "Robot qui se déplace",
 				"RobWind": "Clé dans le dos du robot qui le remonte"
 			},
 			"zurgkite": {
@@ -434,11 +504,11 @@
 			"jackhammer": {
 				"_name": "Marteau-piqueur"
 			},
-			"clown": {
-				"_name": "Toupie-Clown",
-				"Clown2": "Rire du boss Toupie-Clown"
+			"clowntop": {
+				"_name": "Toupie Clown",
+				"Clown2": "Rire du boss Toupie Clown"
 			},
-			"slime_monster": {
+			"slime": {
 				"_name": "Monstre Poubelle",
 				"AllBoss": "Rire du boss",
 				"TrashLid": "Couvercle de la poubelle qui tombe au sol"
@@ -463,10 +533,31 @@
 				"_name": "Hors-la-loi"
 			},
 			"emperor_zurg": {
-				"_name": "Le maléfique empereur Zurg"
+				"_name": "Le maléfique empereur Zurg",
+                "ZurgShot": "Zurg tire des balles en plastique",
+                "USZURG01": "Buzz Lightyear. Your defeat will be my greatest triump !",
+                "USZURG04": "Destroy Buzz Lightyear !",
+                "USZURG06": "You are mine, Buzz Lightyear !",
+                "USZURG07": "Ha ha ha ! I shall rule the universe !",
+                "USZURG10": "Aaargh !!!",
+                "USZURG12": "Vengeance shall be mine, Lightyear !",
+                "USZURG13": "Zurg est blessé",
+                "USZURG16": "Fight back, Buzz Lightyear !"
 			},
 			"stinkypete": {
-				"_name": "Papy Pépite"
+				"_name": "Papy Pépite",
+                "USPROS02": "*gibberish*",
+                "USPROS03": "Mmmnrrgh !",
+                "USPROS05": "Leave *gibberish*",
+                "USPROS07": "Worthless space toy !",
+				"USPROS09": "*gibberish* you, you toy !",
+                "USPROS10": "That is no way to treat a collectible",
+                "USPROS12": "Go *gibberish*",
+                "USPROS17": "Ouch !",
+                "USPROS19": "Stop !",
+                "USPROS20": "Enough !",
+                "USPROS27": "Ha ha ha ha ha !"
+
 			},
 			"blacksmith": {
 				"_name": "Maréchal ferrant"
@@ -523,8 +614,11 @@
 			},
 			"8": {
 				"Level08": "Bruitages sur l'écran de choix du niveau",
-				"USALI01": "Bruit n°1 des aliens quand on les récolte",
-				"USALI02": "Bruit n°2 des aliens quand on les récolte"
+				"USALI01": "Oooooh !",
+				"USALI02": "Aaaaah !",
+                "Vidgame1": "Bruit n°1 dees bornes d'arcade",
+                "Vidgame2": "Bruit n°2 dees bornes d'arcade",
+                "Vidgame3": "Bruit n°3 dees bornes d'arcade"
 			},
 			"9": {
 				"Level09": "Bruitages sur l'écran de choix du niveau"
@@ -556,34 +650,6 @@
 			"15": {
 				"Level15": "Bruitages sur l'écran de choix du niveau"
 			}
-		}
-	},
-	"cutscenes": {
-		"intro": {
-			"logo_activision": "Logo Activision",
-			"logo_disney_interactive": "Logo Disney Interactive",
-			"travellers_tales": "Logo Travellers Tales",
-			"pixar_aliens_ts2": "Premier trailer (Pixar, aliens, Toy Story 2)"
-		},
-		"movie_bits": {
-			"al_stealing_woody": "Niveau 1 - Al vole Woody",
-			"toy_gang_leaves_house": "Niveau 2 - La bande de jouets quitte la maison",
-			"rex_playing_game": "Niveau 3 (Bonus) - Rex joue à un jeu",
-			"toy_gang_across_street_night": "Niveau 4 - La bande de jouets traverse la rue de nuit",
-			"woody_meets_jesse": "Niveau 5 - Woody rencontre Jessie",
-			"road_accident": "Niveau 6 (Bonus) - Accident de la route",
-			"toy_gang_enters_atb": "Niveau 7 - La bande de jouets entre dans la ferme aux jouets d'Al",
-			"buzz_meets_buzz": "Niveau 8 - Buzz rencontre Buzz",
-			"buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz quitte la ferme aux jouets (Zurg)",
-			"toy_gang_climb_elevator": "Niveau 10 - La bande de jouets monte dans l'ascenseur",
-			"woody_playing_with_jesse": "Niveau 11 - Woody joue avec Jessie",
-			"zurg_confronts_buzz": "Niveau 12 - Zurg affronte Buzz",
-			"buzz_drives_car": "Niveau 12 (Bonus) - Buzz conduit la voiture",
-			"toy_gang_enters_airport": "Niveau 13 - La bande de jouets entre dans l'aéroport",
-			"saving_jesse": "Niveau 14 - Sauver Jessie",
-			"stinky_pete_defeated": "Niveau 15 (Bonus 1) - Le Prospecteur est vaincu",
-			"jumping_off_plane": "Niveau 15 (Bonus 2) - Saut de l'avion",
-			"happy_ending": "Cinématique de fin"
 		}
 	}
 }

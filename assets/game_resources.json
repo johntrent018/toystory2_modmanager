@@ -61,7 +61,11 @@
                 "buzjmp1": "data/sfx/buzjmp1.wav",
                 "buzfall1": "data/sfx/buzfall1.wav",
                 "Splat": "data/sfx/Splat.wav",
-                "buzpush1": "data/sfx/buzpush1.wav",
+                "WetStepL": "data/sfx/WetStepL.wav",
+                "buzpush1": {
+                    "_icon": "assets/icons/others/push.ico",
+                    "_path": "data/sfx/buzpush1.wav"
+                },
                 "BuzClimb": "data/sfx/BuzClimb.wav",
                 "Buzshake": "data/sfx/Buzshake.wav",
                 "Buzskid": "data/sfx/Buzskid.wav",
@@ -71,7 +75,7 @@
                 "BuzWhirl": "data/sfx/BuzWhirl.wav",
                 "BuzDizzy": "data/sfx/BuzDizzy.wav",
                 "BuzStomp": {
-                    "_icon": "assets/icons/others/push.ico",
+                    "_icon": "assets/icons/others/stomp.ico",
                     "_path": "data/sfx/BuzStomp.wav"
                 },
                 "SprngJmp": "data/sfx/SprngJmp.wav",
@@ -90,7 +94,7 @@
                 "BUZZINF": "data/sfx/BUZZINF.wav"
             },
             "rex": {
-                "_icon": "assets/icons/characters/rex.ico",
+                "_icon": "assets/icons/characters/rex.webp",
                 "usrex01": "data/sfx/usrex01.wav",
                 "usrex04": "data/sfx/usrex04.wav",
                 "usrex05": "data/sfx/usrex05.wav",
@@ -103,7 +107,7 @@
                 "Usrex22": "data/sfx/Usrex22.wav"
             },
             "hamm": {
-                "_icon": "assets/icons/characters/hamm.ico",
+                "_icon": "assets/icons/characters/hamm.webp",
                 "USHAMM01": "data/sfx/USHAMM01.wav",
                 "USHAMM02": "data/sfx/USHAMM02.wav",
                 "USHAMM03": "data/sfx/USHAMM03.wav",
@@ -114,118 +118,178 @@
                 "USHAMM18": "data/sfx/USHAMM18.wav"
             },
             "bopeep": {
-                "_icon": "assets/icons/characters/bopeep.ico",
+                "_icon": "assets/icons/characters/bopeep.webp",
                 "USBOP02": "data/sfx/USBOP02.wav",
                 "USBOP04": "data/sfx/USBOP04.wav",
                 "USBOP05": "data/sfx/USBOP05.wav"
             },
-            "rc_car": {
-                "_icon": "assets/icons/characters/rc_car.ico",
+            "rc": {
+                "_icon": "assets/icons/characters/rc.webp",
                 "CarEngin": "data/sfx/CarEngin.wav",
                 "CarSkid": "data/sfx/CarSkid.wav"
             },
-            "mother_chicken": {
-                "_icon": "assets/icons/characters/mother_chicken.ico",
+            "mrpotatohead": {
+                "_icon": "assets/icons/characters/mrpotatohead.webp",
+                "USMRP01": "data/sfx/USMRP01.wav",
+                "USMRP02": "data/sfx/USMRP02.wav",
+                "USMRP06": "data/sfx/USMRP06.wav",
+                "USMRP09": "data/sfx/USMRP09.wav",
+                "USMRP10": "data/sfx/USMRP10.wav",
+                "USMRP11": "data/sfx/USMRP11.wav",
+                "USMRP12": "data/sfx/USMRP12.wav",
+                "USMRP31": "data/sfx/USMRP31.wav"
+            },
+            "sergeant": {
+                "_icon": "assets/icons/characters/sarge.webp",
+                "ussarg01": "data/sfx/ussarg01.wav",
+                "ussarg05": "data/sfx/ussarg05.wav",
+                "ussarg07": "data/sfx/ussarg07.wav"
+            },
+            "slinky": {
+                "_icon": "assets/icons/characters/slinky.webp",
+                "USLIN01": "data/sfx/USLIN01.wav",
+                "USLIN13": "data/sfx/USLIN13.wav",
+                "USLIN15": "data/sfx/USLIN15.wav",
+                "USLIN17": "data/sfx/USLIN17.wav"
+            },
+            "mama_chicken": {
+                "_icon": "assets/icons/characters/mama_chicken.webp",
                 "Chicken": "data/sfx/Chicken.wav"
             },
-            "dad_chicken": {
-                "_icon": "assets/icons/characters/dad_chicken.ico",
+            "papa_chicken": {
+                "_icon": "assets/icons/characters/papa_chicken.webp",
                 "Cockerel": "data/sfx/Cockerel.wav"
             },
             "ufo": {
-                "_icon": "assets/icons/characters/ufo.ico",
+                "_icon": "assets/icons/characters/ufo.webp",
                 "UfoLoop": "data/sfx/UfoLoop.wav"
             },
             "bullseye": {
-                "_icon": "assets/icons/characters/bullseye.ico",
+                "_icon": "assets/icons/characters/bullseye.webp",
                 "HorsShoe": "data/sfx/HorsShoe.wav"
+            },
+            "jessie": {
+                "_icon": "assets/icons/characters/jessie.webp",
+                "USJESS01": "data/sfx/USJESS01.wav",
+                "USJESS03": "data/sfx/USJESS03.wav",
+                "USJESS06": "data/sfx/USJESS06.wav",
+                "USJESS07": "data/sfx/USJESS07.wav"
+            },
+            "tikes": {
+                "_icon": "assets/icons/characters/luggage_tike.webp",
+                "Yippee": "data/sfx/Yippee.wav"
             }
         },
         "enemies": {
             "_icon": false,
             "copter_robot": {
-                "_icon": "assets/icons/enemies/copter_robot.ico",
+                "_icon": "assets/icons/enemies/copter_robot.webp",
                 "RobCoptr": "data/sfx/RobCoptr.wav",
                 "Rob2lasr": "data/sfx/Rob2lasr.wav"
             },
             "jumper": {
-                "_icon": "assets/icons/enemies/jumper.ico",
+                "_icon": "assets/icons/enemies/jumper.webp",
                 "RobBoing": "data/sfx/RobBoing.wav"
             },
             "lawnmower": {
-                "_icon": "assets/icons/enemies/lawnmower.ico"
+                "_icon": "assets/icons/enemies/lawnmower.webp"
             },
             "zurgcar": {
-                "_icon": "assets/icons/enemies/zurgcar.ico"
+                "_icon": "assets/icons/enemies/zurgcar.webp"
             },
-            "laser_chicken": {
-                "_icon": "assets/icons/enemies/laser_chicken.ico"
+            "flying_chicken": {
+                "_icon": "assets/icons/enemies/flying_chicken.webp"
             },
             "planebox": {
-                "_icon": "assets/icons/enemies/planebox.ico",
+                "_icon": "assets/icons/enemies/planebox.webp",
                 "ToyPlane": "data/sfx/ToyPlane.wav"
             },
-            "bomber_boat": {
-                "_icon": "assets/icons/enemies/bomber_boat.ico"
+            "zurgboat": {
+                "_icon": "assets/icons/enemies/zurgboat.webp"
             },
-            "zurg_warrior": {
-                "_icon": "assets/icons/enemies/zurg_warrior.ico"
+            "zurg_soldier": {
+                "_icon": "assets/icons/enemies/zurg_soldier.webp"
             },
             "snake": {
-                "_icon": "assets/icons/enemies/snake.ico"
+                "_icon": "assets/icons/enemies/snake.webp"
+            },
+            "vulture": {
+                "_icon": "assets/icons/enemies/vulture.webp",
+                "VultFlap": "data/sfx/VultFlap.wav",
+                "VultSq1": "data/sfx/VultSq1.wav",
+                "VultDie": "data/sfx/VultDie.wav"
             },
             "tinrobot": {
-                "_icon": "assets/icons/enemies/tinrobot.ico",
+                "_icon": "assets/icons/enemies/tinrobot.webp",
                 "RobHit": "data/sfx/RobHit.wav",
                 "RoboWhir": "data/sfx/RoboWhir.wav",
                 "RobWind": "data/sfx/RobWind.wav"
             },
             "zurgkite": {
-                "_icon": "assets/icons/enemies/zurgkite.ico",
+                "_icon": "assets/icons/enemies/zurgkite.webp",
                 "KiteBoss": "data/sfx/KiteBoss.wav"
             },
             "bomberplane": {
-                "_icon": "assets/icons/enemies/bomberplane.ico"
+                "_icon": "assets/icons/enemies/bomberplane.webp"
             },
             "jackhammer": {
-                "_icon": "assets/icons/enemies/jackhammer.ico"
+                "_icon": "assets/icons/enemies/jackhammer.webp"
             },
-            "clown": {
-                "_icon": "assets/icons/enemies/clown.ico",
+            "clowntop": {
+                "_icon": "assets/icons/enemies/clowntop.webp",
                 "Clown2": "data/sfx/Clown2.wav"
             },
-            "slime_monster": {
-                "_icon": "assets/icons/enemies/slime.ico",
+            "slime": {
+                "_icon": "assets/icons/enemies/slime.webp",
                 "AllBoss": "data/sfx/AllBoss.wav",
                 "TrashLid": "data/sfx/TrashLid.wav"
             },
             "dinosaur": {
-                "_icon": "assets/icons/enemies/dinosaur.ico"
+                "_icon": "assets/icons/enemies/dinosaur.webp"
             },
             "buggybuzz": {
-                "_icon": "assets/icons/enemies/buggybuzz.ico",
+                "_icon": "assets/icons/enemies/buggybuzz.webp",
                 "BuggyEng": "data/sfx/BuggyEng.wav"
             },
             "laser_mothership": {
-                "_icon": "assets/icons/enemies/laser_mothership.ico"
+                "_icon": "assets/icons/enemies/laser_mothership.webp"
             },
             "spider_gunro": {
-                "_icon": "assets/icons/enemies/spider_gunro.ico",
+                "_icon": "assets/icons/enemies/spider_gunro.webp",
                 "SpdrMove": "data/sfx/SpdrMove.wav",
                 "SpdrRoar": "data/sfx/SpdrRoar.wav",
                 "SpidrDie": "data/sfx/SpidrDie.wav"
             },
             "outlaw": {
-                "_icon": "assets/icons/enemies/outlaw.ico"
+                "_icon": "assets/icons/enemies/gunslinger.webp"
             },
             "emperor_zurg": {
-                "_icon": "assets/icons/enemies/emperor_zurg.ico"
+                "_icon": "assets/icons/enemies/emperor_zurg.ico",
+                "ZurgShot": "data/sfx/ZurgShot.wav",
+                "USZURG01": "data/sfx/USZURG01.wav",
+                "USZURG04": "data/sfx/USZURG04.wav",
+                "USZURG06": "data/sfx/USZURG06.wav",
+                "USZURG07": "data/sfx/USZURG07.wav",
+                "USZURG10": "data/sfx/USZURG10.wav",
+                "USZURG12": "data/sfx/USZURG12.wav",
+                "USZURG13": "data/sfx/USZURG13.wav",
+                "USZURG16": "data/sfx/USZURG16.wav"
             },
             "stinkypete": {
-                "_icon": "assets/icons/enemies/stinkypete.ico"
+                "_icon": "assets/icons/enemies/stinkypete.webp",
+                "USPROS02": "data/sfx/USPROS02.wav",
+                "USPROS03": "data/sfx/USPROS03.wav",
+                "USPROS05": "data/sfx/USPROS05.wav",
+                "USPROS07": "data/sfx/USPROS07.wav",
+                "USPROS09": "data/sfx/USPROS09.wav",
+                "USPROS12": "data/sfx/USPROS12.wav",
+                "USPROS17": "data/sfx/USPROS17.wav",
+                "USPROS19": "data/sfx/USPROS19.wav",
+                "USPROS20": "data/sfx/USPROS20.wav",
+                "USPROS27": "data/sfx/USPROS27.wav"
             },
             "blacksmith": {
-                "_icon": "assets/icons/enemies/blacksmit.ico"
+                "_icon": "assets/icons/enemies/blacksmith.webp"
             }
         },
         "levels": {
@@ -288,7 +352,10 @@
                 "_icon": false,
                 "Level08": "data/sfx/Level08.wav",
                 "USALI01": "data/sfx/USALI01.wav",
-                "USALI02": "data/sfx/USALI02.wav"
+                "USALI02": "data/sfx/USALI02.wav",
+                "Vidgame1": "data/sfx/Vidgame1.wav",
+                "Vidgame2": "data/sfx/Vidgame2.wav",
+                "Vidgame3": "data/sfx/Vidgame3.wav"
             },
             "9": {
                 "_icon": false,
@@ -382,6 +449,1000 @@
             "13": "data/gfx/level5a.ngn",
             "14": "data/gfx/level5b.ngn",
             "15": "data/gfx/level5c.ngn"
+        }
+    },
+    "dialogues": {
+        "strings_separator_binary_value": "00",
+        "special_characters_binary_value": {
+            "¡": "a1",
+            "ç": "e7",
+            "è": "e8",
+            "é": "e9",
+            "á": "e1",
+            "â": "e2",
+            "à": "e0",
+            "í": "ed",
+            "î": "ee",
+            "ó": "f3",
+            "ô": "f4"
+        },
+        "language_detection": {
+            "french": {
+                "yes": {
+                    "offset_start": "000f8cb0",
+                    "offset_end": "000f8cb2",
+                    "ansi_content": "oui",
+                    "binary_content": "4F 55 49"
+                },
+                "no": {
+                    "offset_start": "000f8cbc",
+                    "offset_end": "000f8cbe",
+                    "ansi_content": "non",
+                    "binary_content": "4E 4F 4E"
+                }
+            },
+            "english_us": {
+                "yes": {
+                    "offset_start": "000f5cb0",
+                    "offset_end": "000f5cb2",
+                    "ansi_content": "yes",
+                    "binary_content": "59 45 53"
+                },
+                "no": {
+                    "offset_start": "000f5cbc",
+                    "offset_end": "000f5cbd",
+                    "ansi_content": "no",
+                    "binary_content": "4E 4F"
+                }
+            }
+        },
+        "strings": {
+            "english_us": {
+                "levels_name_selection_screen": {
+                    "1": {
+                        "offset_start": "000F5B7C",
+                        "offset_end": "000F5B87",
+                        "ansi_content": "andy's house",
+                        "binary_content": "61 6E 64 79 27 73 20 68 6F 75 73 65"
+                    },
+                    "2": {
+                        "offset_start": "000F5B8C",
+                        "offset_end": "000F5B9E",
+                        "ansi_content": "andy's neighborhood",
+                        "binary_content": "61 6E 64 79 27 73 20 6E 65 69 67 68 62 6F 72 68 6F 6F 64"
+                    },
+                    "3": {
+                        "offset_start": "000F5BA0",
+                        "offset_end": "000F5BA9",
+                        "ansi_content": "bombs away",
+                        "binary_content": "62 6F 6D 62 73 20 61 77 61 79"
+                    },
+                    "4": {
+                        "offset_start": "000F5BAC",
+                        "offset_end": "000F5BBC",
+                        "ansi_content": "construction yard",
+                        "binary_content": "63 6F 6E 73 74 72 75 63 74 69 6F 6E 20 79 61 72 64"
+                    },
+                    "5": {
+                        "offset_start": "000F5BC0",
+                        "offset_end": "000F5BD1",
+                        "ansi_content": "alleys and gullies",
+                        "binary_content": "61 6C 6C 65 79 73 20 61 6E 64 20 67 75 6C 6C 69 65 73"
+                    },
+                    "6": {
+                        "offset_start": "000F5BD4",
+                        "offset_end": "000F5BDC",
+                        "ansi_content": "slime time",
+                        "binary_content": "73 6C 69 6D 65 20 74 69 6D 65"
+                    },
+                    "7": {
+                        "offset_start": "000F5BE0",
+                        "offset_end": "000F5BEC",
+                        "ansi_content": "al's toy barn",
+                        "binary_content": "61 6C 27 73 20 74 6F 79 20 62 61 72 6E"
+                    },
+                    "8": {
+                        "offset_start": "000F5BF0",
+                        "offset_end": "000F5BFE",
+                        "ansi_content": "al's space land",
+                        "binary_content": "61 6C 27 73 20 73 70 61 63 65 20 6C 61 6E 64"
+                    },
+                    "9": {
+                        "offset_start": "000F5C00",
+                        "offset_end": "000F5C11",
+                        "ansi_content": "toy barn encounter",
+                        "binary_content": "74 6F 79 20 62 61 72 6E 20 65 6E 63 6F 75 6E 74 65 72"
+                    },
+                    "10": {
+                        "offset_start": "000F5C14",
+                        "offset_end": "000F5C1F",
+                        "ansi_content": "elevator hop",
+                        "binary_content": "65 6C 65 76 61 74 6F 72 20 68 6F 70"
+                    },
+                    "11": {
+                        "offset_start": "000F5C24",
+                        "offset_end": "000F5C31",
+                        "ansi_content": "al's penthouse",
+                        "binary_content": "61 6C 27 73 20 70 65 6E 74 68 6F 75 73 65"
+                    },
+                    "12": {
+                        "offset_start": "000F5C34",
+                        "offset_end": "000F5C48",
+                        "ansi_content": "the evil emperor zurg",
+                        "binary_content": "74 68 65 20 65 76 69 6C 20 65 6D 70 65 72 6F 72 20 7A 75 72 67"
+                    },
+                    "13": {
+                        "offset_start": "000F5C4C",
+                        "offset_end": "000F5C5F",
+                        "ansi_content": "airport infiltration",
+                        "binary_content": "61 69 72 70 6F 72 74 20 69 6E 66 69 6C 74 72 61 74 69 6F 6E"
+                    },
+                    "14": {
+                        "offset_start": "000F5C64",
+                        "offset_end": "000F5C71",
+                        "ansi_content": "tarmac trouble",
+                        "binary_content": "74 61 72 6D 61 63 20 74 72 6F 75 62 6C 65"
+                    },
+                    "15": {
+                        "offset_start": "000F5C74",
+                        "offset_end": "000F5C81",
+                        "ansi_content": "final showdown",
+                        "binary_content": "66 69 6E 61 6C 20 73 68 6F 77 64 6F 77 6E"
+                    }
+                },
+                "dialogues": {
+                    "common": {
+                        "hamm_asks_50_coins": {
+                            "offset_start": "001027E0",
+                            "offset_end": "00102832",
+                            "ansi_content": "hi buzz! if you can bring me ^fifty^ coins, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 72 69 6E 67 20 6D 65 20 5E 66 69 66 74 79 5E 20 63 6F 69 6E 73 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "hamm_thanks_50_coins": {
+                            "offset_start": "00102834",
+                            "offset_end": "00102865",
+                            "ansi_content": "well done buzz! here is your pizza planet ^token^.",
+                            "binary_content": "77 65 6C 6C 20 64 6F 6E 65 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "rex_no_hint_left": {
+                            "offset_start": "00102868",
+                            "offset_end": "0010288B",
+                            "ansi_content": "hey! you have all the ^tokens^ buzz!",
+                            "binary_content": "68 65 79 21 20 79 6F 75 20 68 61 76 65 20 61 6C 6C 20 74 68 65 20 5E 74 6F 6B 65 6E 73 5E 20 62 75 7A 7A 21"
+                        }
+                    },
+                    "1": {
+                        "boss": {
+                            "offset_start": "000F0330",
+                            "offset_end": "000F0367",
+                            "ansi_content": "ha ha ha ha ... defeat the ^tin robot^ to get a ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 74 69 6E 20 72 6F 62 6F 74 5E 20 74 6F 20 67 65 74 20 61 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "bopeep_asks_collectibles": {
+                            "offset_start": "000F036C",
+                            "offset_end": "000F03DE",
+                            "ansi_content": "hi buzz! please find my ^five^ missing ^sheep^. when you find them come back and see me for a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 70 6C 65 61 73 65 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 73 68 65 65 70 5E 2E 20 77 68 65 6E 20 79 6F 75 20 66 69 6E 64 20 74 68 65 6D 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 73 65 65 20 6D 65 20 66 6F 72 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "bopeep_thanks": {
+                            "offset_start": "000F03E0",
+                            "offset_end": "000F0427",
+                            "ansi_content": "you found my ^sheep^ buzz! thank you, here is your pizza planet ^token^.",
+                            "binary_content": "79 6F 75 20 66 6F 75 6E 64 20 6D 79 20 5E 73 68 65 65 70 5E 20 62 75 7A 7A 21 20 74 68 61 6E 6B 20 79 6F 75 2C 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "rc_race": {
+                            "offset_start": "000F042C",
+                            "offset_end": "000F04CD",
+                            "ansi_content": "hi buzz! i challenge you to a race! we will race ^3^ laps around the car. if you beat me, i will give you a pizza planet ^token.^ get ready to race 3... 2... 1...",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 20 63 68 61 6C 6C 65 6E 67 65 20 79 6F 75 20 74 6F 20 61 20 72 61 63 65 21 20 77 65 20 77 69 6C 6C 20 72 61 63 65 20 5E 33 5E 20 6C 61 70 73 20 61 72 6F 75 6E 64 20 74 68 65 20 63 61 72 2E 20 69 66 20 79 6F 75 20 62 65 61 74 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 2E 5E 20 67 65 74 20 72 65 61 64 79 20 74 6F 20 72 61 63 65 20 33 2E 2E 2E 20 32 2E 2E 2E 20 31 2E 2E 2E"
+                        },
+                        "hint_cube_shoot_spin": {
+                            "offset_start": "000F04D0",
+                            "offset_end": "000F05B8",
+                            "ansi_content": "if you press the fire button you can attack with your laser. if you press the spin button you can attack with your spin attack. hold down the button to charge up the attack. your spin attack can deflect objects that are fired at you.",
+                            "binary_content": "69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 66 69 72 65 20 62 75 74 74 6F 6E 20 79 6F 75 20 63 61 6E 20 61 74 74 61 63 6B 20 77 69 74 68 20 79 6F 75 72 20 6C 61 73 65 72 2E 20 69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 73 70 69 6E 20 62 75 74 74 6F 6E 20 79 6F 75 20 63 61 6E 20 61 74 74 61 63 6B 20 77 69 74 68 20 79 6F 75 72 20 73 70 69 6E 20 61 74 74 61 63 6B 2E 20 68 6F 6C 64 20 64 6F 77 6E 20 74 68 65 20 62 75 74 74 6F 6E 20 74 6F 20 63 68 61 72 67 65 20 75 70 20 74 68 65 20 61 74 74 61 63 6B 2E 20 79 6F 75 72 20 73 70 69 6E 20 61 74 74 61 63 6B 20 63 61 6E 20 64 65 66 6C 65 63 74 20 6F 62 6A 65 63 74 73 20 74 68 61 74 20 61 72 65 20 66 69 72 65 64 20 61 74 20 79 6F 75 2E"
+                        },
+                        "hint_cube_monkey_bars": {
+                            "offset_start": "000F05BC",
+                            "offset_end": "000F0636",
+                            "ansi_content": "if you jump at a horizontal bar you will swing around it. press jump when you have left the bar to jump farther and higher.",
+                            "binary_content": "69 66 20 79 6F 75 20 6A 75 6D 70 20 61 74 20 61 20 68 6F 72 69 7A 6F 6E 74 61 6C 20 62 61 72 20 79 6F 75 20 77 69 6C 6C 20 73 77 69 6E 67 20 61 72 6F 75 6E 64 20 69 74 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 77 68 65 6E 20 79 6F 75 20 68 61 76 65 20 6C 65 66 74 20 74 68 65 20 62 61 72 20 74 6F 20 6A 75 6D 70 20 66 61 72 74 68 65 72 20 61 6E 64 20 68 69 67 68 65 72 2E"
+                        },
+                        "hint_cube_camera": {
+                            "offset_start": "000F0638",
+                            "offset_end": "000F072E",
+                            "ansi_content": "you can change camera mode using the pause menu. active camera will always try and turn to view buzz from behind. passive camera will not turn. the camera left and right buttons turn the ^camera^ in ^passive^ mode and turn ^buzz^ in ^active^ mode.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 63 68 61 6E 67 65 20 63 61 6D 65 72 61 20 6D 6F 64 65 20 75 73 69 6E 67 20 74 68 65 20 70 61 75 73 65 20 6D 65 6E 75 2E 20 61 63 74 69 76 65 20 63 61 6D 65 72 61 20 77 69 6C 6C 20 61 6C 77 61 79 73 20 74 72 79 20 61 6E 64 20 74 75 72 6E 20 74 6F 20 76 69 65 77 20 62 75 7A 7A 20 66 72 6F 6D 20 62 65 68 69 6E 64 2E 20 70 61 73 73 69 76 65 20 63 61 6D 65 72 61 20 77 69 6C 6C 20 6E 6F 74 20 74 75 72 6E 2E 20 74 68 65 20 63 61 6D 65 72 61 20 6C 65 66 74 20 61 6E 64 20 72 69 67 68 74 20 62 75 74 74 6F 6E 73 20 74 75 72 6E 20 74 68 65 20 5E 63 61 6D 65 72 61 5E 20 69 6E 20 5E 70 61 73 73 69 76 65 5E 20 6D 6F 64 65 20 61 6E 64 20 74 75 72 6E 20 5E 62 75 7A 7A 5E 20 69 6E 20 5E 61 63 74 69 76 65 5E 20 6D 6F 64 65 2E"
+                        },
+                        "hint_cube_push": {
+                            "offset_start": "000F0730",
+                            "offset_end": "000F0781",
+                            "ansi_content": "if you see the ^push^ icon you can run into the object and push it out of the way.",
+                            "binary_content": "69 66 20 79 6F 75 20 73 65 65 20 74 68 65 20 5E 70 75 73 68 5E 20 69 63 6F 6E 20 79 6F 75 20 63 61 6E 20 72 75 6E 20 69 6E 74 6F 20 74 68 65 20 6F 62 6A 65 63 74 20 61 6E 64 20 70 75 73 68 20 69 74 20 6F 75 74 20 6F 66 20 74 68 65 20 77 61 79 2E"
+                        },
+                        "hint_cube_extended_jump": {
+                            "offset_start": "000F0784",
+                            "offset_end": "000F07FA",
+                            "ansi_content": "if you press the jump button once and then press it again you can do an extended jump. try it to reach the open drawer.",
+                            "binary_content": "69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 6A 75 6D 70 20 62 75 74 74 6F 6E 20 6F 6E 63 65 20 61 6E 64 20 74 68 65 6E 20 70 72 65 73 73 20 69 74 20 61 67 61 69 6E 20 79 6F 75 20 63 61 6E 20 64 6F 20 61 6E 20 65 78 74 65 6E 64 65 64 20 6A 75 6D 70 2E 20 74 72 79 20 69 74 20 74 6F 20 72 65 61 63 68 20 74 68 65 20 6F 70 65 6E 20 64 72 61 77 65 72 2E"
+                        },
+                        "hint_cube_climb_pole": {
+                            "offset_start": "000F07FC",
+                            "offset_end": "000F08B6",
+                            "ansi_content": "you can grab onto poles. when you are holding on you can push up and down to move up and down the pole. you can press left and right to turn on the pole. press jump to let go of the pole.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 67 72 61 62 20 6F 6E 74 6F 20 70 6F 6C 65 73 2E 20 77 68 65 6E 20 79 6F 75 20 61 72 65 20 68 6F 6C 64 69 6E 67 20 6F 6E 20 79 6F 75 20 63 61 6E 20 70 75 73 68 20 75 70 20 61 6E 64 20 64 6F 77 6E 20 74 6F 20 6D 6F 76 65 20 75 70 20 61 6E 64 20 64 6F 77 6E 20 74 68 65 20 70 6F 6C 65 2E 20 79 6F 75 20 63 61 6E 20 70 72 65 73 73 20 6C 65 66 74 20 61 6E 64 20 72 69 67 68 74 20 74 6F 20 74 75 72 6E 20 6F 6E 20 74 68 65 20 70 6F 6C 65 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 74 6F 20 6C 65 74 20 67 6F 20 6F 66 20 74 68 65 20 70 6F 6C 65 2E"
+                        },
+                        "hint_cube_zipline": {
+                            "offset_start": "000F08B8",
+                            "offset_end": "000F0908",
+                            "ansi_content": "you can jump onto zip lines to slide down them. press jump to let go of the line.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 6A 75 6D 70 20 6F 6E 74 6F 20 7A 69 70 20 6C 69 6E 65 73 20 74 6F 20 73 6C 69 64 65 20 64 6F 77 6E 20 74 68 65 6D 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 74 6F 20 6C 65 74 20 67 6F 20 6F 66 20 74 68 65 20 6C 69 6E 65 2E"
+                        },
+                        "hint_cube_fps_view": {
+                            "offset_start": "000F090C",
+                            "offset_end": "000F0A15",
+                            "ansi_content": "you can target your laser by using your visor view. press the visor toggle button to activate the view. then press the target lock button to swap between visible targets, then press fire to use your laser. use it to shoot the catches holding up the side of the crib.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 74 61 72 67 65 74 20 79 6F 75 72 20 6C 61 73 65 72 20 62 79 20 75 73 69 6E 67 20 79 6F 75 72 20 76 69 73 6F 72 20 76 69 65 77 2E 20 70 72 65 73 73 20 74 68 65 20 76 69 73 6F 72 20 74 6F 67 67 6C 65 20 62 75 74 74 6F 6E 20 74 6F 20 61 63 74 69 76 61 74 65 20 74 68 65 20 76 69 65 77 2E 20 74 68 65 6E 20 70 72 65 73 73 20 74 68 65 20 74 61 72 67 65 74 20 6C 6F 63 6B 20 62 75 74 74 6F 6E 20 74 6F 20 73 77 61 70 20 62 65 74 77 65 65 6E 20 76 69 73 69 62 6C 65 20 74 61 72 67 65 74 73 2C 20 74 68 65 6E 20 70 72 65 73 73 20 66 69 72 65 20 74 6F 20 75 73 65 20 79 6F 75 72 20 6C 61 73 65 72 2E 20 75 73 65 20 69 74 20 74 6F 20 73 68 6F 6F 74 20 74 68 65 20 63 61 74 63 68 65 73 20 68 6F 6C 64 69 6E 67 20 75 70 20 74 68 65 20 73 69 64 65 20 6F 66 20 74 68 65 20 63 72 69 62 2E"
+                        },
+                        "hint_cube_stomp": {
+                            "offset_start": "000F0A18",
+                            "offset_end": "000F0AD8",
+                            "ansi_content": "you can foot ^stomp^ where you see the ^stomp^ icon by pressing jump and then pressing ^spin^ while you are in the air. this will activate switches and catapults and will also act as an attack.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 66 6F 6F 74 20 5E 73 74 6F 6D 70 5E 20 77 68 65 72 65 20 79 6F 75 20 73 65 65 20 74 68 65 20 5E 73 74 6F 6D 70 5E 20 69 63 6F 6E 20 62 79 20 70 72 65 73 73 69 6E 67 20 6A 75 6D 70 20 61 6E 64 20 74 68 65 6E 20 70 72 65 73 73 69 6E 67 20 5E 73 70 69 6E 5E 20 77 68 69 6C 65 20 79 6F 75 20 61 72 65 20 69 6E 20 74 68 65 20 61 69 72 2E 20 74 68 69 73 20 77 69 6C 6C 20 61 63 74 69 76 61 74 65 20 73 77 69 74 63 68 65 73 20 61 6E 64 20 63 61 74 61 70 75 6C 74 73 20 61 6E 64 20 77 69 6C 6C 20 61 6C 73 6F 20 61 63 74 20 61 73 20 61 6E 20 61 74 74 61 63 6B 2E"
+                        },
+                        "potatohead_asks_ear": {
+                            "offset_start": "000F0ADC",
+                            "offset_end": "000F0B5E",
+                            "ansi_content": "hey buzz! you need a ^cosmic shield^ to cross the ^green sludge^. find my missing ^ear^ and i will let you use the ^cosmic shield^!",
+                            "binary_content": "68 65 79 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 61 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 20 74 6F 20 63 72 6F 73 73 20 74 68 65 20 5E 67 72 65 65 6E 20 73 6C 75 64 67 65 5E 2E 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 65 61 72 5E 20 61 6E 64 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 21"
+                        },
+                        "potatohead_thanks_ear": {
+                            "offset_start": "000F0B60",
+                            "offset_end": "000F0C0D",
+                            "ansi_content": "wow! thanks buzz! in return for finding my ^ear^ i will let you use the ^cosmic shield^. it will only protect you from harm for a little while so make sure you use it wisely.",
+                            "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 69 6E 20 72 65 74 75 72 6E 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 65 61 72 5E 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 2E 20 69 74 20 77 69 6C 6C 20 6F 6E 6C 79 20 70 72 6F 74 65 63 74 20 79 6F 75 20 66 72 6F 6D 20 68 61 72 6D 20 66 6F 72 20 61 20 6C 69 74 74 6C 65 20 77 68 69 6C 65 20 73 6F 20 6D 61 6B 65 20 73 75 72 65 20 79 6F 75 20 75 73 65 20 69 74 20 77 69 73 65 6C 79 2E"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F0C78",
+                            "offset_end": "000F0CA8",
+                            "ansi_content": "^hamm^ is sitting on the sofa in the living room.",
+                            "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 73 69 74 74 69 6E 67 20 6F 6E 20 74 68 65 20 73 6F 66 61 20 69 6E 20 74 68 65 20 6C 69 76 69 6E 67 20 72 6F 6F 6D 2E"
+                        },
+                        "rex_hint_bopeep": {
+                            "offset_start": "000F0CAC",
+                            "offset_end": "000F0CEE",
+                            "ansi_content": "^bo peep^ has lost her sheep. she is on the table in the ^kitchen^.",
+                            "binary_content": "5E 62 6F 20 70 65 65 70 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 73 68 65 65 70 2E 20 73 68 65 20 69 73 20 6F 6E 20 74 68 65 20 74 61 62 6C 65 20 69 6E 20 74 68 65 20 5E 6B 69 74 63 68 65 6E 5E 2E"
+                        },
+                        "rex_hint_rc_car": {
+                            "offset_start": "000F0CF0",
+                            "offset_end": "000F0D52",
+                            "ansi_content": "^r.c. car^ is waiting to race you around the garage. he is through the hole in the door downstairs.",
+                            "binary_content": "5E 72 2E 63 2E 20 63 61 72 5E 20 69 73 20 77 61 69 74 69 6E 67 20 74 6F 20 72 61 63 65 20 79 6F 75 20 61 72 6F 75 6E 64 20 74 68 65 20 67 61 72 61 67 65 2E 20 68 65 20 69 73 20 74 68 72 6F 75 67 68 20 74 68 65 20 68 6F 6C 65 20 69 6E 20 74 68 65 20 64 6F 6F 72 20 64 6F 77 6E 73 74 61 69 72 73 2E"
+                        },
+                        "rex_hint_potatohead": {
+                            "offset_start": "000F0D54",
+                            "offset_end": "000F0E15",
+                            "ansi_content": "you can move the boxes on the shelf in the ^basement^ to get to the token on the shelf. it is easier with the ^cosmic shield^. mr. potato head will let you use it, if you find his ^ear^ for him.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 6D 6F 76 65 20 74 68 65 20 62 6F 78 65 73 20 6F 6E 20 74 68 65 20 73 68 65 6C 66 20 69 6E 20 74 68 65 20 5E 62 61 73 65 6D 65 6E 74 5E 20 74 6F 20 67 65 74 20 74 6F 20 74 68 65 20 74 6F 6B 65 6E 20 6F 6E 20 74 68 65 20 73 68 65 6C 66 2E 20 69 74 20 69 73 20 65 61 73 69 65 72 20 77 69 74 68 20 74 68 65 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 2E 20 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 69 74 2C 20 69 66 20 79 6F 75 20 66 69 6E 64 20 68 69 73 20 5E 65 61 72 5E 20 66 6F 72 20 68 69 6D 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F0E18",
+                            "offset_end": "000F0E86",
+                            "ansi_content": "the ^tin robot^ boss is in the attic above us. you can reach the attic by climbing the plant and then the rope.",
+                            "binary_content": "74 68 65 20 5E 74 69 6E 20 72 6F 62 6F 74 5E 20 62 6F 73 73 20 69 73 20 69 6E 20 74 68 65 20 61 74 74 69 63 20 61 62 6F 76 65 20 75 73 2E 20 79 6F 75 20 63 61 6E 20 72 65 61 63 68 20 74 68 65 20 61 74 74 69 63 20 62 79 20 63 6C 69 6D 62 69 6E 67 20 74 68 65 20 70 6C 61 6E 74 20 61 6E 64 20 74 68 65 6E 20 74 68 65 20 72 6F 70 65 2E"
+                        }
+                    },
+                    "2": {
+                        "sergeant_asks_collectibles": {
+                            "offset_start": "000F0FC0",
+                            "offset_end": "000F1074",
+                            "ansi_content": "i need your help, space ranger! ^five^ of my ^troops^ are lost. look for the ^flares^ they are using to signal to you. locate them for me and i will give you a pizza planet ^token^!",
+                            "binary_content": "69 20 6E 65 65 64 20 79 6F 75 72 20 68 65 6C 70 2C 20 73 70 61 63 65 20 72 61 6E 67 65 72 21 20 5E 66 69 76 65 5E 20 6F 66 20 6D 79 20 5E 74 72 6F 6F 70 73 5E 20 61 72 65 20 6C 6F 73 74 2E 20 6C 6F 6F 6B 20 66 6F 72 20 74 68 65 20 5E 66 6C 61 72 65 73 5E 20 74 68 65 79 20 61 72 65 20 75 73 69 6E 67 20 74 6F 20 73 69 67 6E 61 6C 20 74 6F 20 79 6F 75 2E 20 6C 6F 63 61 74 65 20 74 68 65 6D 20 66 6F 72 20 6D 65 20 61 6E 64 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "sergeant_thanks": {
+                            "offset_start": "000F1078",
+                            "offset_end": "000F10BA",
+                            "ansi_content": "great job locating the ^troops^! here is your pizza planet ^token^.",
+                            "binary_content": "67 72 65 61 74 20 6A 6F 62 20 6C 6F 63 61 74 69 6E 67 20 74 68 65 20 5E 74 72 6F 6F 70 73 5E 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "boss": {
+                            "offset_start": "000F10BC",
+                            "offset_end": "000F10F3",
+                            "ansi_content": "ha ha ha ha ... defeat the ^zurg kite^ to get a ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 7A 75 72 67 20 6B 69 74 65 5E 20 74 6F 20 67 65 74 20 61 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rc_race_challenge": {
+                            "offset_start": "000F10F8",
+                            "offset_end": "000F119C",
+                            "ansi_content": "hi buzz! i challenge you to a race! we will race ^3^ laps around the garden. if you beat me, i will give you a pizza planet ^token.^ get ready to race 3... 2... 1...",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 20 63 68 61 6C 6C 65 6E 67 65 20 79 6F 75 20 74 6F 20 61 20 72 61 63 65 21 20 77 65 20 77 69 6C 6C 20 72 61 63 65 20 5E 33 5E 20 6C 61 70 73 20 61 72 6F 75 6E 64 20 74 68 65 20 67 61 72 64 65 6E 2E 20 69 66 20 79 6F 75 20 62 65 61 74 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 2E 5E 20 67 65 74 20 72 65 61 64 79 20 74 6F 20 72 61 63 65 20 33 2E 2E 2E 20 32 2E 2E 2E 20 31 2E 2E 2E"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F11A0",
+                            "offset_end": "000F11F0",
+                            "ansi_content": "^hamm^ is on the first branch of the ^tree^. climb the ^swing set^ to get to him.",
+                            "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 6F 6E 20 74 68 65 20 66 69 72 73 74 20 62 72 61 6E 63 68 20 6F 66 20 74 68 65 20 5E 74 72 65 65 5E 2E 20 63 6C 69 6D 62 20 74 68 65 20 5E 73 77 69 6E 67 20 73 65 74 5E 20 74 6F 20 67 65 74 20 74 6F 20 68 69 6D 2E"
+                        },
+                        "rex_hint_sarge": {
+                            "offset_start": "000F11F4",
+                            "offset_end": "000F1268",
+                            "ansi_content": "^sarge^ has lost his troops. he is on the steps of andy's house. the troops are using ^flares^ to help you find them.",
+                            "binary_content": "5E 73 61 72 67 65 5E 20 68 61 73 20 6C 6F 73 74 20 68 69 73 20 74 72 6F 6F 70 73 2E 20 68 65 20 69 73 20 6F 6E 20 74 68 65 20 73 74 65 70 73 20 6F 66 20 61 6E 64 79 27 73 20 68 6F 75 73 65 2E 20 74 68 65 20 74 72 6F 6F 70 73 20 61 72 65 20 75 73 69 6E 67 20 5E 66 6C 61 72 65 73 5E 20 74 6F 20 68 65 6C 70 20 79 6F 75 20 66 69 6E 64 20 74 68 65 6D 2E"
+                        },
+                        "rex_hint_rc_car": {
+                            "offset_start": "000F126C",
+                            "offset_end": "000F1356",
+                            "ansi_content": "^r.c. car^ is waiting to race you around the garden. i better warn you though you won't be able to beat him without your ^rocket jet boots^ and your ^rocket jet boots^ aren't available until you help ^mr. potato head^ on another level.",
+                            "binary_content": "5E 72 2E 63 2E 20 63 61 72 5E 20 69 73 20 77 61 69 74 69 6E 67 20 74 6F 20 72 61 63 65 20 79 6F 75 20 61 72 6F 75 6E 64 20 74 68 65 20 67 61 72 64 65 6E 2E 20 69 20 62 65 74 74 65 72 20 77 61 72 6E 20 79 6F 75 20 74 68 6F 75 67 68 20 79 6F 75 20 77 6F 6E 27 74 20 62 65 20 61 62 6C 65 20 74 6F 20 62 65 61 74 20 68 69 6D 20 77 69 74 68 6F 75 74 20 79 6F 75 72 20 5E 72 6F 63 6B 65 74 20 6A 65 74 20 62 6F 6F 74 73 5E 20 61 6E 64 20 79 6F 75 72 20 5E 72 6F 63 6B 65 74 20 6A 65 74 20 62 6F 6F 74 73 5E 20 61 72 65 6E 27 74 20 61 76 61 69 6C 61 62 6C 65 20 75 6E 74 69 6C 20 79 6F 75 20 68 65 6C 70 20 5E 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 5E 20 6F 6E 20 61 6E 6F 74 68 65 72 20 6C 65 76 65 6C 2E"
+                        },
+                        "rex_hint_pool": {
+                            "offset_start": "000F1358",
+                            "offset_end": "000F13A5",
+                            "ansi_content": "you can inflate the ^rubber duck^ to get to the token over the ^swimming pool^.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 69 6E 66 6C 61 74 65 20 74 68 65 20 5E 72 75 62 62 65 72 20 64 75 63 6B 5E 20 74 6F 20 67 65 74 20 74 6F 20 74 68 65 20 74 6F 6B 65 6E 20 6F 76 65 72 20 74 68 65 20 5E 73 77 69 6D 6D 69 6E 67 20 70 6F 6F 6C 5E"
+                        },
+                        "rex_hint_boss_rope": {
+                            "offset_start": "000F13A8",
+                            "offset_end": "000F145C",
+                            "ansi_content": "the ^kite boss^ is at the top of the tree. hey buzz, you can find a rope on the way up! jump onto it and it will fall to the ground. that way you can quickly get back into the tree.",
+                            "binary_content": "74 68 65 20 5E 6B 69 74 65 20 62 6F 73 73 5E 20 69 73 20 61 74 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 74 72 65 65 2E 20 68 65 79 20 62 75 7A 7A 2C 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 61 20 72 6F 70 65 20 6F 6E 20 74 68 65 20 77 61 79 20 75 70 21 20 6A 75 6D 70 20 6F 6E 74 6F 20 69 74 20 61 6E 64 20 69 74 20 77 69 6C 6C 20 66 61 6C 6C 20 74 6F 20 74 68 65 20 67 72 6F 75 6E 64 2E 20 74 68 61 74 20 77 61 79 20 79 6F 75 20 63 61 6E 20 71 75 69 63 6B 6C 79 20 67 65 74 20 62 61 63 6B 20 69 6E 74 6F 20 74 68 65 20 74 72 65 65 2E"
+                        },
+                        "hint_cube_molehills": {
+                            "offset_start": "000F1460",
+                            "offset_end": "000F14B4",
+                            "ansi_content": "the soldier will surrender if you quickly ^stomp^ on the ^molehills^ that he is near.",
+                            "binary_content": "74 68 65 20 73 6F 6C 64 69 65 72 20 77 69 6C 6C 20 73 75 72 72 65 6E 64 65 72 20 69 66 20 79 6F 75 20 71 75 69 63 6B 6C 79 20 5E 73 74 6F 6D 70 5E 20 6F 6E 20 74 68 65 20 5E 6D 6F 6C 65 68 69 6C 6C 73 5E 20 74 68 61 74 20 68 65 20 69 73 20 6E 65 61 72 2E"
+                        }
+                    },
+                    "4": {
+                        "hint_cube_paint_puzzle": {
+                            "offset_start": "000F1570",
+                            "offset_end": "000F15D0",
+                            "ansi_content": "if you can mix the the paint to match the colors on the wall you will get a pizza planet ^token^.",
+                            "binary_content": "69 66 20 79 6F 75 20 63 61 6E 20 6D 69 78 20 74 68 65 20 74 68 65 20 70 61 69 6E 74 20 74 6F 20 6D 61 74 63 68 20 74 68 65 20 63 6F 6C 6F 72 73 20 6F 6E 20 74 68 65 20 77 61 6C 6C 20 79 6F 75 20 77 69 6C 6C 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E"
+                        },
+                        "foreman_asks_collectibles": {
+                            "offset_start": "000F15D4",
+                            "offset_end": "000F164B",
+                            "ansi_content": "hi buzz! if you find my ^five^ missing ^little tikes^ and come back and find me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 6C 69 74 74 6C 65 20 74 69 6B 65 73 5E 20 61 6E 64 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 66 69 6E 64 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "foreman_thanks_collectibles": {
+                            "offset_start": "000F1650",
+                            "offset_end": "000F1699",
+                            "ansi_content": "thanks for finding my ^little tikes^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 6C 69 74 74 6C 65 20 74 69 6B 65 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "boss": {
+                            "offset_start": "000F169C",
+                            "offset_end": "000F",
+                            "ansi_content": "ha ha ha ha ... defeat the ^jackhammer^ boss to get a pizza planet ^token^! i hope you have the ^disk launcher^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21 20 69 20 68 6F 70 65 20 79 6F 75 20 68 61 76 65 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 21"
+                        },
+                        "slinky_race_start": {
+                            "offset_start": "000F1710",
+                            "offset_end": "000F1787",
+                            "ansi_content": "hi buzz! if you can find ^five^ missing ^wrenches^ and bring them to me in time, i will give you a pizza planet ^token^!",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 77 72 65 6E 63 68 65 73 5E 20 61 6E 64 20 62 72 69 6E 67 20 74 68 65 6D 20 74 6F 20 6D 65 20 69 6E 20 74 69 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "slinky_race_during": {
+                            "offset_start": "000F178C",
+                            "offset_end": "000F17BC",
+                            "ansi_content": "hurry up buzz! you still have ^wrenches^ to find!",
+                            "binary_content": "68 75 72 72 79 20 75 70 20 62 75 7A 7A 21 20 79 6F 75 20 73 74 69 6C 6C 20 68 61 76 65 20 5E 77 72 65 6E 63 68 65 73 5E 20 74 6F 20 66 69 6E 64 21"
+                        },
+                        "slinky_race_end": {
+                            "offset_start": "000F17C0",
+                            "offset_end": "000F1813",
+                            "ansi_content": "well done buzz! you have found all the ^wrenches^! here is your pizza planet ^token^!",
+                            "binary_content": "77 65 6C 6C 20 64 6F 6E 65 20 62 75 7A 7A 21 20 79 6F 75 20 68 61 76 65 20 66 6F 75 6E 64 20 61 6C 6C 20 74 68 65 20 5E 77 72 65 6E 63 68 65 73 5E 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E"
+                        },
+                        "potatohead_asks_eye": {
+                            "offset_start": "000F1818",
+                            "offset_end": "000F1890D",
+                            "ansi_content": "hi buzz! you need a ^disk launcher^ to defeat the angry ^jackhammer^ boss. find my missing ^eye^, i will give you the ^disk launcher^!",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 61 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 20 74 6F 20 64 65 66 65 61 74 20 74 68 65 20 61 6E 67 72 79 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 2E 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 65 79 65 5E 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 21"
+                        },
+                        "potatohead_thanks_eye": {
+                            "offset_start": "000F18A0",
+                            "offset_end": "000F1927",
+                            "ansi_content": "wow! thanks buzz! in return for finding my ^eye^ i will let you use the ^disk launcher^. it should help you defeat the toughest enemies!",
+                            "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 69 6E 20 72 65 74 75 72 6E 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 65 79 65 5E 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 2E 20 69 74 20 73 68 6F 75 6C 64 20 68 65 6C 70 20 79 6F 75 20 64 65 66 65 61 74 20 74 68 65 20 74 6F 75 67 68 65 73 74 20 65 6E 65 6D 69 65 73 21"
+                        },
+                        "potatohead_disk_tuto": {
+                            "offset_start": "000F192C",
+                            "offset_end": "000F1969",
+                            "ansi_content": "the ^disk launcher^ will help you defeat the toughest enemies!",
+                            "binary_content": "74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 20 77 69 6C 6C 20 68 65 6C 70 20 79 6F 75 20 64 65 66 65 61 74 20 74 68 65 20 74 6F 75 67 68 65 73 74 20 65 6E 65 6D 69 65 73 21"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F196C",
+                            "offset_end": "000F1998",
+                            "ansi_content": "i think i saw hamm over by the ^wheelbarrow^.",
+                            "binary_content": "69 20 74 68 69 6E 6B 20 69 20 73 61 77 20 68 61 6D 6D 20 6F 76 65 72 20 62 79 20 74 68 65 20 5E 77 68 65 65 6C 62 61 72 72 6F 77 5E 2E"
+                        },
+                        "rex_hint_foreman": {
+                            "offset_start": "000F199C",
+                            "offset_end": "000F19E7",
+                            "ansi_content": "the ^foreman^ has lost his little tike workers. he is over by the ^trailer^.",
+                            "binary_content": "74 68 65 20 5E 66 6F 72 65 6D 61 6E 5E 20 68 61 73 20 6C 6F 73 74 20 68 69 73 20 6C 69 74 74 6C 65 20 74 69 6B 65 20 77 6F 72 6B 65 72 73 2E 20 68 65 20 69 73 20 6F 76 65 72 20 62 79 20 74 68 65 20 5E 74 72 61 69 6C 65 72 5E 2E"
+                        },
+                        "rex_hint_slinky": {
+                            "offset_start": "000F19EC",
+                            "offset_end": "000F1A2D",
+                            "ansi_content": "^slinky^ is right under the girders. he has a ^challenge^ for you!",
+                            "binary_content": "5E 73 6C 69 6E 6B 79 5E 20 69 73 20 72 69 67 68 74 20 75 6E 64 65 72 20 74 68 65 20 67 69 72 64 65 72 73 2E 20 68 65 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 21"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F1A30",
+                            "offset_end": "000F1A68",
+                            "ansi_content": "there is a paint mixing puzzle to solve in the ^trailer^!",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 70 61 69 6E 74 20 6D 69 78 69 6E 67 20 70 75 7A 7A 6C 65 20 74 6F 20 73 6F 6C 76 65 20 69 6E 20 74 68 65 20 5E 74 72 61 69 6C 65 72 5E 21"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F1A6C",
+                            "offset_end": "000F1B24",
+                            "ansi_content": "the ^jackhammer^ boss is at the top of the girders. i better warn you though, you need to help ^mr. potato head^ find his eye to get the ^disk launcher^ to defeat the ^jackhammer^ boss.",
+                            "binary_content": "74 68 65 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 20 69 73 20 61 74 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 67 69 72 64 65 72 73 2E 20 69 20 62 65 74 74 65 72 20 77 61 72 6E 20 79 6F 75 20 74 68 6F 75 67 68 2C 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 68 65 6C 70 20 5E 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 5E 20 66 69 6E 64 20 68 69 73 20 65 79 65 20 74 6F 20 67 65 74 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 20 74 6F 20 64 65 66 65 61 74 20 74 68 65 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 2E"
+                        }
+                    },
+                    "5": {
+                        "boss": {
+                            "offset_start": "000F1D10",
+                            "offset_end": "000F1D5A",
+                            "ansi_content": "ha ha ha ha ... defeat the ^ clown top^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 20 63 6C 6F 77 6E 20 74 6F 70 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "mama_duck_asks_collectibles": {
+                            "offset_start": "000F1D5C",
+                            "offset_end": "000F1DE8",
+                            "ansi_content": "hi buzz! i have lost all my ^baby ducklings^! if you can find all ^five^ of them and come and see me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 20 68 61 76 65 20 6C 6F 73 74 20 61 6C 6C 20 6D 79 20 5E 62 61 62 79 20 64 75 63 6B 6C 69 6E 67 73 5E 21 20 69 66 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 61 6C 6C 20 5E 66 69 76 65 5E 20 6F 66 20 74 68 65 6D 20 61 6E 64 20 63 6F 6D 65 20 61 6E 64 20 73 65 65 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "mama_duck_thanks_collectibles": {
+                            "offset_start": "000F1DEC",
+                            "offset_end": "000F1E37",
+                            "ansi_content": "thanks for finding my ^baby ducklings^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 62 61 62 79 20 64 75 63 6B 6C 69 6E 67 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "slinky_race_start": {
+                            "offset_start": "000F1E3C",
+                            "offset_end": "000F1EAB",
+                            "ansi_content": "howdy buzz! if you can bring me ^five^ bones before you run out of time, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 6F 77 64 79 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 72 69 6E 67 20 6D 65 20 5E 66 69 76 65 5E 20 62 6F 6E 65 73 20 62 65 66 6F 72 65 20 79 6F 75 20 72 75 6E 20 6F 75 74 20 6F 66 20 74 69 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "slinky_race_during": {
+                            "offset_start": "000F1EB0",
+                            "offset_end": "000F1ED2",
+                            "ansi_content": "quick! you need to find more bones!",
+                            "binary_content": "71 75 69 63 6B 21 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 66 69 6E 64 20 6D 6F 72 65 20 62 6F 6E 65 73 21"
+                        },
+                        "slinky_race_end": {
+                            "offset_start": "000F1ED4",
+                            "offset_end": "000F1F1B",
+                            "ansi_content": "well done! you found all of my bones! here is your pizza planet ^token^!",
+                            "binary_content": "77 65 6C 6C 20 64 6F 6E 65 21 20 79 6F 75 20 66 6F 75 6E 64 20 61 6C 6C 20 6F 66 20 6D 79 20 62 6F 6E 65 73 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F1F20",
+                            "offset_end": "000F1F53",
+                            "ansi_content": "i saw ^hamm^ in the market place near an ^umbrella^.",
+                            "binary_content": "69 20 73 61 77 20 5E 68 61 6D 6D 5E 20 69 6E 20 74 68 65 20 6D 61 72 6B 65 74 20 70 6C 61 63 65 20 6E 65 61 72 20 61 6E 20 5E 75 6D 62 72 65 6C 6C 61 5E 2E"
+                        },
+                        "rex_hint_mama_duck": {
+                            "offset_start": "000F1F58",
+                            "offset_end": "000F1FA1",
+                            "ansi_content": "the ^mother duck^ has lost her ^ducklings^. she is near the central drain.",
+                            "binary_content": "74 68 65 20 5E 6D 6F 74 68 65 72 20 64 75 63 6B 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 5E 64 75 63 6B 6C 69 6E 67 73 5E 2E 20 73 68 65 20 69 73 20 6E 65 61 72 20 74 68 65 20 63 65 6E 74 72 61 6C 20 64 72 61 69 6E 2E"
+                        },
+                        "rex_hint_slinky": {
+                            "offset_start": "000F1FA4",
+                            "offset_end": "000F2008",
+                            "ansi_content": "^slinky^ has a ^challenge^ for you. he is on the island in the middle of the ^gully^ over this fence.",
+                            "binary_content": "5E 73 6C 69 6E 6B 79 5E 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 2E 20 68 65 20 69 73 20 6F 6E 20 74 68 65 20 69 73 6C 61 6E 64 20 69 6E 20 74 68 65 20 6D 69 64 64 6C 65 20 6F 66 20 74 68 65 20 5E 67 75 6C 6C 79 5E 20 6F 76 65 72 20 74 68 69 73 20 66 65 6E 63 65 2E"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F200C",
+                            "offset_end": "000F206C",
+                            "ansi_content": "there is a ^token^ on the table in the market place. you need to float over to it on a ^balloon^.",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 6F 6E 20 74 68 65 20 74 61 62 6C 65 20 69 6E 20 74 68 65 20 6D 61 72 6B 65 74 20 70 6C 61 63 65 2E 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 66 6C 6F 61 74 20 6F 76 65 72 20 74 6F 20 69 74 20 6F 6E 20 61 20 5E 62 61 6C 6C 6F 6F 6E 5E 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F2070",
+                            "offset_end": "000F211C",
+                            "ansi_content": "the ^clown top^ boss is on the roof of the apartment building. you need a ^grappling hook^ to climb up. help ^mr. potato head^ on another level to open the ^grappling hook^.",
+                            "binary_content": "74 68 65 20 5E 63 6C 6F 77 6E 20 74 6F 70 5E 20 62 6F 73 73 20 69 73 20 6F 6E 20 74 68 65 20 72 6F 6F 66 20 6F 66 20 74 68 65 20 61 70 61 72 74 6D 65 6E 74 20 62 75 69 6C 64 69 6E 67 2E 20 79 6F 75 20 6E 65 65 64 20 61 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 20 74 6F 20 63 6C 69 6D 62 20 75 70 2E 20 68 65 6C 70 20 5E 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 5E 20 6F 6E 20 61 6E 6F 74 68 65 72 20 6C 65 76 65 6C 20 74 6F 20 6F 70 65 6E 20 74 68 65 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 2E"
+                        }
+                    },
+                    "7": {
+                        "potatohead_asks_arm": {
+                            "offset_start": "000F21B8",
+                            "offset_end": "000F2239",
+                            "ansi_content": "hi buzz! you need ^rocket boots^ to cross over to the shopping cart. find my missing ^arm^, i will let you use the ^rocket boots^!",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 20 74 6F 20 63 72 6F 73 73 20 6F 76 65 72 20 74 6F 20 74 68 65 20 73 68 6F 70 70 69 6E 67 20 63 61 72 74 2E 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 61 72 6D 5E 2C 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 21"
+                        },
+                        "potatohead_thanks_arm": {
+                            "offset_start": "000F223C",
+                            "offset_end": "000F22E8",
+                            "ansi_content": "wow! thanks buzz! thanks for finding my ^arm^ now you can use the ^rocket boots^. they give you great speed for a short amount of time. they're great for racing around with!",
+                            "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 61 72 6D 5E 20 6E 6F 77 20 79 6F 75 20 63 61 6E 20 75 73 65 20 74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 2E 20 74 68 65 79 20 67 69 76 65 20 79 6F 75 20 67 72 65 61 74 20 73 70 65 65 64 20 66 6F 72 20 61 20 73 68 6F 72 74 20 61 6D 6F 75 6E 74 20 6F 66 20 74 69 6D 65 2E 20 74 68 65 79 27 72 65 20 67 72 65 61 74 20 66 6F 72 20 72 61 63 69 6E 67 20 61 72 6F 75 6E 64 20 77 69 74 68 21"
+                        },
+                        "potatohead_rocketboots_tuto": {
+                            "offset_start": "000F223C",
+                            "offset_end": "000F22E8",
+                            "ansi_content": "the ^rocket boots^ give you great speed for a short amount of time. they're great for racing around with!",
+                            "binary_content": "74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 20 67 69 76 65 20 79 6F 75 20 67 72 65 61 74 20 73 70 65 65 64 20 66 6F 72 20 61 20 73 68 6F 72 74 20 61 6D 6F 75 6E 74 20 6F 66 20 74 69 6D 65 2E 20 74 68 65 79 27 72 65 20 67 72 65 61 74 20 66 6F 72 20 72 61 63 69 6E 67 20 61 72 6F 75 6E 64 20 77 69 74 68 21"
+                        },
+                        "boss": {
+                            "offset_start": "000F2358",
+                            "offset_end": "000F23A0",
+                            "ansi_content": "ha ha ha ha ... defeat the ^dinosaur^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 64 69 6E 6F 73 61 75 72 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "mama_chicken_asks_collectibles": {
+                            "offset_start": "000F23A4",
+                            "offset_end": "000F2415",
+                            "ansi_content": "hi buzz! if you find my ^five^ missing ^chicks^ and come back and find me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 63 68 69 63 6B 73 5E 20 61 6E 64 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 66 69 6E 64 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "mama_chicken_thanks_collectibles": {
+                            "offset_start": "000F2418",
+                            "offset_end": "000F245B",
+                            "ansi_content": "thanks for finding my ^chicks^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 63 68 69 63 6B 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rooster_chick_race_start": {
+                            "offset_start": "000F2460",
+                            "offset_end": "000F24ED",
+                            "ansi_content": "if you can get to my hatching ^egg^ in time you can keep the ^chick^ that you find in it! come back and see me after you have got the ^chick^!",
+                            "binary_content": "69 66 20 79 6F 75 20 63 61 6E 20 67 65 74 20 74 6F 20 6D 79 20 68 61 74 63 68 69 6E 67 20 5E 65 67 67 5E 20 69 6E 20 74 69 6D 65 20 79 6F 75 20 63 61 6E 20 6B 65 65 70 20 74 68 65 20 5E 63 68 69 63 6B 5E 20 74 68 61 74 20 79 6F 75 20 66 69 6E 64 20 69 6E 20 69 74 21 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 73 65 65 20 6D 65 20 61 66 74 65 72 20 79 6F 75 20 68 61 76 65 20 67 6F 74 20 74 68 65 20 5E 63 68 69 63 6B 5E 21"
+                        },
+                        "rooster_both_race_during": {
+                            "offset_start": "000F24F0",
+                            "offset_end": "000F251A",
+                            "ansi_content": "hurry up, buzz! the ^egg^ is still hatching!",
+                            "binary_content": "68 75 72 72 79 20 75 70 2C 20 62 75 7A 7A 21 20 74 68 65 20 5E 65 67 67 5E 20 69 73 20 73 74 69 6C 6C 20 68 61 74 63 68 69 6E 67 21"
+                        },
+                        "rooster_race_start": {
+                            "offset_start": "000F2520",
+                            "offset_end": "000F2595",
+                            "ansi_content": "this time the egg will hatch quicker but there is a ^token^ inside it! get to it in time and you can keep the ^token^!",
+                            "binary_content": "74 68 69 73 20 74 69 6D 65 20 74 68 65 20 65 67 67 20 77 69 6C 6C 20 68 61 74 63 68 20 71 75 69 63 6B 65 72 20 62 75 74 20 74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 69 6E 73 69 64 65 20 69 74 21 20 67 65 74 20 74 6F 20 69 74 20 69 6E 20 74 69 6D 65 20 61 6E 64 20 79 6F 75 20 63 61 6E 20 6B 65 65 70 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F2598",
+                            "offset_end": "000F25C1",
+                            "ansi_content": "i saw ^hamm^ on the table in the ^office^.",
+                            "binary_content": "69 20 73 61 77 20 5E 68 61 6D 6D 5E 20 6F 6E 20 74 68 65 20 74 61 62 6C 65 20 69 6E 20 74 68 65 20 5E 6F 66 66 69 63 65 5E 2E"
+                        },
+                        "rex_hint_mama_chicken": {
+                            "offset_start": "000F25C4",
+                            "offset_end": "000F26B9",
+                            "ansi_content": "the ^chicken^ has lost her ^chicks^. she is just past the ^bike^ section. buzz, one of the ^chicks^ is on the top of the boxes in this room! you'll need the ^hover boots^ to reach it and ^mr. potato head^ won't give you ^hover boots^ until later.",
+                            "binary_content": "74 68 65 20 5E 63 68 69 63 6B 65 6E 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 5E 63 68 69 63 6B 73 5E 2E 20 73 68 65 20 69 73 20 6A 75 73 74 20 70 61 73 74 20 74 68 65 20 5E 62 69 6B 65 5E 20 73 65 63 74 69 6F 6E 2E 20 62 75 7A 7A 2C 20 6F 6E 65 20 6F 66 20 74 68 65 20 5E 63 68 69 63 6B 73 5E 20 69 73 20 6F 6E 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 62 6F 78 65 73 20 69 6E 20 74 68 69 73 20 72 6F 6F 6D 21 20 79 6F 75 27 6C 6C 20 6E 65 65 64 20 74 68 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 20 74 6F 20 72 65 61 63 68 20 69 74 20 61 6E 64 20 5E 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 5E 20 77 6F 6E 27 74 20 67 69 76 65 20 79 6F 75 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 20 75 6E 74 69 6C 20 6C 61 74 65 72 2E"
+                        },
+                        "rex_hint_rooster": {
+                            "offset_start": "000F26BC",
+                            "offset_end": "000F2715",
+                            "ansi_content": "the ^rooster^ is at the end of the ^hall^ by the office. he has some ^challenges^ for you!",
+                            "binary_content": "74 68 65 20 5E 72 6F 6F 73 74 65 72 5E 20 69 73 20 61 74 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 65 20 5E 68 61 6C 6C 5E 20 62 79 20 74 68 65 20 6F 66 66 69 63 65 2E 20 68 65 20 68 61 73 20 73 6F 6D 65 20 5E 63 68 61 6C 6C 65 6E 67 65 73 5E 20 66 6F 72 20 79 6F 75 21"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F2718",
+                            "offset_end": "000F2802",
+                            "ansi_content": "there is a ^token^ on top of the cabinets in the ^office^. you need to open up the ^locked^ drawers to get to it. try using the ^disk launcher^! if you haven't unlocked it yet, go see ^mr. potato head^ in the ^construction yard^ level.",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 6F 6E 20 74 6F 70 20 6F 66 20 74 68 65 20 63 61 62 69 6E 65 74 73 20 69 6E 20 74 68 65 20 5E 6F 66 66 69 63 65 5E 2E 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 6F 70 65 6E 20 75 70 20 74 68 65 20 5E 6C 6F 63 6B 65 64 5E 20 64 72 61 77 65 72 73 20 74 6F 20 67 65 74 20 74 6F 20 69 74 2E 20 74 72 79 20 75 73 69 6E 67 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 21 20 69 66 20 79 6F 75 20 68 61 76 65 6E 27 74 20 75 6E 6C 6F 63 6B 65 64 20 69 74 20 79 65 74 2C 20 67 6F 20 73 65 65 20 5E 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 5E 20 69 6E 20 74 68 65 20 5E 63 6F 6E 73 74 72 75 63 74 69 6F 6E 20 79 61 72 64 5E 20 6C 65 76 65 6C 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F2804",
+                            "offset_end": "000F2841",
+                            "ansi_content": "the ^dinosaur^ boss is through a tunnel to the ^left^ of here.",
+                            "binary_content": "74 68 65 20 5E 64 69 6E 6F 73 61 75 72 5E 20 62 6F 73 73 20 69 73 20 74 68 72 6F 75 67 68 20 61 20 74 75 6E 6E 65 6C 20 74 6F 20 74 68 65 20 5E 6C 65 66 74 5E 20 6F 66 20 68 65 72 65 2E"
+                        },
+                        "hint_cube_gumball_chick": {
+                            "offset_start": "000F2844",
+                            "offset_end": "000F2909",
+                            "ansi_content": "the ^hay bale ride^ will buck you over to the ^chick^ on the gumball machine but it will stop if you leave the area. unlock the ^rocket boots^ and jet over to the shopping cart to solve this puzzle.",
+                            "binary_content": "74 68 65 20 5E 68 61 79 20 62 61 6C 65 20 72 69 64 65 5E 20 77 69 6C 6C 20 62 75 63 6B 20 79 6F 75 20 6F 76 65 72 20 74 6F 20 74 68 65 20 5E 63 68 69 63 6B 5E 20 6F 6E 20 74 68 65 20 67 75 6D 62 61 6C 6C 20 6D 61 63 68 69 6E 65 20 62 75 74 20 69 74 20 77 69 6C 6C 20 73 74 6F 70 20 69 66 20 79 6F 75 20 6C 65 61 76 65 20 74 68 65 20 61 72 65 61 2E 20 75 6E 6C 6F 63 6B 20 74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 20 61 6E 64 20 6A 65 74 20 6F 76 65 72 20 74 6F 20 74 68 65 20 73 68 6F 70 70 69 6E 67 20 63 61 72 74 20 74 6F 20 73 6F 6C 76 65 20 74 68 69 73 20 70 75 7A 7A 6C 65 2E"
+                        }
+                    },
+                    "8": {
+                        "boss": {
+                            "offset_start": "000F2A68",
+                            "offset_end": "000F2AE2",
+                            "ansi_content": "hey space ranger! return to your ship immediately!... defeat the ^buzz lightyear buggy^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 65 79 20 73 70 61 63 65 20 72 61 6E 67 65 72 21 20 72 65 74 75 72 6E 20 74 6F 20 79 6F 75 72 20 73 68 69 70 20 69 6D 6D 65 64 69 61 74 65 6C 79 21 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 62 75 7A 7A 20 6C 69 67 68 74 79 65 61 72 20 62 75 67 67 79 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "mothership_asks_collectibles": {
+                            "offset_start": "000F2AE4",
+                            "offset_end": "000F2B55",
+                            "ansi_content": "hi buzz! if you find my ^five^ missing ^aliens^ and come back and find me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 61 6C 69 65 6E 73 5E 20 61 6E 64 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 66 69 6E 64 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "mothership_thanks_collectibles": {
+                            "offset_start": "000F2B58",
+                            "offset_end": "000F2B9B",
+                            "ansi_content": "thanks for finding my ^aliens^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 61 6C 69 65 6E 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "ufo_race": {
+                            "offset_start": "000F2BA0",
+                            "offset_end": "000F2C04",
+                            "ansi_content": "hi buzz! if you can beat me to the end of the ^zipline^ course i will give you a pizza planet ^token^",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 65 61 74 20 6D 65 20 74 6F 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 65 20 5E 7A 69 70 6C 69 6E 65 5E 20 63 6F 75 72 73 65 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F2C08",
+                            "offset_end": "000F2C3A",
+                            "ansi_content": "i saw ^hamm^ at the end of the ^laser battle zone^.",
+                            "binary_content": "69 20 73 61 77 20 5E 68 61 6D 6D 5E 20 61 74 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 65 20 5E 6C 61 73 65 72 20 62 61 74 74 6C 65 20 7A 6F 6E 65 5E 2E"
+                        },
+                        "rex_hint_mothership": {
+                            "offset_start": "000F2C3C",
+                            "offset_end": "000F2C8F",
+                            "ansi_content": "the ^mothership^ has returned for the ^aliens^. she is waiting near a pile of boxes.",
+                            "binary_content": "74 68 65 20 5E 6D 6F 74 68 65 72 73 68 69 70 5E 20 68 61 73 20 72 65 74 75 72 6E 65 64 20 66 6F 72 20 74 68 65 20 5E 61 6C 69 65 6E 73 5E 2E 20 73 68 65 20 69 73 20 77 61 69 74 69 6E 67 20 6E 65 61 72 20 61 20 70 69 6C 65 20 6F 66 20 62 6F 78 65 73 2E"
+                        },
+                        "rex_hint_ufo": {
+                            "offset_start": "000F2C94",
+                            "offset_end": "000F2D0A",
+                            "ansi_content": "there is a ^flying saucer^ that wants to challenge you to a ^race^. it is waiting at the start of the ^zipline^ course.",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 66 6C 79 69 6E 67 20 73 61 75 63 65 72 5E 20 74 68 61 74 20 77 61 6E 74 73 20 74 6F 20 63 68 61 6C 6C 65 6E 67 65 20 79 6F 75 20 74 6F 20 61 20 5E 72 61 63 65 5E 2E 20 69 74 20 69 73 20 77 61 69 74 69 6E 67 20 61 74 20 74 68 65 20 73 74 61 72 74 20 6F 66 20 74 68 65 20 5E 7A 69 70 6C 69 6E 65 5E 20 63 6F 75 72 73 65 2E"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F2D0C",
+                            "offset_end": "000F2D65",
+                            "ansi_content": "there is a ^token^ in the claw machine next to you. stomp the button to grab the ^token^.",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 69 6E 20 74 68 65 20 63 6C 61 77 20 6D 61 63 68 69 6E 65 20 6E 65 78 74 20 74 6F 20 79 6F 75 2E 20 73 74 6F 6D 70 20 74 68 65 20 62 75 74 74 6F 6E 20 74 6F 20 67 72 61 62 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F2D68",
+                            "offset_end": "000F2DE0",
+                            "ansi_content": "the ^buzz lightyear buggy^ boss is in a room that can only be reached by climbing the space ^mobile^ in the central area.",
+                            "binary_content": "74 68 65 20 5E 62 75 7A 7A 20 6C 69 67 68 74 79 65 61 72 20 62 75 67 67 79 5E 20 62 6F 73 73 20 69 73 20 69 6E 20 61 20 72 6F 6F 6D 20 74 68 61 74 20 63 61 6E 20 6F 6E 6C 79 20 62 65 20 72 65 61 63 68 65 64 20 62 79 20 63 6C 69 6D 62 69 6E 67 20 74 68 65 20 73 70 61 63 65 20 5E 6D 6F 62 69 6C 65 5E 20 69 6E 20 74 68 65 20 63 65 6E 74 72 61 6C 20 61 72 65 61 2E"
+                        },
+                        "clawmachine_tutorial": {
+                            "offset_start": "000F2DE4",
+                            "offset_end": "000F2EC0",
+                            "ansi_content": "^stomp^ button once to put claw in motion from side to side. ^stomp^ button again to put it in motion from front to back. when claw is centered over ^token^ foot ^stomp^ one last time to grab it. collect your prize below!",
+                            "binary_content": "5E 73 74 6F 6D 70 5E 20 62 75 74 74 6F 6E 20 6F 6E 63 65 20 74 6F 20 70 75 74 20 63 6C 61 77 20 69 6E 20 6D 6F 74 69 6F 6E 20 66 72 6F 6D 20 73 69 64 65 20 74 6F 20 73 69 64 65 2E 20 5E 73 74 6F 6D 70 5E 20 62 75 74 74 6F 6E 20 61 67 61 69 6E 20 74 6F 20 70 75 74 20 69 74 20 69 6E 20 6D 6F 74 69 6F 6E 20 66 72 6F 6D 20 66 72 6F 6E 74 20 74 6F 20 62 61 63 6B 2E 20 77 68 65 6E 20 63 6C 61 77 20 69 73 20 63 65 6E 74 65 72 65 64 20 6F 76 65 72 20 5E 74 6F 6B 65 6E 5E 20 66 6F 6F 74 20 5E 73 74 6F 6D 70 5E 20 6F 6E 65 20 6C 61 73 74 20 74 69 6D 65 20 74 6F 20 67 72 61 62 20 69 74 2E 20 63 6F 6C 6C 65 63 74 20 79 6F 75 72 20 70 72 69 7A 65 20 62 65 6C 6F 77 21"
+                        }
+                    },
+                    "10": {
+                        "boss": {
+                            "offset_start": "000F2F90",
+                            "offset_end": "000F2FDC",
+                            "ansi_content": "ha ha ha ha ... defeat the ^spider gunro^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 73 70 69 64 65 72 20 67 75 6E 72 6F 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "mama_mouse_asks_collectibles": {
+                            "offset_start": "000F2FE0",
+                            "offset_end": "000F3054",
+                            "ansi_content": "hi buzz! if you find my ^five^ missing ^baby mice^ and come back and find me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 62 61 62 79 20 6D 69 63 65 5E 20 61 6E 64 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 66 69 6E 64 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "mama_mouse_thanks_collectibles": {
+                            "offset_start": "000F3058",
+                            "offset_end": "000F309E",
+                            "ansi_content": "thanks for finding my ^baby mice^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 62 61 62 79 20 6D 69 63 65 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "potatohead_asks_foot": {
+                            "offset_start": "000F30A0",
+                            "offset_end": "000F311C",
+                            "ansi_content": "hi buzz! you need the ^grappling hook^ to climb up higher. if you find my missing ^foot^, i will unlock the ^grappling hook^!",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 74 68 65 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 20 74 6F 20 63 6C 69 6D 62 20 75 70 20 68 69 67 68 65 72 2E 20 69 66 20 79 6F 75 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 66 6F 6F 74 5E 2C 20 69 20 77 69 6C 6C 20 75 6E 6C 6F 63 6B 20 74 68 65 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 21"
+                        },
+                        "potatohead_thanks_foot": {
+                            "offset_start": "000F3120",
+                            "offset_end": "000F31EA",
+                            "ansi_content": "wow! thanks buzz! in return for finding my ^foot^ i will let you use the ^grappling hook^. you can aim at the special targets in visor view using the  button and you can launch the hook by pressing fire!",
+                            "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 69 6E 20 72 65 74 75 72 6E 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 66 6F 6F 74 5E 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 2E 20 79 6F 75 20 63 61 6E 20 61 69 6D 20 61 74 20 74 68 65 20 73 70 65 63 69 61 6C 20 74 61 72 67 65 74 73 20 69 6E 20 76 69 73 6F 72 20 76 69 65 77 20 75 73 69 6E 67 20 74 68 65 20 20 62 75 74 74 6F 6E 20 61 6E 64 20 79 6F 75 20 63 61 6E 20 6C 61 75 6E 63 68 20 74 68 65 20 68 6F 6F 6B 20 62 79 20 70 72 65 73 73 69 6E 67 20 66 69 72 65 21"
+                        },
+                        "potatohead_grapplehook_tuto": {
+                            "offset_start": "000F31EC",
+                            "offset_end": "000F3280",
+                            "ansi_content": "with the ^grappling hook^ you can aim at the special targets in visor view using the target lock button and you can launch the hook by pressing fire!",
+                            "binary_content": "77 69 74 68 20 74 68 65 20 5E 67 72 61 70 70 6C 69 6E 67 20 68 6F 6F 6B 5E 20 79 6F 75 20 63 61 6E 20 61 69 6D 20 61 74 20 74 68 65 20 73 70 65 63 69 61 6C 20 74 61 72 67 65 74 73 20 69 6E 20 76 69 73 6F 72 20 76 69 65 77 20 75 73 69 6E 67 20 74 68 65 20 74 61 72 67 65 74 20 6C 6F 63 6B 20 62 75 74 74 6F 6E 20 61 6E 64 20 79 6F 75 20 63 61 6E 20 6C 61 75 6E 63 68 20 74 68 65 20 68 6F 6F 6B 20 62 79 20 70 72 65 73 73 69 6E 67 20 66 69 72 65 21"
+                        },
+                        "dad_mouse_race_start": {
+                            "offset_start": "000F3284",
+                            "offset_end": "000F32D3",
+                            "ansi_content": "hi buzz! if you can beat the ^token^ to the bottom of the shaft you can keep it.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 65 61 74 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 20 74 6F 20 74 68 65 20 62 6F 74 74 6F 6D 20 6F 66 20 74 68 65 20 73 68 61 66 74 20 79 6F 75 20 63 61 6E 20 6B 65 65 70 20 69 74 2E"
+                        },
+                        "dad_mouse_race_during": {
+                            "offset_start": "000F32D8",
+                            "offset_end": "000F3311",
+                            "ansi_content": "hurry up buzz! you may still be able to reach the ^token^!",
+                            "binary_content": "68 75 72 72 79 20 75 70 20 62 75 7A 7A 21 20 79 6F 75 20 6D 61 79 20 73 74 69 6C 6C 20 62 65 20 61 62 6C 65 20 74 6F 20 72 65 61 63 68 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "hint_cube_puzzle": {
+                            "offset_start": "000F3314",
+                            "offset_end": "000F3362",
+                            "ansi_content": "if you line up the ^wire^ you will open the ^door^ and activate the ^elevators^",
+                            "binary_content": "69 66 20 79 6F 75 20 6C 69 6E 65 20 75 70 20 74 68 65 20 5E 77 69 72 65 5E 20 79 6F 75 20 77 69 6C 6C 20 6F 70 65 6E 20 74 68 65 20 5E 64 6F 6F 72 5E 20 61 6E 64 20 61 63 74 69 76 61 74 65 20 74 68 65 20 5E 65 6C 65 76 61 74 6F 72 73 5E"
+                        },
+                        "hint_cube_fan1": {
+                            "offset_start": "000F3368",
+                            "offset_end": "000F33A8",
+                            "ansi_content": "the switch in the control room will activate this ^shortcut^ fan.",
+                            "binary_content": "74 68 65 20 73 77 69 74 63 68 20 69 6E 20 74 68 65 20 63 6F 6E 74 72 6F 6C 20 72 6F 6F 6D 20 77 69 6C 6C 20 61 63 74 69 76 61 74 65 20 74 68 69 73 20 5E 73 68 6F 72 74 63 75 74 5E 20 66 61 6E 2E"
+                        },
+                        "hint_cube_fan2": {
+                            "offset_start": "000F33AC",
+                            "offset_end": "000F33F9",
+                            "ansi_content": "the switch at the top of the elevator shaft will activate this ^shortcut^ fan.",
+                            "binary_content": "74 68 65 20 73 77 69 74 63 68 20 61 74 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 65 6C 65 76 61 74 6F 72 20 73 68 61 66 74 20 77 69 6C 6C 20 61 63 74 69 76 61 74 65 20 74 68 69 73 20 5E 73 68 6F 72 74 63 75 74 5E 20 66 61 6E 2E"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F33FC",
+                            "offset_end": "000F3462",
+                            "ansi_content": "^hamm^ is in the ^electrical room^. use the ^pole swings^ to get to him. watch out fot the electricity!",
+                            "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 69 6E 20 74 68 65 20 5E 65 6C 65 63 74 72 69 63 61 6C 20 72 6F 6F 6D 5E 2E 20 75 73 65 20 74 68 65 20 5E 70 6F 6C 65 20 73 77 69 6E 67 73 5E 20 74 6F 20 67 65 74 20 74 6F 20 68 69 6D 2E 20 77 61 74 63 68 20 6F 75 74 20 66 6F 74 20 74 68 65 20 65 6C 65 63 74 72 69 63 69 74 79 21"
+                        },
+                        "rex_hint_mama_mouse": {
+                            "offset_start": "000F3464",
+                            "offset_end": "000F34C7",
+                            "ansi_content": "^mother mouse^ has lost her baby mice. she is in the control room farther up the ventilation shafts.",
+                            "binary_content": "5E 6D 6F 74 68 65 72 20 6D 6F 75 73 65 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 62 61 62 79 20 6D 69 63 65 2E 20 73 68 65 20 69 73 20 69 6E 20 74 68 65 20 63 6F 6E 74 72 6F 6C 20 72 6F 6F 6D 20 66 61 72 74 68 65 72 20 75 70 20 74 68 65 20 76 65 6E 74 69 6C 61 74 69 6F 6E 20 73 68 61 66 74 73 2E"
+                        },
+                        "rex_hint_dad_mouse": {
+                            "offset_start": "000F34CC",
+                            "offset_end": "000F351C",
+                            "ansi_content": "^father mouse^ is at the top of the elevator shaft. he has a ^challenge^ for you!",
+                            "binary_content": "5E 66 61 74 68 65 72 20 6D 6F 75 73 65 5E 20 69 73 20 61 74 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 65 6C 65 76 61 74 6F 72 20 73 68 61 66 74 2E 20 68 65 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 21"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F3520",
+                            "offset_end": "000F356F",
+                            "ansi_content": "you can activate the elevators by solving the ^wire puzzle^ in the control room.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 61 63 74 69 76 61 74 65 20 74 68 65 20 65 6C 65 76 61 74 6F 72 73 20 62 79 20 73 6F 6C 76 69 6E 67 20 74 68 65 20 5E 77 69 72 65 20 70 75 7A 7A 6C 65 5E 20 69 6E 20 74 68 65 20 63 6F 6E 74 72 6F 6C 20 72 6F 6F 6D 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F3574",
+                            "offset_end": "000F35B2",
+                            "ansi_content": "the ^spider gunro^ boss is in a room above the elevator shafts.",
+                            "binary_content": "74 68 65 20 5E 73 70 69 64 65 72 20 67 75 6E 72 6F 5E 20 62 6F 73 73 20 69 73 20 69 6E 20 61 20 72 6F 6F 6D 20 61 62 6F 76 65 20 74 68 65 20 65 6C 65 76 61 74 6F 72 20 73 68 61 66 74 73 2E"
+                        }
+                    },
+                    "11": {
+                        "boss": {
+                            "offset_start": "000F3828",
+                            "offset_end": "000F3872",
+                            "ansi_content": "ha ha ha ha ... defeat the ^gunslinger^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 67 75 6E 73 6C 69 6E 67 65 72 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "jessie_asks_collectibles": {
+                            "offset_start": "000F3874",
+                            "offset_end": "000F38FE",
+                            "ansi_content": "howdy buzz! all my ^critters^ have escaped! if you can find all ^five^ of them and come and see me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 6F 77 64 79 20 62 75 7A 7A 21 20 61 6C 6C 20 6D 79 20 5E 63 72 69 74 74 65 72 73 5E 20 68 61 76 65 20 65 73 63 61 70 65 64 21 20 69 66 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 61 6C 6C 20 5E 66 69 76 65 5E 20 6F 66 20 74 68 65 6D 20 61 6E 64 20 63 6F 6D 65 20 61 6E 64 20 73 65 65 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "jessie_thanks_collectibles": {
+                            "offset_start": "000F3900",
+                            "offset_end": "000F3945",
+                            "ansi_content": "thanks for finding my ^critters^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 63 72 69 74 74 65 72 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "bullseye_race_start": {
+                            "offset_start": "000F3948",
+                            "offset_end": "000F39BC",
+                            "ansi_content": "howdy buzz! if you can bring me ^five^ horseshoes before you run out of time, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 6F 77 64 79 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 72 69 6E 67 20 6D 65 20 5E 66 69 76 65 5E 20 68 6F 72 73 65 73 68 6F 65 73 20 62 65 66 6F 72 65 20 79 6F 75 20 72 75 6E 20 6F 75 74 20 6F 66 20 74 69 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "bullseye_race_during": {
+                            "offset_start": "000F39C0",
+                            "offset_end": "000F39E7",
+                            "ansi_content": "quick! you need to find more horseshoes!",
+                            "binary_content": "71 75 69 63 6B 21 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 66 69 6E 64 20 6D 6F 72 65 20 68 6F 72 73 65 73 68 6F 65 73 21"
+                        },
+                        "bullseye_race_end": {
+                            "offset_start": "000F39EC",
+                            "offset_end": "000F3A38",
+                            "ansi_content": "well done! you found all of my horseshoes! here is your pizza planet ^token^!",
+                            "binary_content": "77 65 6C 6C 20 64 6F 6E 65 21 20 79 6F 75 20 66 6F 75 6E 64 20 61 6C 6C 20 6F 66 20 6D 79 20 68 6F 72 73 65 73 68 6F 65 73 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F3A3C",
+                            "offset_end": "000F3AB8",
+                            "ansi_content": "^hamm^ is in the ^bathroom^! you can reach the ^bathroom^ through a hidden vent. look out for any ^locks^ that you can shoot!",
+                            "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 69 6E 20 74 68 65 20 5E 62 61 74 68 72 6F 6F 6D 5E 21 20 79 6F 75 20 63 61 6E 20 72 65 61 63 68 20 74 68 65 20 5E 62 61 74 68 72 6F 6F 6D 5E 20 74 68 72 6F 75 67 68 20 61 20 68 69 64 64 65 6E 20 76 65 6E 74 2E 20 6C 6F 6F 6B 20 6F 75 74 20 66 6F 72 20 61 6E 79 20 5E 6C 6F 63 6B 73 5E 20 74 68 61 74 20 79 6F 75 20 63 61 6E 20 73 68 6F 6F 74 21"
+                        },
+                        "rex_hint_jessie": {
+                            "offset_start": "000F3ABC",
+                            "offset_end": "000F3AF8",
+                            "ansi_content": "^jesse^ has lost her critters. she is on the ^kitchen table^.",
+                            "binary_content": "5E 6A 65 73 73 65 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 63 72 69 74 74 65 72 73 2E 20 73 68 65 20 69 73 20 6F 6E 20 74 68 65 20 5E 6B 69 74 63 68 65 6E 20 74 61 62 6C 65 5E 2E"
+                        },
+                        "rex_hint_bullseye": {
+                            "offset_start": "000F3AFC",
+                            "offset_end": "000F3B3C",
+                            "ansi_content": "^bullseye^ has a ^challenge^ for you. he is in the entrance hall.",
+                            "binary_content": "5E 62 75 6C 6C 73 65 79 65 5E 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 2E 20 68 65 20 69 73 20 69 6E 20 74 68 65 20 65 6E 74 72 61 6E 63 65 20 68 61 6C 6C 2E"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F3B40",
+                            "offset_end": "000F3C04",
+                            "ansi_content": "you can get to the token on top of the ^train bed^ if you solve the train puzzle. you need to get the train to stop on the dead end track. you can change the track points using the yellow switches.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 67 65 74 20 74 6F 20 74 68 65 20 74 6F 6B 65 6E 20 6F 6E 20 74 6F 70 20 6F 66 20 74 68 65 20 5E 74 72 61 69 6E 20 62 65 64 5E 20 69 66 20 79 6F 75 20 73 6F 6C 76 65 20 74 68 65 20 74 72 61 69 6E 20 70 75 7A 7A 6C 65 2E 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 67 65 74 20 74 68 65 20 74 72 61 69 6E 20 74 6F 20 73 74 6F 70 20 6F 6E 20 74 68 65 20 64 65 61 64 20 65 6E 64 20 74 72 61 63 6B 2E 20 79 6F 75 20 63 61 6E 20 63 68 61 6E 67 65 20 74 68 65 20 74 72 61 63 6B 20 70 6F 69 6E 74 73 20 75 73 69 6E 67 20 74 68 65 20 79 65 6C 6C 6F 77 20 73 77 69 74 63 68 65 73 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F3C08",
+                            "offset_end": "000F3C50",
+                            "ansi_content": "the ^gunslinger^ boss is in the woody's roundup set in the ^trophy room^.",
+                            "binary_content": "74 68 65 20 5E 67 75 6E 73 6C 69 6E 67 65 72 5E 20 62 6F 73 73 20 69 73 20 69 6E 20 74 68 65 20 77 6F 6F 64 79 27 73 20 72 6F 75 6E 64 75 70 20 73 65 74 20 69 6E 20 74 68 65 20 5E 74 72 6F 70 68 79 20 72 6F 6F 6D 5E 2E"
+                        },
+                        "hint_cube_water_level": {
+                            "offset_start": "000F3C54",
+                            "offset_end": "000F3CFF",
+                            "ansi_content": "^stomp^ the buttons to raise and lower the water level. the button in the bottom of the tub will drain all the water. the other buttons will raise the water to their level.",
+                            "binary_content": "5E 73 74 6F 6D 70 5E 20 74 68 65 20 62 75 74 74 6F 6E 73 20 74 6F 20 72 61 69 73 65 20 61 6E 64 20 6C 6F 77 65 72 20 74 68 65 20 77 61 74 65 72 20 6C 65 76 65 6C 2E 20 74 68 65 20 62 75 74 74 6F 6E 20 69 6E 20 74 68 65 20 62 6F 74 74 6F 6D 20 6F 66 20 74 68 65 20 74 75 62 20 77 69 6C 6C 20 64 72 61 69 6E 20 61 6C 6C 20 74 68 65 20 77 61 74 65 72 2E 20 74 68 65 20 6F 74 68 65 72 20 62 75 74 74 6F 6E 73 20 77 69 6C 6C 20 72 61 69 73 65 20 74 68 65 20 77 61 74 65 72 20 74 6F 20 74 68 65 69 72 20 6C 65 76 65 6C 2E"
+                        },
+                        "hint_cube_train_puzzle": {
+                            "offset_start": "000F3D04",
+                            "offset_end": "000F3DD2",
+                            "ansi_content": "^stomp^ the buttons to change the track points and make the train switch tracks. get the train to go onto the dead end track so that you can push the box to the ^train bed^ to reach the pizza planet ^token^.",
+                            "binary_content": "5E 73 74 6F 6D 70 5E 20 74 68 65 20 62 75 74 74 6F 6E 73 20 74 6F 20 63 68 61 6E 67 65 20 74 68 65 20 74 72 61 63 6B 20 70 6F 69 6E 74 73 20 61 6E 64 20 6D 61 6B 65 20 74 68 65 20 74 72 61 69 6E 20 73 77 69 74 63 68 20 74 72 61 63 6B 73 2E 20 67 65 74 20 74 68 65 20 74 72 61 69 6E 20 74 6F 20 67 6F 20 6F 6E 74 6F 20 74 68 65 20 64 65 61 64 20 65 6E 64 20 74 72 61 63 6B 20 73 6F 20 74 68 61 74 20 79 6F 75 20 63 61 6E 20 70 75 73 68 20 74 68 65 20 62 6F 78 20 74 6F 20 74 68 65 20 5E 74 72 61 69 6E 20 62 65 64 5E 20 74 6F 20 72 65 61 63 68 20 74 68 65 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        }
+                    },
+                    "13": {
+                        "boss": {
+                            "offset_start": "000F4068",
+                            "offset_end": "000F40B2",
+                            "ansi_content": "ha ha ha ha ... defeat the ^prospector^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 70 72 6F 73 70 65 63 74 6F 72 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rocky_race_start": {
+                            "offset_start": "000F40B4",
+                            "offset_end": "000F4122",
+                            "ansi_content": "hi buzz! if you can bring me ^five^ weights before you run out of time, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 62 72 69 6E 67 20 6D 65 20 5E 66 69 76 65 5E 20 77 65 69 67 68 74 73 20 62 65 66 6F 72 65 20 79 6F 75 20 72 75 6E 20 6F 75 74 20 6F 66 20 74 69 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "rocky_race_during": {
+                            "offset_start": "000F4124",
+                            "offset_end": "000F4148",
+                            "ansi_content": "quick! you need to find more weights!",
+                            "binary_content": "71 75 69 63 6B 21 20 79 6F 75 20 6E 65 65 64 20 74 6F 20 66 69 6E 64 20 6D 6F 72 65 20 77 65 69 67 68 74 73 21"
+                        },
+                        "rocky_race_end": {
+                            "offset_start": "000F414C",
+                            "offset_end": "000F419A",
+                            "ansi_content": "well done! you have found all of my weights! here is your pizza planet ^token^!",
+                            "binary_content": "77 65 6C 6C 20 64 6F 6E 65 21 20 79 6F 75 20 68 61 76 65 20 66 6F 75 6E 64 20 61 6C 6C 20 6F 66 20 6D 79 20 77 65 69 67 68 74 73 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "pilot_asks_collectibles": {
+                            "offset_start": "000F419C",
+                            "offset_end": "000F420C",
+                            "ansi_content": "hi buzz! if you can find ^five little tike passengers^ for my next flight i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 5E 66 69 76 65 20 6C 69 74 74 6C 65 20 74 69 6B 65 20 70 61 73 73 65 6E 67 65 72 73 5E 20 66 6F 72 20 6D 79 20 6E 65 78 74 20 66 6C 69 67 68 74 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "pilot_thanks_collectibles": {
+                            "offset_start": "000F4210",
+                            "offset_end": "000F4263",
+                            "ansi_content": "thanks for finding my ^little tike passengers^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 6C 69 74 74 6C 65 20 74 69 6B 65 20 70 61 73 73 65 6E 67 65 72 73 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "potatohead_asks_mouth": {
+                            "offset_start": "000F4268",
+                            "offset_end": "000F42B5",
+                            "ansi_content": "mmm.. mumpf! mmmmu mo mmmme ^hover boots^ mmmm mub ^mouth^ mmmum mi mo mmmump!",
+                            "binary_content": "6D 6D 6D 2E 2E 20 6D 75 6D 70 66 21 20 6D 6D 6D 6D 75 20 6D 6F 20 6D 6D 6D 6D 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 20 6D 6D 6D 6D 20 6D 75 62 20 5E 6D 6F 75 74 68 5E 20 6D 6D 6D 75 6D 20 6D 69 20 6D 6F 20 6D 6D 6D 75 6D 70 21"
+                        },
+                        "potatohead_thanks_mouth": {
+                            "offset_start": "000F42B8",
+                            "offset_end": "000F4382",
+                            "ansi_content": "wow! thanks buzz! in return for finding my ^mouth^ i will let you use the ^hover boots^. you can float higher by holding down the ^jump^ button and you can float lower by letting go of the ^jump^ button.",
+                            "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 69 6E 20 72 65 74 75 72 6E 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 6D 6F 75 74 68 5E 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 2E 20 79 6F 75 20 63 61 6E 20 66 6C 6F 61 74 20 68 69 67 68 65 72 20 62 79 20 68 6F 6C 64 69 6E 67 20 64 6F 77 6E 20 74 68 65 20 5E 6A 75 6D 70 5E 20 62 75 74 74 6F 6E 20 61 6E 64 20 79 6F 75 20 63 61 6E 20 66 6C 6F 61 74 20 6C 6F 77 65 72 20 62 79 20 6C 65 74 74 69 6E 67 20 67 6F 20 6F 66 20 74 68 65 20 5E 6A 75 6D 70 5E 20 62 75 74 74 6F 6E 2E"
+                        },
+                        "potatohead_hoverboots_tuto": {
+                            "offset_start": "000F4384",
+                            "offset_end": "000F440C",
+                            "ansi_content": "with the ^hover boots^ you can float higher by holding down the ^jump^ button and you can float lower by letting go of the ^jump^ button.",
+                            "binary_content": "77 69 74 68 20 74 68 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 20 79 6F 75 20 63 61 6E 20 66 6C 6F 61 74 20 68 69 67 68 65 72 20 62 79 20 68 6F 6C 64 69 6E 67 20 64 6F 77 6E 20 74 68 65 20 5E 6A 75 6D 70 5E 20 62 75 74 74 6F 6E 20 61 6E 64 20 79 6F 75 20 63 61 6E 20 66 6C 6F 61 74 20 6C 6F 77 65 72 20 62 79 20 6C 65 74 74 69 6E 67 20 67 6F 20 6F 66 20 74 68 65 20 5E 6A 75 6D 70 5E 20 62 75 74 74 6F 6E 2E"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F4410",
+                            "offset_end": "000F4443",
+                            "ansi_content": "^hamm^ is on the shelf at the end of the x-ray room.",
+                            "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 6F 6E 20 74 68 65 20 73 68 65 6C 66 20 61 74 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 65 20 78 2D 72 61 79 20 72 6F 6F 6D 2E"
+                        },
+                        "rex_hint_pilot": {
+                            "offset_start": "000F4448",
+                            "offset_end": "000F4493",
+                            "ansi_content": "the ^little tike pilot^ has lost his passengers. he is in the repair hangar.",
+                            "binary_content": "74 68 65 20 5E 6C 69 74 74 6C 65 20 74 69 6B 65 20 70 69 6C 6F 74 5E 20 68 61 73 20 6C 6F 73 74 20 68 69 73 20 70 61 73 73 65 6E 67 65 72 73 2E 20 68 65 20 69 73 20 69 6E 20 74 68 65 20 72 65 70 61 69 72 20 68 61 6E 67 61 72 2E"
+                        },
+                        "rex_hint_rocky": {
+                            "offset_start": "000F4498",
+                            "offset_end": "000F44F2",
+                            "ansi_content": "^rocky gilbraltor^ has a ^challenge^ for you. he is on the floor of the conveyor belt room.",
+                            "binary_content": "5E 72 6F 63 6B 79 20 67 69 6C 62 72 61 6C 74 6F 72 5E 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 2E 20 68 65 20 69 73 20 6F 6E 20 74 68 65 20 66 6C 6F 6F 72 20 6F 66 20 74 68 65 20 63 6F 6E 76 65 79 6F 72 20 62 65 6C 74 20 72 6F 6F 6D 2E"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F44F4",
+                            "offset_end": "000F4575",
+                            "ansi_content": "you can get to the ^token^ on top of the broken plane using the ^hover boots^. mr. potato head has them near the stack of luggage.",
+                            "binary_content": "79 6F 75 20 63 61 6E 20 67 65 74 20 74 6F 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 20 6F 6E 20 74 6F 70 20 6F 66 20 74 68 65 20 62 72 6F 6B 65 6E 20 70 6C 61 6E 65 20 75 73 69 6E 67 20 74 68 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 2E 20 6D 72 2E 20 70 6F 74 61 74 6F 20 68 65 61 64 20 68 61 73 20 74 68 65 6D 20 6E 65 61 72 20 74 68 65 20 73 74 61 63 6B 20 6F 66 20 6C 75 67 67 61 67 65 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F4578",
+                            "offset_end": "000F45EE",
+                            "ansi_content": "the ^prospector^ boss is on the conveyor belt at the top of the luggage stack. you need the ^hover boots^ to reach him.",
+                            "binary_content": "74 68 65 20 5E 70 72 6F 73 70 65 63 74 6F 72 5E 20 62 6F 73 73 20 69 73 20 6F 6E 20 74 68 65 20 63 6F 6E 76 65 79 6F 72 20 62 65 6C 74 20 61 74 20 74 68 65 20 74 6F 70 20 6F 66 20 74 68 65 20 6C 75 67 67 61 67 65 20 73 74 61 63 6B 2E 20 79 6F 75 20 6E 65 65 64 20 74 68 65 20 5E 68 6F 76 65 72 20 62 6F 6F 74 73 5E 20 74 6F 20 72 65 61 63 68 20 68 69 6D 2E"
+                        }
+                    },
+                    "14": {
+                        "boss": {
+                            "offset_start": "000F46D0",
+                            "offset_end": "000F471A",
+                            "ansi_content": "ha ha ha ha ... defeat the ^blacksmith^ boss to get a pizza planet ^token^!",
+                            "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 62 6C 61 63 6B 73 6D 69 74 68 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "slinky_race_start": {
+                            "offset_start": "000F471C",
+                            "offset_end": "000F47A2",
+                            "ansi_content": "hi buzz! if you can reach the end of this path without ^jumping^ or touching the ^green^ slime, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 66 20 79 6F 75 20 63 61 6E 20 72 65 61 63 68 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 69 73 20 70 61 74 68 20 77 69 74 68 6F 75 74 20 5E 6A 75 6D 70 69 6E 67 5E 20 6F 72 20 74 6F 75 63 68 69 6E 67 20 74 68 65 20 5E 67 72 65 65 6E 5E 20 73 6C 69 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "slinky_race_during": {
+                            "offset_start": "000F47A4",
+                            "offset_end": "000F47C8",
+                            "ansi_content": "quick! you can still reach the token!",
+                            "binary_content": "71 75 69 63 6B 21 20 79 6F 75 20 63 61 6E 20 73 74 69 6C 6C 20 72 65 61 63 68 20 74 68 65 20 74 6F 6B 65 6E 21"
+                        },
+                        "tike_asks_collectibles": {
+                            "offset_start": "000F47CC",
+                            "offset_end": "000F4840",
+                            "ansi_content": "hi buzz! i have lost ^five^ pieces of ^luggage^. if you can find them for me, i will give you a pizza planet ^token^.",
+                            "binary_content": "68 69 20 62 75 7A 7A 21 20 69 20 68 61 76 65 20 6C 6F 73 74 20 5E 66 69 76 65 5E 20 70 69 65 63 65 73 20 6F 66 20 5E 6C 75 67 67 61 67 65 5E 2E 20 69 66 20 79 6F 75 20 63 61 6E 20 66 69 6E 64 20 74 68 65 6D 20 66 6F 72 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        },
+                        "tike_thanks_collectibles": {
+                            "offset_start": "000F4844",
+                            "offset_end": "000F4888",
+                            "ansi_content": "thanks for finding my ^luggage^ buzz! here is a pizza planet ^token^!",
+                            "binary_content": "74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 6C 75 67 67 61 67 65 5E 20 62 75 7A 7A 21 20 68 65 72 65 20 69 73 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
+                        },
+                        "rex_hint_hamm": {
+                            "offset_start": "000F488C",
+                            "offset_end": "000F48AC",
+                            "ansi_content": "i think i saw ^hamm^ in zone ^5^.",
+                            "binary_content": "69 20 74 68 69 6E 6B 20 69 20 73 61 77 20 5E 68 61 6D 6D 5E 20 69 6E 20 7A 6F 6E 65 20 5E 35 5E 2E"
+                        },
+                        "rex_hint_tike": {
+                            "offset_start": "000F48B0",
+                            "offset_end": "000F48F3",
+                            "ansi_content": "the ^airport little tike^ has lost his ^luggage^. he is in zone ^3^.",
+                            "binary_content": "74 68 65 20 5E 61 69 72 70 6F 72 74 20 6C 69 74 74 6C 65 20 74 69 6B 65 5E 20 68 61 73 20 6C 6F 73 74 20 68 69 73 20 5E 6C 75 67 67 61 67 65 5E 2E 20 68 65 20 69 73 20 69 6E 20 7A 6F 6E 65 20 5E 33 5E 2E"
+                        },
+                        "rex_hint_slinky": {
+                            "offset_start": "000F48F8",
+                            "offset_end": "000F4994",
+                            "ansi_content": "^slinky^ has a ^challenge^ for you. he is in the middle of the airport next to the central pole. by the way, you can jump on the plane from the central pole.",
+                            "binary_content": "5E 73 6C 69 6E 6B 79 5E 20 68 61 73 20 61 20 5E 63 68 61 6C 6C 65 6E 67 65 5E 20 66 6F 72 20 79 6F 75 2E 20 68 65 20 69 73 20 69 6E 20 74 68 65 20 6D 69 64 64 6C 65 20 6F 66 20 74 68 65 20 61 69 72 70 6F 72 74 20 6E 65 78 74 20 74 6F 20 74 68 65 20 63 65 6E 74 72 61 6C 20 70 6F 6C 65 2E 20 62 79 20 74 68 65 20 77 61 79 2C 20 79 6F 75 20 63 61 6E 20 6A 75 6D 70 20 6F 6E 20 74 68 65 20 70 6C 61 6E 65 20 66 72 6F 6D 20 74 68 65 20 63 65 6E 74 72 61 6C 20 70 6F 6C 65 2E"
+                        },
+                        "rex_hint_puzzle": {
+                            "offset_start": "000F4998",
+                            "offset_end": "000F4A67",
+                            "ansi_content": "there is a ^token^ being carried by the ^helicopter^. signal the ^helicopter^ to land by solving the ^lights^ puzzle in zone ^1^. you can use the ^zipline^ at the end of this trolley to reach the puzzle area.",
+                            "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 62 65 69 6E 67 20 63 61 72 72 69 65 64 20 62 79 20 74 68 65 20 5E 68 65 6C 69 63 6F 70 74 65 72 5E 2E 20 73 69 67 6E 61 6C 20 74 68 65 20 5E 68 65 6C 69 63 6F 70 74 65 72 5E 20 74 6F 20 6C 61 6E 64 20 62 79 20 73 6F 6C 76 69 6E 67 20 74 68 65 20 5E 6C 69 67 68 74 73 5E 20 70 75 7A 7A 6C 65 20 69 6E 20 7A 6F 6E 65 20 5E 31 5E 2E 20 79 6F 75 20 63 61 6E 20 75 73 65 20 74 68 65 20 5E 7A 69 70 6C 69 6E 65 5E 20 61 74 20 74 68 65 20 65 6E 64 20 6F 66 20 74 68 69 73 20 74 72 6F 6C 6C 65 79 20 74 6F 20 72 65 61 63 68 20 74 68 65 20 70 75 7A 7A 6C 65 20 61 72 65 61 2E"
+                        },
+                        "rex_hint_boss": {
+                            "offset_start": "000F4A6C",
+                            "offset_end": "000F4B03",
+                            "ansi_content": "the ^blacksmith^ boss is on the roof of the building in zone ^7^. he is near the radar tower. try and reach it by running down the wings of the ^plane^.",
+                            "binary_content": "74 68 65 20 5E 62 6C 61 63 6B 73 6D 69 74 68 5E 20 62 6F 73 73 20 69 73 20 6F 6E 20 74 68 65 20 72 6F 6F 66 20 6F 66 20 74 68 65 20 62 75 69 6C 64 69 6E 67 20 69 6E 20 7A 6F 6E 65 20 5E 37 5E 2E 20 68 65 20 69 73 20 6E 65 61 72 20 74 68 65 20 72 61 64 61 72 20 74 6F 77 65 72 2E 20 74 72 79 20 61 6E 64 20 72 65 61 63 68 20 69 74 20 62 79 20 72 75 6E 6E 69 6E 67 20 64 6F 77 6E 20 74 68 65 20 77 69 6E 67 73 20 6F 66 20 74 68 65 20 5E 70 6C 61 6E 65 5E 2E"
+                        },
+                        "hint_cube_lights_puzzle": {
+                            "offset_start": "000F4B08",
+                            "offset_end": "000F4BFB",
+                            "ansi_content": "use the ^buttons^ to change the bottom row of lights to match the top row of lights. the puzzle will reset if you take more than ^3^ tries. if you complete the puzzle the helicopter will move down so that you can reach the pizza planet ^token^.",
+                            "binary_content": "75 73 65 20 74 68 65 20 5E 62 75 74 74 6F 6E 73 5E 20 74 6F 20 63 68 61 6E 67 65 20 74 68 65 20 62 6F 74 74 6F 6D 20 72 6F 77 20 6F 66 20 6C 69 67 68 74 73 20 74 6F 20 6D 61 74 63 68 20 74 68 65 20 74 6F 70 20 72 6F 77 20 6F 66 20 6C 69 67 68 74 73 2E 20 74 68 65 20 70 75 7A 7A 6C 65 20 77 69 6C 6C 20 72 65 73 65 74 20 69 66 20 79 6F 75 20 74 61 6B 65 20 6D 6F 72 65 20 74 68 61 6E 20 5E 33 5E 20 74 72 69 65 73 2E 20 69 66 20 79 6F 75 20 63 6F 6D 70 6C 65 74 65 20 74 68 65 20 70 75 7A 7A 6C 65 20 74 68 65 20 68 65 6C 69 63 6F 70 74 65 72 20 77 69 6C 6C 20 6D 6F 76 65 20 64 6F 77 6E 20 73 6F 20 74 68 61 74 20 79 6F 75 20 63 61 6E 20 72 65 61 63 68 20 74 68 65 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                        }
+                    }
+                }
+            }
         }
     }
 }
