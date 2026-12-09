@@ -245,7 +245,9 @@
 	},
 	"sfx_panel": {
 		"hint": "Listen to a sound with the player, then replace it with a .wav file (the game handles stereo poorly: prefer a mono sound).",
-		"replace": "Replace…", "change": "Change…", "remove": "Remove the replacement",
+		"replace": "Replace…",
+		"change": "Change…",
+		"remove": "Remove the replacement",
 		"dialog": "Choose the replacement .wav file",
 		"empty": "No sound to display: the sound effect texts are not available in this language yet."
 	},
