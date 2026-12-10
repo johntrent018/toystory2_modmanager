@@ -19,6 +19,18 @@ from app.preferences import Preferences
 from app.views.app_icon import apply_app_icon
 from app.views.main_window import MainWindow
 
+
+def close_application(root: tk.Tk) -> None:
+    """Ferme l'application sans faire attendre l'utilisateur. / Close the app without making the user wait.
+
+    Détruire une fenêtre qui contient des milliers de composants (le tableau des sons dépliés) prend du temps.
+    On la CACHE d'abord, ce qui est instantané : l'utilisateur la voit disparaître tout de suite, et le
+    nettoyage se fait ensuite, sans qu'il l'attende.
+    """
+    root.withdraw()
+    root.after(0, root.destroy)
+
+
 def main() -> None:
     """Assemble les composants (modèles → contrôleurs → vues). / Wire everything together."""
     app_dir = get_app_dir()
@@ -41,6 +53,7 @@ def main() -> None:
     # --- Vues
     root = tk.Tk()
     apply_app_icon(root)  # icône de l'appli (repli : plume Tk par défaut)
+    root.protocol("WM_DELETE_WINDOW", lambda: close_application(root))  # croix de la fenêtre : fermeture instantanée
     MainWindow(root, lang, bus, list_controller, create_controller, settings_controller)
     root.mainloop()
 

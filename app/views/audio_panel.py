@@ -3,12 +3,17 @@ SFX and Music sub-tabs: a table of sounds with players and a replace button.
 
 Colonnes : Description (icône + nom) | Ressource d'origine (lecteur) | Ressource modifiée (lecteur) | Action.
 La ligne de titres des colonnes reste épinglée en haut ; chaque groupe peut être replié (accordéon).
+
+PERFORMANCE : les widgets d'un groupe ne sont créés que lorsqu'on le DÉPLIE pour la première fois (un onglet
+« Effets sonores » replié n'affiche que quelques titres, donc s'ouvre instantanément). « Tout déplier » construit
+les groupes restants par petites tranches de temps, sans figer la fenêtre.
 """
 from __future__ import annotations
 
 import sys
+import time
 import tkinter as tk
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from tkinter import filedialog, messagebox, ttk
 from tkinter import font as tkfont
 
@@ -24,17 +29,24 @@ from app.views.widgets import IconButton, ScrollableFrame
 
 ICON_SIZE = 24          # taille de l'icône de l'entité qui émet le son
 BASE_X = 8              # marge gauche des groupes de plus haut niveau (alignés à gauche)
-INDENT = 20             # décalage par niveau d'imbrication (petit : on voit la hiérarchie sans gaspiller la place)
+INDENT = 20             # décalage par niveau d'imbrication
 SOUND_EXTRA = 10        # un son est décalé un peu plus que les groupes de son niveau
 CHEVRON_SIZE = 16       # taille du chevron qui replie / déplie un groupe
 SEPARATOR_COLOR = "#9aa3ad"
 PLAYING_ICON = {"playing": "pause", "finished": "refresh"}  # icône du bouton selon l'état (sinon : lecture)
-PREFETCH_BATCH = 12     # lignes préparées par « tour » d'arrière-plan à l'ouverture de l'onglet
-DESCRIPTION_WRAP = 300  # largeur (pixels) à partir de laquelle une description passe à la ligne
-PLAYER_COLUMN = 240     # largeur minimale des colonnes « origine » et « modifiée »
-ACTION_COLUMN = 110
+PREFETCH_BATCH = 12     # lignes préparées par « tour » d'arrière-plan
+BUILD_BUDGET = 0.03     # secondes de construction de groupes par « tour » pour « Tout déplier »
 COLUMNS = 4             # description | origine | modifiée | action
+
+# Largeurs des colonnes en pixels. Elles sont FIXES : ni le contenu affiché, ni les groupes dépliés ne les changent
+# (les textes trop longs passent à la ligne ou sont raccourcis). Seule la colonne « description » s'élargit avec la fenêtre.
+COL_DESCRIPTION = 290   # largeur minimale de la colonne description
+COL_PLAYER = 232        # colonnes « origine » et « modifiée »
+COL_ACTION = 104
+FILE_NAME_MAX = 24      # nombre de caractères du nom de fichier affichés avant « … »
+
 HINT_KEYS = {"sfx": "sfx_panel.hint", "bgm": "audio_panel.hint_bgm"}
+EXPANDED_BY_DEFAULT = {"sfx": False, "bgm": True}  # effets sonores : tout replié au départ (beaucoup de lignes)
 
 
 @dataclass
@@ -50,16 +62,32 @@ class _Control:
 
 
 @dataclass
-class _Group:
-    """Un groupe repliable (titre cliquable avec un chevron). / A collapsible group."""
+class _Slot:
+    """Un son à afficher et sa ligne de grille (réservée d'avance, même si ses widgets ne sont pas encore créés)."""
 
-    expanded: bool = True
+    entry: AudioEntry
+    row: int
+
+
+@dataclass(eq=False)
+class _Group:
+    """Un groupe repliable. Ses widgets ne sont créés qu'au premier dépliage. / A collapsible group, built lazily."""
+
+    entry: AudioEntry
+    row: int                                  # ligne de grille de son titre
+    separator_row: int | None                 # ligne du trait au-dessus (grands groupes seulement, sauf le premier)
+    parent: "_Group | None"
+    expanded: bool
+    has_icons: bool                           # un de ses sons a une icône : tous réservent la place de l'icône
+    chain: tuple["_Group", ...] = ()          # du groupe de plus haut niveau jusqu'à celui-ci inclus
+    items: list = field(default_factory=list)  # ses sous-groupes et ses sons, dans l'ordre
+    built: bool = False
     chevron: IconButton | None = None
 
 
 @dataclass
 class _Visual:
-    """Un élément de la liste (ligne, titre, trait) et les groupes qui le contiennent.
+    """Un élément créé de la liste (ligne, titre, trait) et les groupes qui le contiennent.
     Il n'est affiché que si TOUS ses groupes parents sont dépliés.
     """
 
@@ -70,25 +98,24 @@ class _Visual:
 
 @dataclass
 class _Row:
-    """Les widgets d'UNE ligne (un son). / Widgets of ONE row (one sound)."""
+    """Les widgets d'UNE ligne (un son). Le lecteur « modifié » n'est créé qu'au premier fichier choisi."""
 
     resource: Resource
     original: _Control
-    modified: _Control
-    modified_player: tk.Frame   # lecteur de la colonne « modifiée » (affiché seulement s'il y a un fichier)
-    file_frame: tk.Frame        # nom du fichier choisi + poubelle
-    file_label: ttk.Label
-    trash: IconButton
+    modified_cell: tk.Frame
     placeholder: ttk.Label      # « — » tant qu'aucun fichier n'est choisi
     upload: ttk.Button
+    modified: _Control | None = None
+    modified_player: tk.Frame | None = None   # lecteur de la colonne « modifiée »
+    file_frame: tk.Frame | None = None        # nom du fichier choisi + poubelle
+    file_label: ttk.Label | None = None
+    trash: IconButton | None = None
     source: object = None       # FileSource de remplacement actuellement pris en compte (ou None)
 
 
 class AudioPanel(ttk.Frame):
     """Contenu d'un sous-onglet de sons (« sfx » ou « bgm »). Vue passive : l'état est dans le contrôleur.
 
-    La liste (jusqu'à ~250 lignes) est construite UNE fois, à la première ouverture du sous-onglet, puis
-    seulement mise à jour ligne par ligne : la reconstruire entièrement à chaque action serait trop lent.
     Les sons ne sont pas gardés en mémoire (on ne lit que leur en-tête pour la durée) : une musique de
     plusieurs minutes n'est lue qu'au moment où on l'écoute.
     """
@@ -98,8 +125,12 @@ class AudioPanel(ttk.Frame):
         self._controller = controller
         self._lang = lang
         self._category = category              # "sfx" ou "bgm"
-        self._rows: dict = {}                  # ResourceId → _Row
-        self._visuals: list[_Visual] = []      # tous les éléments de la liste, dans l'ordre
+        self._default_expanded = EXPANDED_BY_DEFAULT.get(category, True)
+        self._rows: dict = {}                  # ResourceId → _Row (seulement les lignes déjà créées)
+        self._visuals: list[_Visual] = []      # tous les éléments déjà créés, dans l'ordre de création
+        self._groups: list[_Group] = []        # tous les groupes (créés ou non), dans l'ordre d'affichage
+        self._top_items: list = []             # groupes (et sons) de plus haut niveau
+        self._pending: list[_Group] = []       # groupes qui restent à construire pour « Tout déplier »
         self._built = False
         self._current: _Control | None = None  # le lecteur en cours de lecture (un seul à la fois)
         self._tick_job: str | None = None
@@ -110,19 +141,23 @@ class AudioPanel(ttk.Frame):
         self._background = ttk.Style().lookup("TFrame", "background") or "#f0f0f0"
         self._backend = default_backend()
 
+        t = lang.t
         self.columnconfigure(0, weight=1)
         self.rowconfigure(2, weight=1)
-        ttk.Label(self, text=lang.t(HINT_KEYS.get(category, "sfx_panel.hint")), foreground="#666666").grid(
-            row=0, column=0, sticky="w", pady=(0, 4))
+        top = ttk.Frame(self)
+        top.grid(row=0, column=0, sticky="ew", pady=(0, 4))
+        top.columnconfigure(0, weight=1)
+        ttk.Label(top, text=t(HINT_KEYS.get(category, "sfx_panel.hint")), foreground="#666666").grid(row=0, column=0, sticky="w")
+        ttk.Button(top, text=t("audio_panel.expand_all"), command=self._expand_all).grid(row=0, column=1, padx=(8, 0))
+        ttk.Button(top, text=t("audio_panel.collapse_all"), command=self._collapse_all).grid(row=0, column=2, padx=(6, 0))
+
         self._list = ScrollableFrame(self, orient="vertical", height=64)
         self._list.grid(row=2, column=0, sticky="nsew")
         grid = self._list.inner
-        # L'espace en plus est réparti entre les trois colonnes de contenu (2 : 1 : 1) pour qu'elles restent équilibrées.
-        grid.columnconfigure(0, weight=2, minsize=200)
-        grid.columnconfigure(1, weight=1, minsize=PLAYER_COLUMN)
-        grid.columnconfigure(2, weight=1, minsize=PLAYER_COLUMN)
-        grid.columnconfigure(3, minsize=ACTION_COLUMN)
-        grid.bind("<Configure>", self._sync_header_columns, add="+")  # la ligne de titres suit la largeur des colonnes
+        grid.columnconfigure(0, weight=1, minsize=COL_DESCRIPTION)   # seule colonne qui s'élargit avec la fenêtre
+        for column, width in ((1, COL_PLAYER), (2, COL_PLAYER), (3, COL_ACTION)):
+            grid.columnconfigure(column, weight=0, minsize=width)
+        grid.bind("<Configure>", self._sync_header_columns, add="+")  # la ligne de titres suit les colonnes
         self.bind("<Map>", lambda _e: self.ensure_built(), add="+")     # construit à la première ouverture
         self.bind("<Unmap>", lambda _e: self._stop_current(), add="+")  # on quitte le sous-onglet : silence
         self.bind("<Destroy>", self._on_destroy, add="+")
@@ -130,7 +165,7 @@ class AudioPanel(ttk.Frame):
     # ------------------------------------------------------------------ construction
 
     def ensure_built(self) -> None:
-        """Construit le tableau si ce n'est pas déjà fait. / Build the table once."""
+        """Prépare le tableau (titres de colonnes + groupes de plus haut niveau) si ce n'est pas déjà fait."""
         if self._built:
             return
         self._built = True
@@ -143,30 +178,49 @@ class AudioPanel(ttk.Frame):
                 row=0, column=0, columnspan=COLUMNS, sticky="w", padx=8, pady=8)
             return
         self._build_header()
-        icon_groups = self._groups_with_icons(entries)
+        self._plan(entries)
+        for item in self._top_items:
+            if isinstance(item, _Group):
+                if item.separator_row is not None:
+                    self._separator(item.separator_row)
+                self._create_group_header(item)
+            else:
+                self._create_sound_row(item, None)
+        if self._default_expanded:
+            for group in [g for g in self._groups if g.expanded]:
+                self._build_children(group)   # ouverts d'emblée (peu de lignes) : construits tout de suite
+        self._sync_header_columns()
 
-        row_index, first_top_group = 0, True
-        stack: list[_Group] = []                 # les groupes ouverts, du plus haut niveau au plus profond
-        stack_ids: list[int] = []                # leur numéro d'entrée (pour retrouver « ce groupe a-t-il des icônes ? »)
+    def _plan(self, entries: list[AudioEntry]) -> None:
+        """Prépare l'arbre des groupes SANS créer de widget : attribue à chaque titre et à chaque son sa ligne de grille.
+        Plan the group tree without creating widgets: give every title and sound its grid row.
+        """
+        icon_groups = self._groups_with_icons(entries)
+        stack: list[_Group] = []
+        stack_ids: list[int] = []
+        row, first_top = 0, True
         for index, entry in enumerate(entries):
             if entry.kind == "group_start":
+                separator_row = None
                 if entry.depth == 0:             # trait de démarcation UNIQUEMENT entre grands groupes
-                    if not first_top_group:
-                        self._separator(row_index)
-                        row_index += 1
-                    first_top_group = False
-                group = self._group_header(row_index, entry, tuple(stack))
+                    if not first_top:
+                        separator_row = row
+                        row += 1
+                    first_top = False
+                parent = stack[-1] if stack else None
+                group = _Group(entry, row, separator_row, parent, self._default_expanded, index in icon_groups)
+                group.chain = (parent.chain if parent else ()) + (group,)
+                (parent.items if parent else self._top_items).append(group)
+                self._groups.append(group)
                 stack.append(group)
                 stack_ids.append(index)
-                row_index += 1
+                row += 1
             elif entry.kind == "group_end":
                 stack.pop()
                 stack_ids.pop()
             else:
-                reserve_icon = bool(stack_ids) and stack_ids[-1] in icon_groups
-                self._sound_row(row_index, entry, tuple(stack), reserve_icon)
-                row_index += 1
-        self._prefetch(list(self._rows.values()))
+                (stack[-1].items if stack else self._top_items).append(_Slot(entry, row))
+                row += 1
 
     @staticmethod
     def _groups_with_icons(entries: list[AudioEntry]) -> set[int]:
@@ -212,7 +266,8 @@ class AudioPanel(ttk.Frame):
         for column, key in ((0, "col_description"), (1, "col_original"), (2, "col_modified")):
             tk.Label(self._header, text=t("audio_panel." + key), font=self._bold, background=header_background,
                      anchor="w").grid(row=0, column=column, sticky="w", padx=(BASE_X + 4 if column == 0 else 4, 4), pady=5)
-        self._header.columnconfigure(3, minsize=ACTION_COLUMN)
+        for column, width in ((0, COL_DESCRIPTION), (1, COL_PLAYER), (2, COL_PLAYER), (3, COL_ACTION)):
+            self._header.columnconfigure(column, minsize=width)
         tk.Frame(outer, height=1, background=SEPARATOR_COLOR).pack(fill="x", side="bottom")
 
     def _sync_header_columns(self, _event: tk.Event | None = None) -> None:
@@ -259,36 +314,89 @@ class AudioPanel(ttk.Frame):
 
     # ------------------------------------------------------------------ groupes (accordéon)
 
-    def _group_header(self, row: int, entry: AudioEntry, ancestors: tuple[_Group, ...]) -> _Group:
+    def _create_group_header(self, group: _Group) -> None:
         """Titre d'un groupe : chevron + (icône) + nom en gras. Un clic sur le titre replie / déplie le groupe."""
-        group = _Group()
+        entry = group.entry
         frame = tk.Frame(self._list.inner, background=self._background)
         top_level = entry.depth == 0
-        frame.grid(row=row, column=0, columnspan=COLUMNS, sticky="w", padx=(BASE_X + entry.depth * INDENT, 4),
+        frame.grid(row=group.row, column=0, columnspan=COLUMNS, sticky="w", padx=(BASE_X + entry.depth * INDENT, 4),
                    pady=(4, 2) if top_level else (2, 1))
-        group.chevron = IconButton(frame, "chevron_down", lambda g=group: self._toggle_group(g), color="#555555",
-                                   hover_color="#1a5fb4", size=CHEVRON_SIZE, background=self._background)
+        group.chevron = IconButton(frame, "chevron_down" if group.expanded else "chevron_right",
+                                   lambda g=group: self._toggle_group(g), color="#555555", hover_color="#1a5fb4",
+                                   size=CHEVRON_SIZE, background=self._background)
         group.chevron.pack(side="left", padx=(0, 4))
         if entry.icon:
             self._icon_holder(frame, entry.icon).pack(side="left")
         title = tk.Label(frame, text=entry.text, font=self._bold, background=self._background, cursor="hand2")
         title.pack(side="left")
         title.bind("<Button-1>", lambda _e, g=group: self._toggle_group(g))
-        self._add_visual([frame], ancestors)
-        return group
+        self._add_visual([frame], group.chain[:-1])
+
+    def _build_children(self, group: _Group) -> None:
+        """Crée les widgets du contenu d'un groupe (une seule fois). / Create a group's content widgets (once)."""
+        if group.built:
+            return
+        group.built = True
+        new_rows: list[_Row] = []
+        for item in group.items:
+            if isinstance(item, _Group):
+                self._create_group_header(item)
+            else:
+                new_rows.append(self._create_sound_row(item, group))
+        self._prefetch(new_rows)
 
     def _toggle_group(self, group: _Group) -> None:
         """Replie ou déplie un groupe : tout ce qu'il contient (sous-groupes compris) est caché ou réaffiché."""
         group.expanded = not group.expanded
-        group.chevron.set_icon("chevron_down" if group.expanded else "chevron_right")
+        self._set_chevron(group)
+        if group.expanded and not group.built:
+            self._build_children(group)       # premier dépliage : on crée les lignes maintenant
+        self._apply_visibility(group)
+
+    @staticmethod
+    def _set_chevron(group: _Group) -> None:
+        if group.chevron is not None:
+            group.chevron.set_icon("chevron_down" if group.expanded else "chevron_right")
+
+    def _apply_visibility(self, group: _Group | None = None) -> None:
+        """Affiche ou cache les éléments créés selon l'état déplié/replié de leurs groupes parents.
+        `group` : ne traiter que ce qu'il contient (sinon tout).
+        """
         for visual in self._visuals:
-            if group not in visual.ancestors:
+            if group is not None and group not in visual.ancestors:
                 continue
             visible = all(parent.expanded for parent in visual.ancestors)
             for widget in visual.widgets:
                 widget.grid() if visible else widget.grid_remove()
-            if not visible and visual.row is not None and self._current in (visual.row.original, visual.row.modified):
+            if not visible and visual.row is not None and self._current is not None and (
+                    self._current is visual.row.original or self._current is visual.row.modified):
                 self._stop_current()   # le son en cours disparaît de l'écran : on l'arrête
+
+    def _expand_all(self) -> None:
+        """Déplie tout. Les groupes jamais ouverts sont construits par petites tranches (la fenêtre reste réactive)."""
+        self.ensure_built()
+        for group in self._groups:
+            group.expanded = True
+            self._set_chevron(group)
+        self._pending = [g for g in self._groups if not g.built]
+        self._apply_visibility()
+        self._build_pending()
+
+    def _build_pending(self) -> None:
+        deadline = time.perf_counter() + BUILD_BUDGET
+        while self._pending and time.perf_counter() < deadline:
+            self._build_children(self._pending.pop(0))
+        if self._pending:
+            self.after(1, self._build_pending)
+
+    def _collapse_all(self) -> None:
+        """Replie tout (instantané : on ne fait que cacher). / Collapse everything (instant: only hides)."""
+        self.ensure_built()
+        self._pending.clear()
+        for group in self._groups:
+            group.expanded = False
+            self._set_chevron(group)
+        self._apply_visibility()
 
     # ------------------------------------------------------------------ lignes de sons
 
@@ -297,9 +405,9 @@ class AudioPanel(ttk.Frame):
         t = self._lang.t
         play_button = IconButton(parent, "play", lambda: None, tooltip=t("player.play"), size=20, background=self._background)
         play_button.pack(side="left")
-        scale = ttk.Scale(parent, from_=0, to=1, orient="horizontal", length=100)
+        scale = ttk.Scale(parent, from_=0, to=1, orient="horizontal", length=84)
         scale.pack(side="left", padx=4)
-        time_label = ttk.Label(parent, text="—", width=15, anchor="w")
+        time_label = ttk.Label(parent, text="—", width=14, anchor="w")
         time_label.pack(side="left")
         control = _Control(PreviewPlayer(self._backend), play_button, scale, time_label)
         play_button._command = lambda c=control: self._toggle(c)
@@ -308,57 +416,70 @@ class AudioPanel(ttk.Frame):
         scale.bind("<ButtonRelease-1>", lambda _e, c=control: self._seek_released(c), add="+")
         return control
 
-    def _sound_row(self, row: int, entry: AudioEntry, ancestors: tuple[_Group, ...], reserve_icon: bool) -> None:
-        """Une ligne : [icône + description] [lecteur d'origine] [lecteur modifié + fichier] [bouton]."""
+    def _create_sound_row(self, slot: _Slot, group: _Group | None) -> _Row:
+        """Une ligne : [icône + description] [lecteur d'origine] [lecteur modifié + fichier] [bouton].
+        Toutes les cellules sont alignées en haut : les deux lecteurs sont donc exactement à la même hauteur.
+        """
         t = self._lang.t
-        grid, resource = self._list.inner, entry.resource
+        entry = slot.entry
+        grid, resource, row = self._list.inner, entry.resource, slot.row
         indent = BASE_X + entry.depth * INDENT + SOUND_EXTRA   # un son est décalé sous le titre de son groupe
+        holder = entry.icon or (group is not None and group.has_icons)
 
         left = tk.Frame(grid, background=self._background)
-        left.grid(row=row, column=0, sticky="ew", padx=(indent, 4), pady=2)
-        if entry.icon or reserve_icon:
-            self._icon_holder(left, entry.icon).pack(side="left")
+        left.grid(row=row, column=0, sticky="nw", padx=(indent, 4), pady=2)
+        if holder:
+            self._icon_holder(left, entry.icon).pack(side="left", anchor="n")
+        wrap = max(90, COL_DESCRIPTION - indent - 4 - (ICON_SIZE + 6 if holder else 0) - 8)   # ne dépasse jamais la colonne
         tk.Label(left, text=entry.text, background=self._background, anchor="w", justify="left",
-                 wraplength=DESCRIPTION_WRAP).pack(side="left", padx=(2, 0))
+                 wraplength=wrap).pack(side="left", anchor="n", padx=(2, 0))
 
         original_frame = tk.Frame(grid, background=self._background)
-        original_frame.grid(row=row, column=1, sticky="w", padx=4)
+        original_frame.grid(row=row, column=1, sticky="nw", padx=4, pady=2)
         original = self._make_control(original_frame)
 
         modified_cell = tk.Frame(grid, background=self._background)
-        modified_cell.grid(row=row, column=2, sticky="w", padx=4)
+        modified_cell.grid(row=row, column=2, sticky="nw", padx=4, pady=2)
         placeholder = ttk.Label(modified_cell, text="—", foreground="#999999")
-        modified_player = tk.Frame(modified_cell, background=self._background)
-        modified = self._make_control(modified_player)
-        file_frame = tk.Frame(modified_cell, background=self._background)
-        file_label = ttk.Label(file_frame, text="", foreground="#1a5fb4")
-        file_label.pack(side="left")
-        trash = IconButton(file_frame, "trash", lambda: None, tooltip=t("sfx_panel.remove"), hover_color="#c62828",
-                           size=16, background=self._background)
-        trash.pack(side="left", padx=(4, 0))
 
-        upload = ttk.Button(grid, text=t("sfx_panel.replace"), width=-12)
-        upload.grid(row=row, column=3, sticky="e", padx=(4, 8))
+        upload = ttk.Button(grid, text=t("sfx_panel.replace"), width=-10)
+        upload.grid(row=row, column=3, sticky="ne", padx=(4, 8), pady=2)
 
-        item = _Row(resource, original, modified, modified_player, file_frame, file_label, trash, placeholder, upload)
+        item = _Row(resource, original, modified_cell, placeholder, upload)
         self._rows[resource.id] = item
-        trash._command = lambda r=item: self._remove_replacement(r)
         upload.configure(command=lambda r=item: self._choose_file(r))
-        self._add_visual([left, original_frame, modified_cell, upload], ancestors, item)
+        self._add_visual([left, original_frame, modified_cell, upload], group.chain if group else (), item)
         self._paint_source(item)
+        return item
+
+    def _ensure_modified(self, item: _Row) -> None:
+        """Crée (une seule fois) le lecteur et le nom de fichier de la colonne « modifiée »."""
+        if item.modified is not None:
+            return
+        t = self._lang.t
+        item.modified_player = tk.Frame(item.modified_cell, background=self._background)
+        item.modified = self._make_control(item.modified_player)
+        item.file_frame = tk.Frame(item.modified_cell, background=self._background)
+        item.file_label = ttk.Label(item.file_frame, text="", foreground="#1a5fb4")
+        item.file_label.pack(side="left")
+        item.trash = IconButton(item.file_frame, "trash", lambda r=item: self._remove_replacement(r),
+                                tooltip=t("sfx_panel.remove"), hover_color="#c62828", size=16, background=self._background)
+        item.trash.pack(side="left", padx=(4, 0))
 
     # ------------------------------------------------------------------ état d'une ligne
 
     def refresh(self) -> None:
-        """Remet les lignes à jour d'après le contrôleur (nouveau mod, modification, remise à zéro…)."""
+        """Remet les lignes déjà créées à jour d'après le contrôleur (nouveau mod, modification, remise à zéro…)."""
         if not self._built:
             return
         self._stop_current()
         for item in self._rows.values():
             if self._controller.resource_file(item.resource.id) != item.source:
-                item.modified.loaded = False
+                if item.modified is not None:
+                    item.modified.loaded = False
             self._paint_source(item)
-        self._prefetch([r for r in self._rows.values() if not (r.original.loaded and r.modified.loaded)])
+        self._prefetch([r for r in self._rows.values()
+                        if not r.original.loaded or (r.source is not None and not r.modified.loaded)])
 
     def _paint_source(self, item: _Row) -> None:
         """Affiche (ou cache) le lecteur du fichier de remplacement, son nom et le bon texte du bouton."""
@@ -366,13 +487,15 @@ class AudioPanel(ttk.Frame):
         source = self._controller.resource_file(item.resource.id)
         item.source = source
         for widget in (item.placeholder, item.modified_player, item.file_frame):
-            widget.pack_forget()
+            if widget is not None:
+                widget.pack_forget()
         if source is None:
             item.placeholder.pack(anchor="w")
             item.upload.configure(text=t("sfx_panel.replace"))
         else:
+            self._ensure_modified(item)
             name = source.name
-            item.file_label.configure(text=name if len(name) <= 36 else name[:33] + "…")
+            item.file_label.configure(text=name if len(name) <= FILE_NAME_MAX else name[:FILE_NAME_MAX - 3] + "…")
             item.modified_player.pack(anchor="w")
             item.file_frame.pack(anchor="w")
             item.upload.configure(text=t("sfx_panel.change"))
@@ -393,12 +516,12 @@ class AudioPanel(ttk.Frame):
         self._paint(control)
 
     def _prefetch(self, items: list[_Row]) -> None:
-        """Prépare les lignes par petits lots, sans figer l'interface (les durées apparaissent peu à peu)."""
+        """Prépare les durées par petits lots, sans figer l'interface (elles apparaissent peu à peu)."""
         batch, rest = items[:PREFETCH_BATCH], items[PREFETCH_BATCH:]
         for item in batch:
             if not item.original.loaded:
                 self._load_original(item)
-            if item.source is not None and not item.modified.loaded:
+            if item.source is not None and item.modified is not None and not item.modified.loaded:
                 self._load_modified(item)
         if rest:
             self.after(5, lambda: self._prefetch(rest) if self.winfo_exists() else None)
@@ -493,7 +616,7 @@ class AudioPanel(ttk.Frame):
         self._after_file_change(item)
 
     def _after_file_change(self, item: _Row) -> None:
-        if self._current is item.modified:
+        if item.modified is not None and self._current is item.modified:
             self._stop_current()
         self._paint_source(item)
         if item.source is not None:
@@ -507,4 +630,5 @@ class AudioPanel(ttk.Frame):
                 self.after_cancel(self._tick_job)
             except tk.TclError:
                 pass
+        self._pending.clear()
         self._backend.stop()

@@ -261,7 +261,9 @@
 		"col_description": "Description",
 		"col_original": "Original resource",
 		"col_modified": "Modified resource",
-		"hint_bgm": "Listen to a track with the player, then replace it with a .wav file of 5 minutes maximum."
+		"hint_bgm": "Listen to a track with the player, then replace it with a .wav file of 5 minutes maximum.",
+		"expand_all": "Expand all",
+		"collapse_all": "Collapse all"
 	},
 	"screens": {
 		"misc": {

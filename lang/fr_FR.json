@@ -261,7 +261,9 @@
 		"col_description": "Description",
 		"col_original": "Ressource d'origine",
 		"col_modified": "Ressource modifiée",
-		"hint_bgm": "Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum."
+		"hint_bgm": "Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum.",
+		"expand_all": "Tout déplier",
+		"collapse_all": "Tout replier"
 	},
 	"screens": {
 		"misc": {
