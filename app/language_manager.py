@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import json
 import re
+import sys
+from pathlib import Path
 from typing import Any
 
 from app.app_paths import resource_path
@@ -10,10 +12,47 @@ from app.event_bus import EventBus, Events
 from app.preferences import Preferences
 
 DEFAULT_LANGUAGE = "en_GB"  # langue par défaut de l'appli (avant tout choix) et texte de secours
-# Format d'un code de langue : usage de la syntaxe BCP 47 (définie dans le RFC 5646 : https://datatracker.ietf.org/doc/html/rfc5646)
-LANGUAGE_CODE_RE = re.compile(r"^[A-Za-z]{2,3}_(?:[A-Za-z]{4}_)?(?:[A-Za-z]{2,4}|[0-9]{3})$")
+# Format d'un code de langue : langue ISO 639 + "_" + pays ISO 3166 (fr_FR, en_GB, zh_CN)
+# ou région numérique UN M.49 (es_419 = espagnol d'Amérique latine). Sert aussi de nom de
+# dossier : le format strict évite toute injection de chemin.
+LANGUAGE_CODE_RE = re.compile(r"^[A-Za-z]{2,3}_(?:[A-Za-z]{2,4}|[0-9]{3})$")
 # Anciens codes → code normalisé (les premiers mods utilisaient en_UK ; la norme est en_GB).
 LANGUAGE_ALIASES = {"en_UK": "en_GB"}
+
+LANG_DIR = "lang"
+INFO_FILE = "info"  # le fichier qui décrit la langue (clé _meta.language_name) : sa présence « déclare » une langue
+
+# Une langue = un DOSSIER lang/<code>/ de petits fichiers JSON. Les CLÉS DES TEXTES ne changent pas
+# (« mod_list.enable » reste « mod_list.enable ») : seul leur rangement dans des fichiers change.
+#   fichier (sans .json) → clé de la racine dont il contient la valeur ;
+#   None                 → le fichier contient directement plusieurs clés de la racine.
+# Pour ajouter un fichier de textes : l'inscrire ici (et, si c'est un fichier « à la racine », ses clés dans ROOT_KEYS).
+LANG_FILES: dict[str, str | None] = {
+    "about": "about",
+    "audio": None,
+    "create_mod": "create_mod",
+    "crop": "crop",
+    "errors": "errors",
+    "game_cutscenes": "cutscenes",
+    "game_music": "bgm",
+    "game_screens": "screens",
+    "game_sfx": "sfx",
+    "help": "help",
+    "image_viewer": "image_viewer",
+    "info": None,
+    "levels": "levels",
+    "mod_list": "mod_list",
+    "resources": None,
+    "settings": "settings",
+}
+# Pour les fichiers « à la racine » : quelle clé se trouve dans quel fichier (évite d'ouvrir les trois pour rien).
+ROOT_KEYS: dict[str, str] = {
+    "sfx_panel": "audio", "player": "audio", "audio_panel": "audio",
+    "_meta": "info", "app_data": "info", "common": "info",
+    "resource_types": "resources", "resource_item": "resources", "resource_groups": "resources",
+}
+ROOT_FILES = tuple(stem for stem, root_key in LANG_FILES.items() if root_key is None)
+FILE_OF_ROOT_KEY = {root_key: stem for stem, root_key in LANG_FILES.items() if root_key is not None}
 
 
 def normalize_language_code(code: str) -> str:
@@ -26,13 +65,86 @@ def base_language(code: str) -> str:
     return code.split("_")[0].lower()
 
 
-class LanguageManager:
-    """Charge lang/<code>.json et retrouve les textes par clé (ex. "mod_list.enable").
-    Loads lang/<code>.json and looks texts up by key.
+class LanguageTexts:
+    """Les textes d'UNE langue, rangés dans les fichiers JSON d'un dossier. / One language's texts, in a folder of JSON files.
 
-    Pour ajouter une langue : déposer lang/<code>.json (ex. de_DE.json) avec un bloc
-    {"_meta": {"language_name": "Deutsch"}} — elle apparaît automatiquement dans l'appli.
-    To add a language: drop lang/<code>.json — it shows up automatically.
+    Chaque fichier n'est lu qu'au PREMIER besoin, puis gardé en mémoire : l'onglet « Effets sonores »
+    (un fichier de 10 Ko) n'est lu que si on l'ouvre, et au démarrage on ne lit que le strict nécessaire.
+    """
+
+    def __init__(self, folder: Path | None) -> None:
+        self._folder = folder
+        self._files: dict[str, Any] = {}        # nom de fichier (sans .json) → contenu déjà lu
+        self._extra_roots: dict[str, str] = {}  # clés de racine imprévues déjà repérées → fichier
+
+    @property
+    def loaded_files(self) -> list[str]:
+        """Les fichiers déjà lus (utile pour vérifier le chargement à la demande). / Files already read."""
+        return sorted(self._files)
+
+    def _load(self, stem: str) -> Any:
+        if stem not in self._files:
+            data: Any = {}
+            if self._folder is not None:
+                try:
+                    with open(self._folder / f"{stem}.json", encoding="utf-8") as file:
+                        data = json.load(file)
+                except (OSError, ValueError):
+                    data = {}  # fichier absent ou mal formé : comme s'il était vide (jamais de plantage)
+            self._files[stem] = data
+        return self._files[stem]
+
+    def _locate(self, root_key: str) -> tuple[str | None, bool]:
+        """(fichier qui contient cette clé de racine, ce fichier contient-il la VALEUR de la clé ?)."""
+        if root_key in FILE_OF_ROOT_KEY:
+            return FILE_OF_ROOT_KEY[root_key], True
+        if root_key in ROOT_KEYS:
+            return ROOT_KEYS[root_key], False
+        if root_key not in self._extra_roots:      # clé inconnue du tableau : on regarde dans les fichiers « à la racine »
+            for stem in ROOT_FILES:
+                content = self._load(stem)
+                if isinstance(content, dict) and root_key in content:
+                    self._extra_roots[root_key] = stem
+                    break
+        stem = self._extra_roots.get(root_key)
+        return stem, False
+
+    def lookup(self, key: str) -> str | None:
+        """Le texte de la clé (« mod_list.enable »), ou None s'il n'existe pas. / The text for a key, or None."""
+        root_key, _, rest = key.partition(".")
+        stem, holds_value = self._locate(root_key)
+        if stem is None:
+            return None
+        node: Any = self._load(stem)
+        parts = rest.split(".") if holds_value and rest else ([] if holds_value else key.split("."))
+        for part in parts:
+            if isinstance(node, dict) and part in node:
+                node = node[part]
+            else:
+                return None
+        return node if isinstance(node, str) else None
+
+    def to_dict(self) -> dict[str, Any]:
+        """Tout l'arbre de textes réassemblé (comme l'ancien fichier unique). Pour les outils et les tests."""
+        tree: dict[str, Any] = {}
+        for stem, root_key in LANG_FILES.items():
+            content = self._load(stem)
+            if not isinstance(content, dict) or not content:
+                continue
+            if root_key is None:
+                tree.update(content)
+            else:
+                tree[root_key] = content
+        return tree
+
+
+class LanguageManager:
+    """Retrouve les textes par clé (ex. "mod_list.enable") dans les dossiers lang/<code>/.
+    Looks texts up by key in the lang/<code>/ folders.
+
+    Pour ajouter une langue : créer un dossier lang/<code>/ (ex. lang/de_DE/) avec ses fichiers JSON, dont
+    info.json qui contient {"_meta": {"language_name": "Deutsch"}} — elle apparaît automatiquement dans l'appli.
+    To add a language: create a lang/<code>/ folder — it shows up automatically.
 
     La langue PRÉFÉRÉE (préférence "language") est utilisée au lancement pour l'interface
     et comme langue par défaut des nouveaux mods.
@@ -44,31 +156,32 @@ class LanguageManager:
         self._prefs = preferences
         self._bus = bus
         self._available = self._scan_languages()
-        self._fallback = self._read_file(DEFAULT_LANGUAGE)  # texte de secours si une clé manque ailleurs
+        self._fallback = self._texts_for(DEFAULT_LANGUAGE)  # texte de secours si une clé manque ailleurs
         self.language = self.preferred_language  # langue actuelle de l'interface
-        self._translations = self._read_file(self.language)
+        self._translations = self._texts_for(self.language)
+        self._missing_reported: set[str] = set()  # clés déjà signalées (une seule alerte par clé)
 
     # ------------------------------------------------------------- langues
 
     @staticmethod
-    def _read_file(code: str) -> dict[str, Any]:
-        try:
-            with open(resource_path(f"lang/{code}.json"), encoding="utf-8") as file:
-                data = json.load(file)
-            return data if isinstance(data, dict) else {}
-        except (OSError, ValueError):
-            return {}
+    def _texts_for(code: str) -> LanguageTexts:
+        folder = resource_path(LANG_DIR) / code
+        return LanguageTexts(folder if folder.is_dir() else None)
 
     def _scan_languages(self) -> dict[str, str]:
-        """Langues disponibles : code → nom affiché. / Available languages: code → display name."""
+        """Langues disponibles : code → nom affiché. Une langue est un dossier contenant info.json.
+        Available languages: code → display name. A language is a folder containing info.json.
+        """
         languages: dict[str, str] = {}
-        for path in sorted(resource_path("lang").glob("*.json")):
-            code = path.stem
-            if not LANGUAGE_CODE_RE.match(code):
+        try:
+            folders = sorted(path for path in resource_path(LANG_DIR).iterdir() if path.is_dir())
+        except OSError:
+            return languages
+        for folder in folders:
+            if not LANGUAGE_CODE_RE.match(folder.name) or not (folder / f"{INFO_FILE}.json").is_file():
                 continue
-            meta = self._read_file(code).get("_meta", {})
-            name = meta.get("language_name") if isinstance(meta, dict) else None
-            languages[code] = str(name or code)
+            name = LanguageTexts(folder).lookup("_meta.language_name")  # on ne lit que info.json
+            languages[folder.name] = str(name or folder.name)
         return languages
 
     def available_languages(self) -> list[tuple[str, str]]:
@@ -94,7 +207,7 @@ class LanguageManager:
         if code in self._available:
             self._prefs.set(self.PREF_KEY, code)
             self.language = code
-            self._translations = self._read_file(code)
+            self._translations = self._texts_for(code)  # aucun fichier n'est lu ici : ils le seront au fil des besoins
             self._bus.publish(Events.LANGUAGE_CHANGED)
 
     # ---------------------------------------------------------- traductions
@@ -103,29 +216,22 @@ class LanguageManager:
         """Traduit une clé, avec paramètres {nom} facultatifs.
         Translate a key, with optional {name} parameters.
 
-        Clé absente de la langue courante → texte français de secours ; absente partout →
+        Clé absente de la langue courante → texte anglais de secours ; absente partout →
         la clé elle-même (une traduction manquante se voit à l'écran sans faire planter l'appli).
         """
-        text = self._lookup(self._translations, key)
+        text = self._translations.lookup(key)
         if text is None:
-            text = self._lookup(self._fallback, key)
+            text = self._fallback.lookup(key)
         if text is None:
+            if key not in self._missing_reported:  # aide au diagnostic : on dit QUELLE clé manque
+                self._missing_reported.add(key)
+                print(f"[langue] clé de traduction introuvable : {key}", file=sys.stderr)
             return key
         return text.format(**params) if params else text
 
     def has(self, key: str) -> bool:
         """Cette clé existe-t-elle (langue courante ou langue de secours) ? / Does this key exist?"""
-        return self._lookup(self._translations, key) is not None or self._lookup(self._fallback, key) is not None
-
-    @staticmethod
-    def _lookup(tree: dict[str, Any], key: str) -> str | None:
-        node: Any = tree
-        for part in key.split("."):
-            if isinstance(node, dict) and part in node:
-                node = node[part]
-            else:
-                return None
-        return node if isinstance(node, str) else None
+        return self._translations.lookup(key) is not None or self._fallback.lookup(key) is not None
 
     def level_label(self, number: int) -> str:
         """Libellé d'un niveau, ex. "4. Le chantier". / Level label."""

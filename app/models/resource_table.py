@@ -1,13 +1,23 @@
-"""Table des ressources moddables du jeu (chargée depuis assets/game_resources.json).
-Table of the game's moddable resources (loaded from assets/game_resources.json).
+"""Table des ressources moddables du jeu (chargée depuis le dossier assets/game/).
+Table of the game's moddable resources (loaded from the assets/game/ folder).
 
-Le fichier JSON est LA source de vérité : il relie chaque nom de l'interface (ex. le niveau 3,
-la musique du menu…) au fichier du jeu à remplacer. Sa structure :
+Les fichiers JSON de assets/game/ sont LA source de vérité : ils relient chaque nom de l'interface (ex. le niveau 3,
+la musique du menu…) au fichier du jeu à remplacer. Rangement :
 
-    "levels": {"3": "data/level06/level.ngn", ...}                 → catégorie ("levels",), clé "3"
-    "bgm": {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}} → catégorie ("bgm", "levels"), clé "1"
+    assets/game/levels/position.json       →  {"3": "data/level06/level.ngn", ...}
+    assets/game/bgm/position.json          →  {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}
+    assets/game/screens/position.json      →  {"misc": {…}, "loading_levels": {…}}
+    assets/game/cutscenes/position.json    →  {"intro": {…}, "movie_bits": {…}}
+    assets/game/sfx/<groupe>.json          →  un fichier par grand groupe d'effets sonores
+                                              (interface.json, characters.json, enemies.json, levels.json…)
+
+Ces fichiers sont réassemblés en UN SEUL arbre, identique à l'ancien game_resources.json :
+
+    "levels": {"3": "data/level06/level.ngn", ...}                  → catégorie ("levels",), clé "3"
+    "bgm": {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}  → catégorie ("bgm", "levels"), clé "1"
 
 Les dictionnaires imbriqués forment les dossiers (catégories) ; les textes sont les ressources.
+(Le dossier assets/game/texts/ n'est pas encore utilisé.)
 """
 from __future__ import annotations
 
@@ -19,10 +29,43 @@ from typing import Any
 
 from app.app_paths import resource_path
 
-RESOURCES_FILE = "assets/game_resources.json"
-# Extension du fichier QUE L'UTILISATEUR FOURNIT, quand elle diffère de celle du fichier du jeu.
-# Les cinématiques du jeu sont des vidéos MPG cachées derrière l'extension .dll : l'utilisateur fournit
-# un .mpg, et l'appli l'installe sous le nom .dll attendu (le renommage se fait à l'installation).
+GAME_DIR = "assets/game"
+# Types de ressources décrits par un fichier « <type>/position.json » (l'ordre est sans importance).
+POSITION_TYPES = ("levels", "bgm", "screens", "cutscenes")
+# Grands groupes d'effets sonores, dans l'ordre d'affichage. Un fichier sfx/<nom>.json absent de cette liste
+# est ajouté ensuite (ordre alphabétique) : ajouter un groupe = déposer un fichier, sans toucher au code.
+SFX_ORDER = ("interface", "characters", "enemies", "levels")
+
+
+def _read_json_object(path: Path) -> dict[str, Any]:
+    """Contenu d'un fichier JSON (un objet). Erreur claire si le fichier est invalide. / A JSON object file."""
+    try:
+        with open(path, encoding="utf-8") as file:
+            data = json.load(file)
+    except (OSError, ValueError) as err:
+        raise ValueError(f"Impossible de lire {path} : {err}") from err
+    if not isinstance(data, dict):
+        raise ValueError(f"{path} doit contenir un objet JSON")
+    return data
+
+
+def assemble_game_data(root: Path) -> dict[str, Any]:
+    """Réassemble les fichiers de assets/game/ en un seul arbre {"levels": …, "bgm": …, "sfx": {…}, …}.
+    Un dossier ou un fichier absent est simplement ignoré. / A missing folder or file is simply ignored.
+    """
+    data: dict[str, Any] = {}
+    for name in POSITION_TYPES:
+        position = root / name / "position.json"
+        if position.is_file():
+            data[name] = _read_json_object(position)
+    sfx_folder = root / "sfx"
+    if sfx_folder.is_dir():
+        files = {path.stem: path for path in sfx_folder.glob("*.json") if not path.stem.startswith("_")}
+        ordered = [name for name in SFX_ORDER if name in files] + sorted(name for name in files if name not in SFX_ORDER)
+        data["sfx"] = {name: _read_json_object(files[name]) for name in ordered}
+    return data
+
+
 UPLOAD_EXTENSIONS = {"cutscenes": ".mpg", "screens/loading_levels": ".bmp"}
 
 # Catégories présentes dans le JSON mais pas proposées dans l'interface (aucune pour l'instant).
@@ -50,10 +93,11 @@ class TexturePatchRule:
 
 PATCH_RULES = {"screens/loading_levels": TexturePatchRule("tex37", 800, 600, 24, also=("levels",))}
 
+
 @dataclass(frozen=True, order=True)
 class ResourceId:
-    """Identifiant d'une ressource : sa catégorie et sa clé dans game_resources.json.
-    Identifier of a resource: its category and its key in game_resources.json.
+    """Identifiant d'une ressource : sa catégorie et sa clé dans les fichiers de assets/game/.
+    Identifier of a resource: its category and its key in the assets/game/ files.
 
     `category` est le chemin de dossiers séparé par "/" : "levels", "screens", "bgm/levels"…
     """
@@ -65,6 +109,7 @@ class ResourceId:
     def top_category(self) -> str:
         """Première partie de la catégorie ("bgm/levels" → "bgm"). / First part of the category."""
         return self.category.split("/")[0]
+
 
 @dataclass(frozen=True)
 class Resource:
@@ -130,13 +175,17 @@ class Resource:
         """
         return Path(*self.category) / f"{self.key}{self.game_path.suffix}"
 
+
 @dataclass
 class ResourceGroup:
-    """Un « dossier » du JSON de ressources : son chemin, son icône (optionnelle) et son contenu."""
+    """Un « dossier » du JSON de ressources : son chemin, son icône (optionnelle) et son contenu.
+    A "folder" of the resources JSON: its path, optional icon and content.
+    """
 
     path: tuple[str, ...]                      # ex. ("sfx", "characters", "buzz")
     icon: str | None                           # valeur de "_icon" (chemin relatif de l'icône), ou None
     children: list["ResourceGroup | Resource"] = field(default_factory=list)
+
 
 class ResourceTable:
     """Accès aux ressources par catégorie et par clé. / Access to resources by category and key."""
@@ -170,15 +219,17 @@ class ResourceTable:
         """Enregistre une ressource après avoir vérifié son chemin. / Register a resource after checking its path."""
         game_path = Path(path_text)
         if game_path.is_absolute() or ".." in game_path.parts:
-            raise ValueError(f"Chemin de ressource non autorisé dans {RESOURCES_FILE} : {path_text!r}")
+            raise ValueError(f"Chemin de ressource non autorisé dans {GAME_DIR} : {path_text!r}")
         own_icon = icon if isinstance(icon, str) or icon is False else None  # texte = icône ; false = aucune ; sinon héritée
         self._resources[(category, key)] = Resource(category, key, game_path, own_icon)
 
     @classmethod
     def load(cls) -> "ResourceTable":
-        """Lit assets/game_resources.json. / Read assets/game_resources.json."""
-        with open(resource_path(RESOURCES_FILE), encoding="utf-8") as file:
-            return cls(json.load(file))
+        """Lit les fichiers de assets/game/. / Read the files of assets/game/."""
+        table = cls(assemble_game_data(resource_path(GAME_DIR)))
+        if not table._resources:  # un dossier valide mais « vide » est forcément une erreur : on le dit clairement
+            raise ValueError(f"{GAME_DIR} ne contient aucune ressource exploitable")
+        return table
 
     def get(self, category: tuple[str, ...], key: str) -> Resource | None:
         """Ressource d'une catégorie, ou None. / A category's resource, or None."""
@@ -217,6 +268,7 @@ class ResourceTable:
     def in_group(self, top: str) -> list[Resource]:
         """Ressources d'un TYPE (première partie de la catégorie : "bgm" → bgm/levels + bgm/others),
         dans l'ordre du JSON (niveaux : par numéro), sans les catégories masquées.
+        Resources of a TYPE, in JSON order (levels: by number), hidden categories excluded.
         """
         found = [r for (cat, _key), r in self._resources.items()
                  if cat[0] == top and "/".join(cat) not in HIDDEN_CATEGORIES]
