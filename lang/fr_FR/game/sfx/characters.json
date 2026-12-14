@@ -1,0 +1,148 @@
+{
+    "_name": "Personnages",
+    "buzz": {
+        "_name": "Buzz l'éclair",
+        "BuzstpL": "Bruit de pas de Buzz",
+        "buzjmp1": "Buzz saute",
+        "buzfall1": "Buzz chute",
+        "Splat": "Buzz tombe dans la boue/sable",
+        "WetStepL": "Buzz marche dans la boue/sable",
+        "buzpush1": "Buzz pousse quelque chose",
+        "BuzClimb": "Buzz grimpe à la corde",
+        "Buzshake": "Buzz est déséquilibré",
+        "Buzskid": "Buzz court et change rapidement de sens",
+        "Buzwing": "Buzz déploie ses ailes",
+        "BuzSpin": "Buzz tournoie quand il est soufflé en l'air",
+        "BuzTSpin": "Buzz tournoie une fois",
+        "BuzWhirl": "Attaque toupie de Buzz",
+        "BuzDizzy": "Buzz est tout étourdi",
+        "BuzStomp": "Buzz saute et écrase le sol",
+        "SprngJmp": "Buzz est catapulté",
+        "BuzLaser": "Buzz tire un laser rouge normal",
+        "BuzPwrUp": "Buzz charge son tir",
+        "BuzYLasr": "Buzz tire un laser jaune chargé",
+        "buzjmp3": "Buzz prend des dégâts",
+        "buzdie1": "Buzz meurt",
+        "Bootlnch": "Buzz est propulsé par une Rocket boot",
+        "bootloop": "Bruit constant des Rocket boot",
+        "BuzPole": "Buzz prend une tyrolienne",
+        "CosShld": "Bruit du bouclier cosmique",
+        "DiscFire": "Buzz tire un disque",
+        "GrapHook": "Le grappin agrippe une cible",
+        "GrapLoop": "Le grappin tire Buzz vers la cible",
+        "GravBoot": "Bruit des Hover boots",
+        "UndrWatr": "Bruit d'ambiance sous l'eau",
+        "BUZZINF": "Vers l'infini et au-delà !",
+        "Usbuz01": "Yaaaaah !",
+        "Usbuz04": "Salutations, terrien !",
+        "Usbuz20": "Je ne détecte aucune trace de vie intelligente.",
+        "Usbuz25": "Pas aujourd'hui, Zurg !",
+        "Usbuz43": "Buzz l'éclair à Star Command. Répondez, Star Command.",
+        "Usbuz47": "Je suis Buzz l'éclair, ranger de l'espace !",
+        "Usbuz49": "Je suis Buzz l'éclair et je viens en paix.",
+        "Usbuz50": "Je défends la galaxie contre la menace d'invasion de l'infâme empereur Zurg, ennemi juré de l'alliance sidérale !",
+        "Usbuz51": "Ne reste pas dans le passage quand je déclenche mon laser.",
+        "Usbuz53": "Vers l'infini et au-delà !",
+        "Usbuz55": "Tu te moques de moi, non ?",
+        "Usbuz57": "Attention avec ça ! C'est extrêmement dangereux !",
+        "Usbuz64": "Quel curieux personnage, vraiment déprimant. Tu me fais pitié.",
+        "Usbuz66": "Mayday, mayday ! Répondez, Star Command ! Envoyez des renforts ! Star Command, me recevez-vous ?",
+        "Usbuz79": "J'ai un laser et je sais m'en servir !",
+        "Usbuz80": "Un agent de Zurg. C'est certain...",
+        "Usbuz81": "Il n'y a pas de temps à perdre !",
+        "Usbuz87": "C'est Zurg !",
+        "Usbuzz01": "To infinity and beyond ! (short version, weird pitch)"
+    },
+    "rex": {
+        "_name": "Rex",
+        "usrex01": "Hé, Buzz ! Par ici !",
+        "usrex04": "Je sais ce qu'il faut que tu fasses !",
+        "usrex05": "Voilà ce qu'il faut faire !",
+        "usrex12": "Buzz ! BUZZ !!!",
+        "usrex13": "Par ici !!!",
+        "usrex14": "BUZZ !!!",
+        "usrex15": "Écoute un peu ça !",
+        "usrex20": "Je sais comment obtenir le prochain jeton, Buzz !",
+        "usrex21": "Hé, Buzz ! Tu veux un indice ?",
+        "Usrex22": "Ça alors ?! T'as récupéré tous les jetons !"
+    },
+    "hamm": {
+        "_name": "Bayonne le cochon-tirelire",
+        "USHAMM01": "Hé, salut Buzz !",
+        "USHAMM02": "Bu-uuzz !",
+        "USHAMM03": "Hé le Buzz !",
+        "USHAMM04": "Buzz ! Par ici !",
+        "USHAMM05": "Il me faudrait des pièces, Buzz !",
+        "USHAMM06": "Salut Buzz !",
+        "USHAMM17": "Oh, bien joué ! Tiens, le Buzz !",
+        "USHAMM18": "Beau boulot, Buzz !"
+    },
+    "bopeep": {
+        "_name": "Bo la bergère",
+        "USBOP02": "Salut, Buzz !",
+        "USBOP04": "Tu pourrais trouver mes moutons ?",
+        "USBOP05": "Merci Buzz !"
+    },
+    "rc": {
+        "_name": "Karting la voiture de course",
+        "CarEngin": "Karting qui roule",
+        "CarSkid": "Karting qui dérape ou prend un virage"
+    },
+    "mrpotatohead": {
+        "_name": "Mr. Patate",
+        "USMRP01": "Salut, Buzz !",
+        "USMRP02": "Par ici, Buzz !",
+        "USMRP06": "Buzz, viens ici !",
+        "USMRP09": "Okay Buzz ! On dirait qu'on a des super bottes ultra rapides cette fois !",
+        "USMRP10": "On dirait qu'on a récupéré des bottes à ressort, hein ?",
+        "USMRP11": "Tous les gamins en rêvent mais MOI, j'en ai un : le lance-disques Buzz l'éclair !",
+        "USMRP12": "Une ceinture avec grappin intégré !",
+        "USMRP22": "Grâce à toi me revoilà une patate entière !",
+        "USMRP31": "Voilà ce qu'on va faire : tu m'aides à trouver mes pièces et on s'arrangera !"
+    },
+    "sergeant": {
+        "_name": "Sergent",
+        "ussarg01": "Au rapport, ranger de l'espace !",
+        "USSarg02": "J'ai besoin de votre aide, ranger !",
+        "ussarg05": "Mes troupes sont dispersées sur le champ de bataille.",
+        "ussarg07": "Excellent travail, ranger !",
+        "UsSarg09": "Vous avez un problème, ranger ? Où sont mes soldats ?!",
+        "UsSarg10": "Vous avez perdu un boulon ou quoi ?!"
+    },
+    "slinky": {
+        "_name": "Zig-Zag",
+        "USLIN01": "Ha ha ha ha ! Salut la compagnie !",
+        "USLIN13": "Salut, Buzz !",
+        "USLIN15": "Prêt pour la course ?",
+        "USLIN16": "Tu t'es bien débrouillé, Buzz !",
+        "USLIN17": "Bien joué, Buzz !"
+    },
+    "mama_chicken": {
+        "_name": "Maman Poule",
+        "Chicken": "Maman Poule qui fait côt-côt quand on lui parle"
+    },
+    "papa_chicken": {
+        "_name": "Papa Coq",
+        "Cockerel": "Papa Coq qui chante quand on lui parle"
+    },
+    "ufo": {
+        "_name": "L'alien qui fait la course",
+        "UfoLoop": "Bruit de l'ovni durant la course"
+    },
+    "bullseye": {
+        "_name": "Pile-Poil",
+        "HorsShoe": "Pile-Poil qui hennit quand on lui parle"
+    },
+    "jessie": {
+        "_name": "Jessie la cow-girl",
+        "USJESS01": "Salut, ranger de l'espace !",
+        "USJESS03": "Yee-haw, bravo !",
+        "USJESS05": "Et qui va sauver mes bebettes ?",
+        "USJESS06": "Salut Buzz !",
+        "USJESS07": "Par ici, Buzz !"
+    },
+    "tikes": {
+        "_name": "Mini-bonhommes",
+        "Yippee": "Petit cri de joie des mini-bonhommes"
+    }
+}

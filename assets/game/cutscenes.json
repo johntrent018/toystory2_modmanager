@@ -1,0 +1,28 @@
+{
+    "intro": {
+        "logo_activision": "rtlibs/acti.dll",
+        "logo_disney_interactive": "rtlibs/dlogo.dll",
+        "travellers_tales": "rtlibs/tt.dll",
+        "pixar_aliens_ts2": "rtlibs/1st trailer.dll"
+    },
+    "movie_bits": {
+        "al_stealing_woody": "rtlibs/l 01 in.dll",
+        "toy_gang_leaves_house": "rtlibs/l 02 in.dll",
+        "rex_playing_game": "rtlibs/l 03 bo.dll",
+        "toy_gang_across_street_night": "rtlibs/l 04 in.dll",
+        "woody_meets_jesse": "rtlibs/l 05 in.dll",
+        "road_accident": "rtlibs/l 06 bo.dll",
+        "toy_gang_enters_atb": "rtlibs/l 07 in.dll",
+        "buzz_meets_buzz": "rtlibs/l 08 in.dll",
+        "buzz_leaves_atb_zurg": "rtlibs/l 09 bo.dll",
+        "toy_gang_climb_elevator": "rtlibs/l 10 in.dll",
+        "woody_playing_with_jesse": "rtlibs/l 11 in.dll",
+        "buzz_drives_car": "rtlibs/l 12 bo.dll",
+        "zurg_confronts_buzz": "rtlibs/l 12 in.dll",
+        "toy_gang_enters_airport": "rtlibs/l 13 in.dll",
+        "saving_jesse": "rtlibs/l 14 in.dll",
+        "stinky_pete_defeated": "rtlibs/l 15 bo 1.dll",
+        "jumping_off_plane": "rtlibs/l 15 bo 2.dll",
+        "happy_ending": "rtlibs/end 01.dll"
+    }
+}

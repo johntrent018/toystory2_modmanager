@@ -1,0 +1,95 @@
+{
+    "_name": "Niveaux",
+    "common": {
+        "_name": "Effets sonores communs à tous les niveaux",
+        "hud": {
+            "_name": "Affichage Tête Haute",
+            "50coins": "50 pièces récoltées sur l'ATH",
+            "TextBox1": "Boîte de dialogue qui apparaît",
+            "TextBox2": "Boîte de dialogue qui disparaît",
+            "GenBeep4": "Scroll dans le menu de pause"
+        },
+        "others": {
+            "_name": "Autres sons",
+            "PzzaTokn": "Jeton Pizza Planet qui apparaît",
+            "ClokTick": "Tic-tac rapide du chronomètre de la course",
+            "Elecbuzz": "Courant électrique qui circule",
+            "GenBeep6": "Tic des jetons Pizza Planet qui apparaissent dans l'écran de bilan de fin du niveau"
+        }
+    },
+    "1": {
+        "Level01": "Bruitages sur l'écran de choix du niveau",
+        "ElecDril": "Perceuses dans le garage",
+        "ElecSaw": "Scies dans le garage"
+    },
+    "2": {
+        "Level02": "Bruitages sur l'écran de choix du niveau",
+        "SoldrHuh": "Cri d'un petit soldat",
+        "SoldrYes": "Petit soldat récolté",
+        "Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
+        "Mower": "Tondeuse à gazon"
+    },
+    "3": {
+        "Level03": "Bruitages sur l'écran de choix du niveau",
+        "BiPlane": "Avion qui vole normalement"
+    },
+    "4": {
+        "Level04": "Bruitages sur l'écran de choix du niveau",
+        "PistonUp": "Pistons qui remontent",
+        "PistonDn": "Pistons qui écrasent"
+    },
+    "5": {
+        "Level05": "Bruitages sur l'écran de choix du niveau",
+        "DuckQuak": "Canard (Maman + bébés)",
+        "Ballon": "Ballons de baudruche qui se gonflent"
+    },
+    "6": {
+        "Level06": "Bruitages sur l'écran de choix du niveau",
+        "BigWind": "Bruits du vent (dans le niveau)"
+    },
+    "7": {
+        "Level07": "Bruitages sur l'écran de choix du niveau",
+        "ChickSqk": "Bébé Poussin",
+        "BBronco": "Bruit de traction de la botte de paille motorisée",
+        "BaskBall": "Ballon de basket qui rebondit",
+        "TennisBl": "Balle de tennis tirée"
+    },
+    "8": {
+        "Level08": "Bruitages sur l'écran de choix du niveau",
+        "USALI01": "Oooooh !",
+        "USALI02": "Aaaaah !",
+        "Vidgame1": "Bruit n°1 dees bornes d'arcade",
+        "Vidgame2": "Bruit n°2 dees bornes d'arcade",
+        "Vidgame3": "Bruit n°3 dees bornes d'arcade"
+    },
+    "9": {
+        "Level09": "Bruitages sur l'écran de choix du niveau"
+    },
+    "10": {
+        "Level10": "Bruitages sur l'écran de choix du niveau",
+        "MouseSqk": "Bruit des souriceaux",
+        "LiftLoop": "Ascenseur qui bouge",
+        "LIFTSTOP": "Ascenseur qui s'arrête"
+    },
+    "11": {
+        "Level11": "Bruitages sur l'écran de choix du niveau",
+        "RabChomp": "Bruit de mâchouille des lapins",
+        "Cannon": "Boulet de canon tiré",
+        "ToyTrain": "Train qui siffle",
+        "BathWatr": "Le niveau de l'eau change dans la salle de bain"
+    },
+    "12": {
+        "Level12": "Bruitages sur l'écran de choix du niveau"
+    },
+    "13": {
+        "Level13": "Bruitages sur l'écran de choix du niveau",
+        "PickAxe": "Pioche de Papy Pépite"
+    },
+    "14": {
+        "Level14": "Bruitages sur l'écran de choix du niveau",
+        "Helicopt": "Bruit de l'hélicoptère"
+    },
+    "15": {
+        "Level15": "Bruitages sur l'écran de choix du niveau"
+    }
+}
