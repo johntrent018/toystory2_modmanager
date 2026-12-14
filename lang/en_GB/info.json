@@ -1,0 +1,20 @@
+{
+	"_meta": {
+		"language_name": "English (UK)"
+	},
+	"app_data": {
+		"title": "Mod Manager – Toy Story 2 PC",
+		"tabs": {
+			"mod_list": "Mod list",
+			"create_mod": "Create a mod",
+			"settings": "Settings",
+			"help": "Help",
+			"about": "About"
+		}
+	},
+	"common": {
+		"error": "Error",
+		"success": "Success",
+		"browse": "Browse…"
+	}
+}

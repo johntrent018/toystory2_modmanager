@@ -1,0 +1,4 @@
+{
+    "title": "Imagen {current} / {total}",
+    "load_failed": "No se puede mostrar esta imagen."
+}

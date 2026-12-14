@@ -1,0 +1,14 @@
+{
+    "game_path": {
+        "title": "Spielinstallationsordner",
+        "help": "Geben Sie den Installationsordner von Toy Story 2 an: denjenigen, der direkt den Ordner „data“ enthält. Dies ist erforderlich, um Mods zu aktivieren oder zu deaktivieren (nicht, um sie zu erstellen).",
+        "dialog_title": "Spielinstallationsordner auswählen",
+        "status_valid": "✔ Gültiger Ordner: Mods können aktiviert und deaktiviert werden.",
+        "status_invalid": "✘ Kein gültiger Ordner angegeben: Mods können weder aktiviert noch deaktiviert werden.",
+        "invalid_selection": "Dieser Ordner enthält keinen Unterordner „data“. Wählen Sie den Installationsordner des Spiels (den, der „data“ enthält)."
+    },
+    "language": {
+        "title": "Bevorzugte Sprache",
+        "help": "Sprache der Benutzeroberfläche (wird sofort angewendet). Dies ist auch die Standardsprache für von Ihnen erstellte Mods. Sie können später Übersetzungen für Name, Beschreibung und Warnung im Reiter „Mod erstellen“ hinzufügen. Ein Mod, der nicht in Ihrer Sprache existiert, wird auf Englisch angezeigt, falls verfügbar, andernfalls in seiner eigenen Standardsprache."
+    }
+}

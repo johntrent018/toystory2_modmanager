@@ -1,0 +1,11 @@
+{
+	"misc": {
+		"intro_choose_resolution": "Inicio del juego - Selección de resolución",
+		"bonus_movie_awarded": "Película de bonificación desbloqueada",
+		"boss_defeated": "Jefe derrotado",
+		"congrats_50tokens": "50 fichas obtenidas",
+		"game_won": "Juego completado",
+		"loading": "Cargando"
+	},
+	"loading_levels_label": "{level}"
+}

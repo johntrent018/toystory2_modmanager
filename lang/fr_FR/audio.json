@@ -1,0 +1,24 @@
+{
+    "sfx_panel": {
+        "hint": "Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono).",
+        "replace": "Remplacer…",
+        "change": "Changer…",
+        "remove": "Retirer le remplacement",
+        "dialog": "Choisir le fichier .wav de remplacement",
+        "empty": "Aucun son à afficher : les textes des effets sonores ne sont pas encore disponibles dans cette langue."
+    },
+    "player": {
+        "play": "Lecture",
+        "pause": "Pause",
+        "replay": "Réécouter",
+        "unavailable": "Aperçu indisponible (son introuvable ou format non lisible)"
+    },
+    "audio_panel": {
+        "col_description": "Description",
+        "col_original": "Ressource d'origine",
+        "col_modified": "Ressource modifiée",
+        "hint_bgm": "Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum.",
+        "expand_all": "Tout déplier",
+        "collapse_all": "Tout replier"
+    }
+}

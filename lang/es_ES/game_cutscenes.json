@@ -1,0 +1,28 @@
+{
+	"intro": {
+		"logo_activision": "Logotipo de Activision",
+		"logo_disney_interactive": "Logotipo de Disney Interactive",
+		"travellers_tales": "Logotipo de Travellers Tales",
+		"pixar_aliens_ts2": "Primer tráiler (Pixar, marcianos, Toy Story 2)"
+	},
+	"movie_bits": {
+		"al_stealing_woody": "Nivel 1 - Al roba a Woody",
+		"toy_gang_leaves_house": "Nivel 2 - La banda de juguetes sale de casa",
+		"rex_playing_game": "Nivel 3 (Bonificación) - Rex juega a un juego",
+		"toy_gang_across_street_night": "Nivel 4 - La banda de juguetes cruza la calle de noche",
+		"woody_meets_jesse": "Nivel 5 - Woody conoce a Jessie",
+		"road_accident": "Nivel 6 (Bonificación) - Accidente de tráfico",
+		"toy_gang_enters_atb": "Nivel 7 - La banda de juguetes entra en el almacén de juguetes de Al",
+		"buzz_meets_buzz": "Nivel 8 - Buzz se encuentra con Buzz",
+		"buzz_leaves_atb_zurg": "Nivel 9 (Bonificación) - Buzz sale del almacén de juguetes (Zurg)",
+		"toy_gang_climb_elevator": "Nivel 10 - La banda de juguetes sube en el ascensor",
+		"woody_playing_with_jesse": "Nivel 11 - Woody juega con Jessie",
+		"zurg_confronts_buzz": "Nivel 12 - Zurg se enfrenta a Buzz",
+		"buzz_drives_car": "Nivel 12 (Bonificación) - Buzz conduce el coche",
+		"toy_gang_enters_airport": "Nivel 13 - La banda de juguetes entra en el aeropuerto",
+		"saving_jesse": "Nivel 14 - Salvar a Jessie",
+		"stinky_pete_defeated": "Nivel 15 (Bonificación 1) - El Capataz es derrotado",
+		"jumping_off_plane": "Nivel 15 (Bonificación 2) - Salto del avión",
+		"happy_ending": "Secuencia final"
+	}
+}

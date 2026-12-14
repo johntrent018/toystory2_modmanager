@@ -1,0 +1,14 @@
+{
+    "game_path": {
+        "title": "Dossier d'installation du jeu",
+        "help": "Indiquez le dossier d'installation de Toy Story 2 : celui qui contient directement le dossier « data ». Il est nécessaire pour activer ou désactiver des mods (pas pour en créer).",
+        "dialog_title": "Choisir le dossier d'installation du jeu",
+        "status_valid": "✔ Dossier valide : les mods peuvent être activés et désactivés.",
+        "status_invalid": "✘ Aucun dossier valide renseigné : les mods ne peuvent pas être activés ni désactivés.",
+        "invalid_selection": "Ce dossier ne contient pas de sous-dossier « data ». Choisissez le dossier d'installation du jeu (celui qui contient « data »)."
+    },
+    "language": {
+        "title": "Langue préférée",
+        "help": "Langue de l'interface (appliquée immédiatement). C'est aussi la langue par défaut des mods que vous créez. Vous pourrez ensuite ajouter des traductions du nom, de la description et de l'avertissement depuis l'onglet « Créer un mod ». Un mod qui n'existe pas dans votre langue s'affiche en anglais s'il le contient, sinon dans sa propre langue par défaut."
+    }
+}

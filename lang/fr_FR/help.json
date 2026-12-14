@@ -1,0 +1,17 @@
+{
+    "info_title": "Informations",
+    "info_1": "Pour activer ou désactiver rapidement un mod, vous pouvez double-cliquer sur son nom dans la liste des mods.",
+    "info_2": "Les fichiers de niveaux (NGN) contiennent les textures, modèles 3D des personnages, modèle 3D du niveau lui-même, des données de portails et des données de liens entre les formes. Pour l'instant, vous ne pouvez que remplacer un fichier NGN entier mais je travaille dur pour mettre en place la modification partielle de ces fichiers, prévue pour une prochaine version.",
+    "info_3": "Dans l'onglet 'Créer un mod', changez la 'Langue du contenu' via la liste déroulante. Les champs Nom, Description et Avertissement se vident pour vous laisser traduire votre mod dans une autre langue. Vous pouvez renseignez les données pour plusieurs langues à la fois et seulement valider à la fin.",
+    "faq_title": "Foire Aux Questions",
+    "q1": "Où trouver des mods ?",
+    "a1": "Il n'existe pas de \"store officiel\" mais j'héberge des mods disponibles à tous sur Google Drive : https://drive.google.com/drive/folders/155ks3niKxMqEW38e1D9Dj1HtgYVpkU8q?usp=sharing . Vous pouvez également créer vous-même vos mods et les partagez avec vos amis grâce aux fonctions d'import et d'export (pas de drag and drop disponible pour le moment, pour importer les archives .zip).",
+    "q2": "Est-ce que cette application remplace ToyTwoToolbox ?",
+    "a2": "ToyTwoToolbox ne travaille que sur les fichiers de niveaux (NGN) et permet de modifier l'intégralité de leurs contenus, ce que ne fait pas encore le Mod Manager (mais c'est prévu, il faut juste que j'apprenne à le faire), même si lui permet de gérer bien plus de ressources du jeu que ToyTwoToolbox. Si vous avez besoin de modifier les modèles 3D des personnages et des niveaux, les portails de zones ou les liens de formes, je vous conseille d'utiliser ToyTwoToolbox d'abord pour modifier votre fichier de niveau puis de l'importer dans le Mod Manager pour en faire un mod.",
+    "q3": "Suis-je obligé de fournir des traductions de mon mod pour les autres langues de l'application ?",
+    "a3": "Absolument pas, c'est votre choix et juste un petit plus si vous voulez améliorer l'expérience utilisateur. Si un mod n'a pas été traduit dans la langue que vous avez réglé dans les paramètres, alors le Mod Manager va chercher si le mod existe en anglais. Sinon, par défaut, il affichera le mod dans sa langue d'origine.",
+    "q4": "L'application est un peu moche, non ?",
+    "a4": "Oui, c'est le style par défaut des applications Tkinter et c'est assumé. Je compte bien entendu rendre l'application bien plus belle et attirante (ce n'est pas compliqué à faire grâce à CustomTkinter) mais je priorise les fonctionnalités avant l'esthétique. Une fois qu'on pourra modifier partiellement les textures d'un niveau alors seulement là je passera à l'aspect visuel. C'est le sujet de la future version 2.0.0.",
+    "q5": "Je rencontre un problème avec l'application, comment le signaler ?",
+    "a5": "Vous pouvez directement ouvrir un ticket sur la page Github de l'application ou m'envoyer un message sur le serveur Discord de la communauté. Les liens sont disponibles dans l'onglet \"À propos\"."
+}

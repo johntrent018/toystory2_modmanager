@@ -1,0 +1,14 @@
+{
+    "game_path": {
+        "title": "Game installation folder",
+        "help": "Select the Toy Story 2 installation folder: the one that directly contains the “data” folder. It is required to enable or disable mods (not to create them).",
+        "dialog_title": "Choose the game installation folder",
+        "status_valid": "✔ Valid folder: mods can be enabled and disabled.",
+        "status_invalid": "✘ No valid folder set: mods cannot be enabled or disabled.",
+        "invalid_selection": "This folder does not contain a “data” subfolder. Choose the game installation folder (the one that contains “data”)."
+    },
+    "language": {
+        "title": "Preferred language",
+        "help": "Language of the interface (applied immediately). It is also the default language of the mods you create. You can then add translations of the name, description and warning from the “Create a mod” tab. A mod that is not available in your language is shown in English if it contains it, otherwise in its own default language."
+    }
+}

@@ -1,0 +1,20 @@
+{
+	"_meta": {
+		"language_name": "Español"
+	},
+	"app_data": {
+		"title": "Gestor de mods – Toy Story 2 PC",
+		"tabs": {
+			"mod_list": "Lista de mods",
+			"create_mod": "Crear un mod",
+			"settings": "Configuración",
+			"help": "Ayuda",
+			"about": "Acerca de"
+		}
+	},
+	"common": {
+		"error": "Error",
+		"success": "Éxito",
+		"browse": "Examinar…"
+	}
+}

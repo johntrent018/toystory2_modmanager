@@ -1,0 +1,30 @@
+{
+    "resource_types": {
+        "levels": "Levels",
+        "bgm": "Music",
+        "sfx": "Sound effects",
+        "screens": "Screens",
+        "cutscenes": "Cutscenes",
+        "dialogues": "Dialogues"
+    },
+    "resource_item": {
+        "levels": "Level",
+        "screens": "Screen",
+        "bgm": "Music track",
+        "cutscenes": "Cutscene"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Levels",
+            "others": "Other music"
+        },
+        "cutscenes": {
+            "intro": "Intro",
+            "movie_bits": "Movie clips"
+        },
+        "screens": {
+            "misc": "Miscellaneous screens",
+            "loading_levels": "Level loading screens"
+        }
+    }
+}

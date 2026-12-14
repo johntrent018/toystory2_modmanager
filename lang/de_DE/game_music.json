@@ -1,0 +1,11 @@
+{
+	"others": {
+		"credits": "Credits",
+		"level_complete": "Level beendet",
+		"miniboss": "Mini-Boss",
+		"race": "Rennen",
+		"gameover": "Game Over",
+		"titlescreen": "Titelbildschirm",
+		"menus": "Menüs"
+	}
+}

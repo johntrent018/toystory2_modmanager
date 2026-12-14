@@ -1,0 +1,11 @@
+{
+    "version": "Versión {version}",
+    "developed_by": "Aplicación desarrollada por {author} ({handle}).",
+    "thanks": "Agradecimientos especiales a la comunidad de Toy Story 2 en {discord}.",
+    "discord": "Discord",
+    "license_title": "Licencia",
+    "license_name": "Licencia Pública General GNU v3",
+    "license_url": "gnu.org",
+    "license_note": "Nota: esta licencia se aplica únicamente al código fuente de esta aplicación y no a los archivos de mods en sí, ni a los archivos del juego Toy Story 2 original. Eres libre de distribuir cualquier versión modificada de esta aplicación (en otras palabras, su código fuente), independientemente de su uso comercial, pero si lo haces, tu versión modificada debe conservar la licencia GNU GPL v3 para seguir respetando las libertades informáticas (este es el principio esencial del copyleft). Encontrarás más información haciendo clic en el enlace de la licencia de arriba.",
+    "credits_title": "Crédits"
+}

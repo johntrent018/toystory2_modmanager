@@ -1,0 +1,350 @@
+{
+	"interface": {
+		"_name": "Éléments sonores des menus",
+		"buzbrth1": "Déplacement du curseur dans les menus",
+		"buzbrth2": "Déplacement du curseur dans les menus (2)",
+		"BoxFall": "Validation et retour au menu précédent",
+		"Cancel": "Annulation et retour au menu précédent",
+		"Pickup1": "Sélection dans le menu Pause",
+		"Pickup5": "Retour en arrière dans le menu Pause"
+	},
+	"characters": {
+		"_name": "Personnages",
+		"buzz": {
+			"_name": "Buzz l'éclair",
+			"buzjmp1": "Buzz saute",
+			"buzfall1": "Buzz chute",
+			"Splat": "Buzz tombe dans la boue/sable",
+			"WetStepL": "Buzz marche dans la boue/sable",
+			"buzpush1": "Buzz pousse quelque chose",
+			"BuzClimb": "Buzz grimpe à la corde",
+			"Buzshake": "Buzz est déséquilibré",
+			"Buzskid": "Buzz court et change rapidement de sens",
+			"Buzwing": "Buzz déploie ses ailes",
+			"BuzSpin": "Buzz tournoie quand il est soufflé en l'air",
+			"BuzTSpin": "Buzz tournoie une fois",
+			"BuzWhirl": "Attaque toupie de Buzz",
+			"BuzDizzy": "Buzz est tout étourdi",
+			"BuzStomp": "Buzz saute et écrase le sol",
+			"SprngJmp": "Buzz est catapulté",
+			"BuzLaser": "Buzz tire un laser rouge normal",
+			"BuzPwrUp": "Buzz charge son tir",
+			"BuzYLasr": "Buzz tire un laser jaune chargé",
+			"buzjmp3": "Buzz prend des dégâts",
+			"buzdie1": "Buzz meurt",
+			"Bootlnch": "Buzz est propulsé par une Rocket boot",
+			"bootloop": "Bruit constant des Rocket boot",
+			"DiscFire": "Buzz tire un disque",
+			"GrapHook": "Le grappin agrippe une cible",
+			"GrapLoop": "Le grappin tire Buzz vers la cible",
+			"GravBoot": "Bruit des Hover boots",
+			"UndrWatr": "Bruit d'ambiance sous l'eau",
+			"BUZZINF": "Vers l'infini et au-delà !"
+		},
+		"rex": {
+			"_name": "Rex",
+			"usrex01": "Hey Buzz, over here !",
+			"usrex04": "I know what you have to do !",
+			"usrex05": "Here's what you should do !",
+			"usrex12": "Buzz ! BUZZ !!!",
+			"usrex13": "Over heeere !",
+			"usrex14": "Buzz !!!",
+			"usrex15": "Listen to that !",
+			"usrex20": "Oh, I know how to get the next token, Buzz !",
+			"usrex21": "Hey, Buzz ! Need a hint ?",
+			"Usrex22": "Ça alors ?! T'as récupéré tous les jetons !"
+		},
+		"hamm": {
+			"_name": "Bayonne le cochon-tirelire",
+			"USHAMM01": "Hey there, Buzz !",
+			"USHAMM02": "* Exclamation de joie *",
+			"USHAMM03": "Buzzy-boy !",
+			"USHAMM04": "Buzz ! Over here !",
+			"USHAMM05": "Need some coins here, Buzz !",
+			"USHAMM06": "Aye, Buzz !",
+			"USHAMM17": "Ah, that's the ticket. Here you go, Buzzy-boy !",
+			"USHAMM18": "Way to go, Buzz !"
+		},
+		"bopeep": {
+			"_name": "Bo la bergère",
+			"USBOP02": "Hey, Buuuuuzz !",
+			"USBOP04": "Can you find my sheep ?",
+			"USBOP05": "Thanks Buzz !"
+		},
+		"rc": {
+			"_name": "Karting la voiture de course",
+			"CarEngin": "Karting qui roule",
+			"CarSkid": "Karting qui dérape ou prend un virage"
+		},
+		"mrpotatohead": {
+			"_name": "Mr. Patate",
+			"USMRP01": "Hey, Buzz !",
+			"USMRP02": "Hey, over here, Buzz !",
+			"USMRP06": "Buzz, come here !",
+			"USMRP09": "Okay Buzz ! This time it looks like we got some fancy fast boots !",
+			"USMRP10": "Looks like we got ourselves some bouncy boots !",
+			"USMRP11": "Every kid wants *gibberish* I got it : the Buzz Lightyear's disk launcher !",
+			"USMRP12": "*gibberish*",
+			"USMRP31": "So here's the deal : you help me find my missing parts and we're in business !"
+		},
+		"sergeant": {
+			"_name": "Sergent",
+			"ussarg01": "*gibberish*, space ranger !",
+			"ussarg05": "My troop is dispersed around the battlefield",
+			"ussarg07": "Bravo, space ranger ! Excellent job !"
+		},
+		"slinky": {
+			"_name": "Zig-Zag",
+			"USLIN01": "Ha ha ha ha ! *gibberish*",
+			"USLIN13": "Aye, Buzz !",
+			"USLIN15": "Ready to race ?",
+			"USLIN17": "Great *gibberish* Buzz !"
+		},
+		"mama_chicken": {
+			"_name": "Maman Poule",
+			"Chicken": "Maman Poule qui fait côt-côt quand on lui parle"
+		},
+		"papa_chicken": {
+			"_name": "Papa Coq",
+			"Cockerel": "Papa Coq qui chante quand on lui parle"
+		},
+		"ufo": {
+			"_name": "L'alien qui fait la course",
+			"UfoLoop": "Bruit de l'ovni durant la course"
+		},
+		"bullseye": {
+			"_name": "Pile-Poil",
+			"HorsShoe": "Pile-Poil qui hennit quand on lui parle"
+		},
+		"jessie": {
+			"_name": "Jessie la cow-girl",
+			"USJESS01": "*gibberish, space ranger !",
+			"USJESS03": "Yee-haw, you did it !",
+			"USJESS06": "Howdy Buzz ?!",
+			"USJESS07": "Over here, Buzz !"
+		},
+		"tikes": {
+			"_name": "Mini-bonhommes",
+			"Yippee": "Petit cri de joie des mini-bonhommes"
+		}
+	},
+	"enemies": {
+		"_name": "Ennemis",
+		"copter_robot": {
+			"_name": "Robot bleu qui vole",
+			"RobCoptr": "Hélice du robot",
+			"Rob2lasr": "Tirs du robot"
+		},
+		"jumper": {
+			"_name": "Robot rouge qui bondit",
+			"RobBoing": "Saut du robot"
+		},
+		"lawnmower": {
+			"_name": "Tondeuse à gazon",
+			"Mower": "Bruit de la tondeuse"
+		},
+		"zurgcar": {
+			"_name": "Voiture Zurg",
+			"buzjmp1": "À remplir"
+		},
+		"flying_chicken": {
+			"_name": "Poulet volant",
+			"buzjmp1": "À remplir"
+		},
+		"planebox": {
+			"_name": "Boîte à avions",
+			"ToyPlane": "Bruit de l'avion à réaction en vol"
+		},
+		"zurgboat": {
+			"_name": "Bâteau Zurg",
+			"buzjmp1": "À remplir"
+		},
+		"zurg_soldier": {
+			"_name": "Soldat de Zurg",
+			"buzjmp1": "À remplir"
+		},
+		"snake": {
+			"_name": "Serpent à sonnette",
+			"buzjmp1": "À remplir"
+		},
+		"vulture": {
+			"_name": "Vautour",
+			"VultFlap": "Battement d'ailes du vautour",
+			"VultSq1": "Vautour blessé",
+			"VultDie": "Vautour qui meurt"
+		},
+		"gunman": {
+			"_name": "Bandit",
+			"buzjmp1": "À remplir"
+		},
+		"tinrobot": {
+			"_name": "Robot en fer blanc",
+			"RobHit": "Robot qui subit des dégâts",
+			"RoboWhir": "Robot qui se déplace",
+			"RobWind": "Clé dans le dos du robot qui le remonte"
+		},
+		"zurgkite": {
+			"_name": "Cerf-volant Zurg",
+			"KiteBoss": "Rire du boss Cerf-Volant"
+		},
+		"bomberplane": {
+			"_name": "Bombardier",
+			"FlyBy1": "Boss qui vole tout près de Buzz (1)",
+			"FlyBy2": "Boss qui vole tout près de Buzz (2)"
+		},
+		"jackhammer": {
+			"_name": "Marteau-piqueur",
+			"DrilBos1": "Marteau-piqueur qui se déplace",
+			"DrilBos2": "Rire du boss Marteau-Piqueur"
+		},
+		"clowntop": {
+			"_name": "Toupie Clown",
+			"Clown2": "Rire du boss Toupie Clown"
+		},
+		"slime_monster": {
+			"_name": "Monstre Poubelle",
+			"AllBoss": "Rire du boss",
+			"TrashLid": "Couvercle de la poubelle qui tombe au sol"
+		},
+		"dinosaur": {
+			"_name": "Jouet dinosaure",
+			"buzjmp1": "À remplir"
+		},
+		"buggybuzz": {
+			"_name": "Buzz l'éclair en Buggy",
+			"BuggyEng": "Moteur du Buggy du boss"
+		},
+		"laser_mothership": {
+			"_name": "Vaisseau-mère",
+			"buzjmp1": "À remplir"
+		},
+		"spider_gunro": {
+			"_name": "Araignée",
+			"SpdrMove": "Boss araignée qui se déplace",
+			"SpdrRoar": "Boss araignée qui crie",
+			"SpidrDie": "Boss araignée qui meurt"
+		},
+		"outlaw": {
+			"_name": "Hors-la-loi",
+			"buzjmp1": "À remplir"
+		},
+		"emperor_zurg": {
+			"_name": "Le maléfique empereur Zurg",
+			"ZurgShot": "Zurg tire des balles en plastique",
+			"USZURG01": "Buzz Lightyear. Your defeat will be my greatest triump !",
+			"USZURG04": "Destroy Buzz Lightyear !",
+			"USZURG06": "You are mine, Buzz Lightyear !",
+			"USZURG07": "Ha ha ha ! I shall rule the universe !",
+			"USZURG10": "Aaargh !!!",
+			"USZURG12": "Vengeance shall be mine, Lightyear !",
+			"USZURG13": "Zurg est blessé",
+			"USZURG16": "Fight back, Buzz Lightyear !"
+		},
+		"stinkypete": {
+			"_name": "Papy Pépite",
+			"USPROS02": "*gibberish*",
+			"USPROS03": "Mmmnrrgh !",
+			"USPROS05": "Leave *gibberish*",
+			"USPROS07": "Worthless space toy !",
+			"USPROS09": "*gibberish* you, you toy !",
+			"USPROS10": "That is no way to treat a collectible",
+			"USPROS12": "Go *gibberish*",
+			"USPROS17": "Ouch !",
+			"USPROS19": "Stop !",
+			"USPROS20": "Enough !",
+			"USPROS27": "Ha ha ha ha ha !"
+		},
+		"blacksmith": {
+			"_name": "Maréchal ferrant",
+			"buzjmp1": "À remplir"
+		}
+	},
+	"levels": {
+		"_name": "Effets sonores des niveaux",
+		"common": {
+			"_name": "Effets sonores communs à tous les niveaux",
+			"hud": {
+				"_name": "Affichage Tête Haute",
+				"50coins": "50 pièces récoltées sur l'ATH",
+				"TextBox1": "Boîte de dialogue qui apparaît",
+				"TextBox2": "Boîte de dialogue qui disparaît"
+			},
+			"others": {
+				"_name": "Autres sons",
+				"PzzaTokn": "Jeton Pizza Planet qui apparaît"
+			}
+		},
+		"1": {
+			"Level01": "Bruitages sur l'écran de choix du niveau",
+			"ElecDril": "Perceuses dans le garage",
+			"ElecSaw": "Scies dans le garage"
+		},
+		"2": {
+			"Level02": "Bruitages sur l'écran de choix du niveau",
+			"SoldrHuh": "Cri d'un petit soldat",
+			"SoldrYes": "Petit soldat récolté",
+			"Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
+			"Mower": "Tondeuse à gazon"
+		},
+		"3": {
+			"Level03": "Bruitages sur l'écran de choix du niveau"
+		},
+		"4": {
+			"Level04": "Bruitages sur l'écran de choix du niveau",
+			"PistonUp": "Pistons qui remontent",
+			"PistonDn": "Pistons qui écrasent"
+		},
+		"5": {
+			"Level05": "Bruitages sur l'écran de choix du niveau",
+			"DuckQuak": "Canard (Maman + bébés)",
+			"Ballon": "Ballons qui se gonflent"
+		},
+		"6": {
+			"Level06": "Bruitages sur l'écran de choix du niveau"
+		},
+		"7": {
+			"Level07": "Bruitages sur l'écran de choix du niveau",
+			"ChickSqk": "Bébé Poussin",
+			"BaskBall": "Ballon de basket-ball qui rebondit",
+			"TennisBl": "Balle de tennis tirée"
+		},
+		"8": {
+			"Level08": "Bruitages sur l'écran de choix du niveau",
+			"USALI01": "Oooooh !",
+			"USALI02": "Aaaaah !",
+			"Vidgame1": "Bruit n°1 dees bornes d'arcade",
+			"Vidgame2": "Bruit n°2 dees bornes d'arcade",
+			"Vidgame3": "Bruit n°3 dees bornes d'arcade"
+		},
+		"9": {
+			"Level09": "Bruitages sur l'écran de choix du niveau"
+		},
+		"10": {
+			"Level10": "Bruitages sur l'écran de choix du niveau",
+			"MouseSqk": "Bruit des souriceaux",
+			"LiftLoop": "Ascenseur qui bouge",
+			"LIFTSTOP": "Ascenseur qui s'arrête"
+		},
+		"11": {
+			"Level11": "Bruitages sur l'écran de choix du niveau",
+			"RabChomp": "Bruit de mâchouille des lapins",
+			"Cannon": "Boulet de canon tiré",
+			"ToyTrain": "Train qui siffle",
+			"BathWatr": "Le niveau de l'eau change"
+		},
+		"12": {
+			"Level12": "Bruitages sur l'écran de choix du niveau"
+		},
+		"13": {
+			"Level13": "Bruitages sur l'écran de choix du niveau",
+			"PickAxe": "Pioche de Papy Pépite"
+		},
+		"14": {
+			"Level14": "Bruitages sur l'écran de choix du niveau",
+			"Helicopt": "Bruit de l'hélicoptère"
+		},
+		"15": {
+			"Level15": "Bruitages sur l'écran de choix du niveau"
+		}
+	}
+}

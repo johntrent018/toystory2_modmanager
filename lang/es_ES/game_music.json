@@ -1,0 +1,11 @@
+{
+	"others": {
+		"credits": "Créditos",
+		"level_complete": "Nivel completado",
+		"miniboss": "Minijefe",
+		"race": "Carrera",
+		"gameover": "Fin del juego",
+		"titlescreen": "Pantalla de título",
+		"menus": "Menús"
+	}
+}

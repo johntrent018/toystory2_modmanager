@@ -1,0 +1,30 @@
+{
+    "resource_types": {
+        "levels": "Level",
+        "bgm": "Musik",
+        "sfx": "Soundeffekte",
+        "screens": "Bildschirme",
+        "cutscenes": "Zwischensequenzen",
+        "dialogues": "Dialoge"
+    },
+    "resource_item": {
+        "levels": "Level",
+        "screens": "Bildschirm",
+        "bgm": "Musikstück",
+        "cutscenes": "Zwischensequenz"
+    },
+    "resource_groups": {
+        "bgm": {
+            "levels": "Level",
+            "others": "Andere Musik"
+        },
+        "cutscenes": {
+            "intro": "Intro",
+            "movie_bits": "Videoclips"
+        },
+        "screens": {
+            "misc": "Verschiedene Bildschirme",
+            "loading_levels": "Level-Ladebildschirme"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+	"misc": {
+		"intro_choose_resolution": "Spielstart - Auflösung wählen",
+		"bonus_movie_awarded": "Bonusfilm freigeschaltet",
+		"boss_defeated": "Boss besiegt",
+		"congrats_50tokens": "50 Token erhalten",
+		"game_won": "Spiel abgeschlossen",
+		"loading": "Laden"
+	},
+	"loading_levels_label": "{level}"
+}

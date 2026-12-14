@@ -1,0 +1,28 @@
+{
+	"intro": {
+		"logo_activision": "Activision-Logo",
+		"logo_disney_interactive": "Disney Interactive-Logo",
+		"travellers_tales": "Travellers Tales-Logo",
+		"pixar_aliens_ts2": "Erster Trailer (Pixar, Aliens, Toy Story 2)"
+	},
+	"movie_bits": {
+		"al_stealing_woody": "Level 1 - Al stiehlt Woody",
+		"toy_gang_leaves_house": "Level 2 - Die Spielzeugbande verlässt das Haus",
+		"rex_playing_game": "Level 3 (Bonus) - Rex spielt ein Spiel",
+		"toy_gang_across_street_night": "Level 4 - Die Spielzeugbande überquert nachts die Straße",
+		"woody_meets_jesse": "Level 5 - Woody trifft Jessie",
+		"road_accident": "Level 6 (Bonus) - Verkehrsunfall",
+		"toy_gang_enters_atb": "Level 7 - Die Spielzeugbande betritt Als Spielzeugscheune",
+		"buzz_meets_buzz": "Level 8 - Buzz trifft Buzz",
+		"buzz_leaves_atb_zurg": "Level 9 (Bonus) - Buzz verlässt die Spielzeugscheune (Zurg)",
+		"toy_gang_climb_elevator": "Level 10 - Die Spielzeugbande fährt im Aufzug nach oben",
+		"woody_playing_with_jesse": "Level 11 - Woody spielt mit Jessie",
+		"zurg_confronts_buzz": "Level 12 - Zurg stellt sich Buzz",
+		"buzz_drives_car": "Level 12 (Bonus) - Buzz fährt das Auto",
+		"toy_gang_enters_airport": "Level 13 - Die Spielzeugbande betritt den Flughafen",
+		"saving_jesse": "Level 14 - Jessie retten",
+		"stinky_pete_defeated": "Level 15 (Bonus 1) - Der Goldgräber ist besiegt",
+		"jumping_off_plane": "Level 15 (Bonus 2) - Sprung aus dem Flugzeug",
+		"happy_ending": "Endsequenz"
+	}
+}
