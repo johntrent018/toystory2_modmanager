@@ -1,7 +1,7 @@
 {
     "info_title": "Informations",
     "info_1": "Pour activer ou désactiver rapidement un mod, vous pouvez double-cliquer sur son nom dans la liste des mods.",
-    "info_2": "Les fichiers de niveaux (NGN) contiennent les textures, modèles 3D des personnages, modèle 3D du niveau lui-même, des données de portails et des données de liens entre les formes. Pour l'instant, vous ne pouvez que remplacer un fichier NGN entier mais je travaille dur pour mettre en place la modification partielle de ces fichiers, prévue pour une prochaine version.",
+    "info_2": "Les fichiers de niveaux (NGN) contiennent les textures, modèles 3D des personnages, modèle 3D du niveau lui-même, des données de portails et des données de liens entre les formes. Pour l'instant, vous ne pouvez que remplacer un fichier NGN entier mais je travaille dur pour mettre en place la modification partielle de ces fichiers, qui est déjà partiellement prise en charge.",
     "info_3": "Dans l'onglet 'Créer un mod', changez la 'Langue du contenu' via la liste déroulante. Les champs Nom, Description et Avertissement se vident pour vous laisser traduire votre mod dans une autre langue. Vous pouvez renseignez les données pour plusieurs langues à la fois et seulement valider à la fin.",
     "faq_title": "Foire Aux Questions",
     "q1": "Où trouver des mods ?",
