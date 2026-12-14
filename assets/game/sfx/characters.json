@@ -35,7 +35,16 @@
         "GrapLoop": "data/sfx/GrapLoop.wav",
         "GravBoot": "data/sfx/GravBoot.wav",
         "UndrWatr": "data/sfx/UndrWatr.wav",
-        "BUZZINF": "data/sfx/BUZZINF.wav"
+        "BUZZINF": "data/sfx/BUZZINF.wav",
+        "Usbuz20": {
+            "_path": "data/sfx/Usbuz20.wav",
+            "lang_hash_md5": {
+                "fr_FR": "8480ca5743027e7df445cb19fecc3e24",
+                "en_GB": "49f89a1c9df16e086690c723bf2209c1",
+                "en_US": "49f89a1c9df16e086690c723bf2209c1",
+                "ru_RU": "fd856be25a5abf0942fa6e1923bde79a"
+            }
+        },
     },
     "rex": {
         "_icon": "assets/icons/characters/rex.webp",
@@ -63,9 +72,30 @@
     },
     "bopeep": {
         "_icon": "assets/icons/characters/bopeep.webp",
-        "USBOP02": "data/sfx/USBOP02.wav",
-        "USBOP04": "data/sfx/USBOP04.wav",
-        "USBOP05": "data/sfx/USBOP05.wav"
+        "USBOP02": {
+            "_path": "data/sfx/USBOP02.wav",
+            "lang_hash_md5": {
+                "fr_FR": "8480ca5743027e7df445cb19fecc3e24",
+                "en_US": "b4d04830ff5e2d494df7bc7f38afd752",
+                "ru_RU": "1bf1eca5a607665fb78cff1460ff2b45"
+            }
+        },
+        "USBOP04": {
+            "_path": "data/sfx/USBOP04.wav",
+            "lang_hash_md5": {
+                "fr_FR": "ad31a5239b5decfeb2bc51654b977280",
+                "en_US": "6dd4088669c18221e932545b224d8cce",
+                "ru_RU": "2184d80013c92a713784a69c7877c16e"
+            }
+        },
+        "USBOP05": {
+            "_path": "data/sfx/USBOP05.wav",
+            "lang_hash_md5": {
+                "fr_FR": "f11b5cec682f70ff00ae1168f8fc00fb",
+                "en_US": "49bc325a95e99eb4edd1c5aa9baa0f13",
+                "ru_RU": "9e13602a2da8dab33e1be8c91cefb137"
+            }
+        }
     },
     "rc": {
         "_icon": "assets/icons/characters/rc.webp",
