@@ -26,8 +26,7 @@
         "ToyPlane": "data/sfx/ToyPlane.wav"
     },
     "zurgboat": {
-        "_icon": "assets/icons/enemies/zurgboat.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+        "_icon": "assets/icons/enemies/zurgboat.webp"
     },
     "zurg_soldier": {
         "_icon": "assets/icons/enemies/zurg_soldier.webp",
@@ -78,7 +77,8 @@
     },
     "dinosaur": {
         "_icon": "assets/icons/enemies/dinosaur.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+        "DragBrF": "data/sfx/DragBrF.wav",
+        "DragRrr": "data/sfx/DragRrr.wav"
     },
     "buggybuzz": {
         "_icon": "assets/icons/enemies/buggybuzz.webp",
@@ -86,7 +86,11 @@
     },
     "laser_mothership": {
         "_icon": "assets/icons/enemies/laser_mothership.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+		"AlienHum": "data/sfx/AlienHum.wav",
+		"AlienDie": "data/sfx/AlienDie.wav",
+		"AlnBoss1": "data/sfx/AlnBoss1.wav",
+		"AlnPods": "data/sfx/AlnPods.wav",
+		"AlnExpo": "data/sfx/AlnExpo.wav"
     },
     "spider_gunro": {
         "_icon": "assets/icons/enemies/spider_gunro.webp",
@@ -121,7 +125,8 @@
         "USPROS17": "data/sfx/USPROS17.wav",
         "USPROS19": "data/sfx/USPROS19.wav",
         "USPROS20": "data/sfx/USPROS20.wav",
-        "USPROS27": "data/sfx/USPROS27.wav"
+        "USPROS27": "data/sfx/USPROS27.wav",
+        "PickAxe": "data/sfx/PickAxe.wav"
     },
     "blacksmith": {
         "_icon": "assets/icons/enemies/blacksmith.webp",

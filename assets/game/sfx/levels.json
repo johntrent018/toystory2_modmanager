@@ -6,11 +6,15 @@
             "_icon": false,
             "50coins": "data/sfx/50coins.wav",
             "TextBox1": "data/sfx/TextBox1.wav",
-            "TextBox2": "data/sfx/TextBox2.wav"
+            "TextBox2": "data/sfx/TextBox2.wav",
+            "GenBeep4": "data/sfx/GenBeep4.wav"
         },
         "others": {
             "_icon": false,
-            "PzzaTokn": "data/sfx/PzzaTokn.wav"
+            "PzzaTokn": "data/sfx/PzzaTokn.wav",
+			"ClokTick": "data/sfx/ClokTick.wav",
+            "Elecbuzz": "data/sfx/Elecbuzz.wav",
+            "GenBeep6": "data/sfx/GenBeep6.wav"
         }
     },
     "1": {
@@ -29,7 +33,8 @@
     },
     "3": {
         "_icon": false,
-        "Level03": "data/sfx/Level03.wav"
+        "Level03": "data/sfx/Level03.wav",
+        "BiPlane": "data/sfx/BiPlane.wav"
     },
     "4": {
         "_icon": false,
@@ -45,12 +50,14 @@
     },
     "6": {
         "_icon": false,
-        "Level06": "data/sfx/Level06.wav"
+        "Level06": "data/sfx/Level06.wav",
+        "BigWind": "data/sfx/BigWind.wav"
     },
     "7": {
         "_icon": false,
         "Level07": "data/sfx/Level07.wav",
         "ChickSqk": "data/sfx/ChickSqk.wav",
+		"BBronco": "data/sfx/BBronco.wav",
         "BaskBall": "data/sfx/BaskBall.wav",
         "TennisBl": "data/sfx/TennisBl.wav"
     },
@@ -88,8 +95,7 @@
     },
     "13": {
         "_icon": false,
-        "Level13": "data/sfx/Level13.wav",
-        "PickAxe": "data/sfx/PickAxe.wav"
+        "Level13": "data/sfx/Level13.wav"
     },
     "14": {
         "_icon": false,

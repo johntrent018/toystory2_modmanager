@@ -3,15 +3,16 @@
 		"_name": "Éléments sonores des menus",
 		"buzbrth1": "Déplacement du curseur dans les menus",
 		"buzbrth2": "Déplacement du curseur dans les menus (2)",
-		"BoxFall": "Validation et retour au menu précédent",
-		"Cancel": "Annulation et retour au menu précédent",
-		"Pickup1": "Sélection dans le menu Pause",
-		"Pickup5": "Retour en arrière dans le menu Pause"
+		"BoxFall": "Sélection d'une option dans le menu principal ou le menu des options, scroll dans le menu des options, etc.",
+		"Cancel": "Annulation et retour au menu précédent (hors niveaux)",
+		"Pickup1": "Sélection d'une option dans le menu Pause",
+		"Pickup5": "Objet de course ou jeton Pizza Planet récupéré / Fermeture d'une fenêtre de dialogue"
 	},
 	"characters": {
 		"_name": "Personnages",
 		"buzz": {
 			"_name": "Buzz l'éclair",
+			"BuzstpL": "Bruit de pas de Buzz",
 			"buzjmp1": "Buzz saute",
 			"buzfall1": "Buzz chute",
 			"Splat": "Buzz tombe dans la boue/sable",
@@ -34,12 +35,30 @@
 			"buzdie1": "Buzz meurt",
 			"Bootlnch": "Buzz est propulsé par une Rocket boot",
 			"bootloop": "Bruit constant des Rocket boot",
+			"BuzPole": "Buzz prend une tyrolienne",
+			"CosShld": "Bruit du bouclier cosmique",
 			"DiscFire": "Buzz tire un disque",
 			"GrapHook": "Le grappin agrippe une cible",
 			"GrapLoop": "Le grappin tire Buzz vers la cible",
 			"GravBoot": "Bruit des Hover boots",
 			"UndrWatr": "Bruit d'ambiance sous l'eau",
-			"BUZZINF": "Vers l'infini et au-delà !"
+			"BUZZINF": "Vers l'infini et au-delà !",
+			"Usbuz20": "There seems to be no sign of intelligent life anywhere.",
+			"Usbuz25": "Not today, Zurg !",
+			"Usbuz43": "Buzz Lightyear to Star Command. Come in, Star Command.",
+			"Usbuz47": "I'm Buzz Lightyear, space ranger, universe protection union.",
+			"Usbuz49": "I'm Buzz Lightyear, I come in peace.",
+			"Usbuz50": "I protect the galaxy from the threatening invasion from the evil emperor Zurg, sworn enemy of the galatic alliance !",
+			"Usbuz51": "You don't wanna be in the way when my laser goes off",
+			"Usbuz55": "You are mocking me, aren't you ?",
+			"Usbuz57": "Be careful with that ! It's extremely dangerous.",
+			"Usbuz64": "You are a sad strange little man and you have my pity.",
+			"Usbuz66": "Mayday, mayday ! Come in, Star Command ! Send reinforcements ! Star Command, do you copy ?",
+			"Usbuz79": "I have a laser and I will use it.",
+			"Usbuz80": "An agent of Zurg if I ever saw one...",
+			"Usbuz81": "No time to lose !",
+			"Usbuz87": "It's Zurg !",
+			"Usbuzz01": "To infinity and beyond ! (short version, weird pitch)"
 		},
 		"rex": {
 			"_name": "Rex",
@@ -67,9 +86,9 @@
 		},
 		"bopeep": {
 			"_name": "Bo la bergère",
-			"USBOP02": "Hey, Buuuuuzz !",
-			"USBOP04": "Can you find my sheep ?",
-			"USBOP05": "Thanks Buzz !"
+			"USBOP02": "Salut, Buzz !",
+			"USBOP04": "Tu pourrais trouver mes moutons ?",
+			"USBOP05": "Merci Buzz !"
 		},
 		"rc": {
 			"_name": "Karting la voiture de course",
@@ -156,8 +175,7 @@
 			"ToyPlane": "Bruit de l'avion à réaction en vol"
 		},
 		"zurgboat": {
-			"_name": "Bâteau Zurg",
-			"buzjmp1": "À remplir"
+			"_name": "Bâteau Zurg"
 		},
 		"zurg_soldier": {
 			"_name": "Soldat de Zurg",
@@ -208,7 +226,8 @@
 		},
 		"dinosaur": {
 			"_name": "Jouet dinosaure",
-			"buzjmp1": "À remplir"
+			"DragBrF": "Le dinosaure crache des flammes",
+			"DragRrr": "Le dinosaure prend des dégâts"
 		},
 		"buggybuzz": {
 			"_name": "Buzz l'éclair en Buggy",
@@ -216,7 +235,11 @@
 		},
 		"laser_mothership": {
 			"_name": "Vaisseau-mère",
-			"buzjmp1": "À remplir"
+			"AlienHum": "Le vaisseau-mère se déplace",
+			"AlienDie": "Le vaisseau-mère prend des dégâts",
+			"AlnBoss1": "Le vaisseau-mère rit quand il inflige des dégâts à Buzz",
+			"AlnPods": "Une capsule se détache du vaisseau-mère",
+			"AlnExpo": "Le vaisseau-mère explose"
 		},
 		"spider_gunro": {
 			"_name": "Araignée",
@@ -252,7 +275,8 @@
 			"USPROS17": "Ouch !",
 			"USPROS19": "Stop !",
 			"USPROS20": "Enough !",
-			"USPROS27": "Ha ha ha ha ha !"
+			"USPROS27": "Ha ha ha ha ha !",
+			"PickAxe": "Bruit du coup de pioche"
 		},
 		"blacksmith": {
 			"_name": "Maréchal ferrant",
@@ -260,18 +284,22 @@
 		}
 	},
 	"levels": {
-		"_name": "Effets sonores des niveaux",
+		"_name": "Niveaux",
 		"common": {
 			"_name": "Effets sonores communs à tous les niveaux",
 			"hud": {
 				"_name": "Affichage Tête Haute",
 				"50coins": "50 pièces récoltées sur l'ATH",
 				"TextBox1": "Boîte de dialogue qui apparaît",
-				"TextBox2": "Boîte de dialogue qui disparaît"
+				"TextBox2": "Boîte de dialogue qui disparaît",
+				"GenBeep4": "Scroll dans le menu de pause"
 			},
 			"others": {
 				"_name": "Autres sons",
-				"PzzaTokn": "Jeton Pizza Planet qui apparaît"
+				"PzzaTokn": "Jeton Pizza Planet qui apparaît",
+				"ClokTick": "Tic-tac rapide du chronomètre de la course",
+				"Elecbuzz": "Courant électrique qui circule",
+				"GenBeep6": "Tic des jetons Pizza Planet qui apparaissent dans l'écran de bilan de fin du niveau"
 			}
 		},
 		"1": {
@@ -287,7 +315,8 @@
 			"Mower": "Tondeuse à gazon"
 		},
 		"3": {
-			"Level03": "Bruitages sur l'écran de choix du niveau"
+			"Level03": "Bruitages sur l'écran de choix du niveau",
+			"BiPlane": "Avion qui vole normalement"
 		},
 		"4": {
 			"Level04": "Bruitages sur l'écran de choix du niveau",
@@ -297,15 +326,17 @@
 		"5": {
 			"Level05": "Bruitages sur l'écran de choix du niveau",
 			"DuckQuak": "Canard (Maman + bébés)",
-			"Ballon": "Ballons qui se gonflent"
+			"Ballon": "Ballons de baudruche qui se gonflent"
 		},
 		"6": {
-			"Level06": "Bruitages sur l'écran de choix du niveau"
+			"Level06": "Bruitages sur l'écran de choix du niveau",
+			"BigWind": "Bruits du vent (dans le niveau)"
 		},
 		"7": {
 			"Level07": "Bruitages sur l'écran de choix du niveau",
 			"ChickSqk": "Bébé Poussin",
-			"BaskBall": "Ballon de basket-ball qui rebondit",
+			"BBronco": "Bruit de traction de la botte de paille motorisée",
+			"BaskBall": "Ballon de basket qui rebondit",
 			"TennisBl": "Balle de tennis tirée"
 		},
 		"8": {
@@ -330,7 +361,7 @@
 			"RabChomp": "Bruit de mâchouille des lapins",
 			"Cannon": "Boulet de canon tiré",
 			"ToyTrain": "Train qui siffle",
-			"BathWatr": "Le niveau de l'eau change"
+			"BathWatr": "Le niveau de l'eau change dans la salle de bain"
 		},
 		"12": {
 			"Level12": "Bruitages sur l'écran de choix du niveau"
