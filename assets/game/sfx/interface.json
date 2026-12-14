@@ -1,0 +1,9 @@
+{
+    "_icon": false,
+    "buzbrth1": "data/sfx/buzbrth1.wav",
+    "buzbrth2": "data/sfx/buzbrth2.wav",
+    "BoxFall": "data/sfx/BoxFall.wav",
+    "Cancel": "data/sfx/Cancel.wav",
+    "Pickup1": "data/sfx/Pickup1.wav",
+    "Pickup5": "data/sfx/Pickup5.wav"
+}

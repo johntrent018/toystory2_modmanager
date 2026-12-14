@@ -1,0 +1,126 @@
+{
+    "_icon": false,
+    "buzz": {
+        "_icon": "assets/icons/characters/buzz2.ico",
+        "buzjmp1": "data/sfx/buzjmp1.wav",
+        "buzfall1": "data/sfx/buzfall1.wav",
+        "Splat": "data/sfx/Splat.wav",
+        "WetStepL": "data/sfx/WetStepL.wav",
+        "buzpush1": {
+            "_icon": "assets/icons/others/push.ico",
+            "_path": "data/sfx/buzpush1.wav"
+        },
+        "BuzClimb": "data/sfx/BuzClimb.wav",
+        "Buzshake": "data/sfx/Buzshake.wav",
+        "Buzskid": "data/sfx/Buzskid.wav",
+        "Buzwing": "data/sfx/Buzwing.wav",
+        "BuzSpin": "data/sfx/BuzSpin.wav",
+        "BuzTSpin": "data/sfx/BuzTSpin.wav",
+        "BuzWhirl": "data/sfx/BuzWhirl.wav",
+        "BuzDizzy": "data/sfx/BuzDizzy.wav",
+        "BuzStomp": {
+            "_icon": "assets/icons/others/stomp.ico",
+            "_path": "data/sfx/BuzStomp.wav"
+        },
+        "SprngJmp": "data/sfx/SprngJmp.wav",
+        "BuzLaser": "data/sfx/BuzLaser.wav",
+        "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
+        "BuzYLasr": "data/sfx/BuzYLasr.wav",
+        "buzjmp3": "data/sfx/buzjmp3.wav",
+        "buzdie1": "data/sfx/buzdie1.wav",
+        "Bootlnch": "data/sfx/Bootlnch.wav",
+        "bootloop": "data/sfx/bootloop.wav",
+        "DiscFire": "data/sfx/DiscFire.wav",
+        "GrapHook": "data/sfx/GrapHook.wav",
+        "GrapLoop": "data/sfx/GrapLoop.wav",
+        "GravBoot": "data/sfx/GravBoot.wav",
+        "UndrWatr": "data/sfx/UndrWatr.wav",
+        "BUZZINF": "data/sfx/BUZZINF.wav"
+    },
+    "rex": {
+        "_icon": "assets/icons/characters/rex.webp",
+        "usrex01": "data/sfx/usrex01.wav",
+        "usrex04": "data/sfx/usrex04.wav",
+        "usrex05": "data/sfx/usrex05.wav",
+        "usrex12": "data/sfx/usrex12.wav",
+        "usrex13": "data/sfx/usrex13.wav",
+        "usrex14": "data/sfx/usrex14.wav",
+        "usrex15": "data/sfx/usrex15.wav",
+        "usrex20": "data/sfx/usrex20.wav",
+        "usrex21": "data/sfx/usrex21.wav",
+        "Usrex22": "data/sfx/Usrex22.wav"
+    },
+    "hamm": {
+        "_icon": "assets/icons/characters/hamm.webp",
+        "USHAMM01": "data/sfx/USHAMM01.wav",
+        "USHAMM02": "data/sfx/USHAMM02.wav",
+        "USHAMM03": "data/sfx/USHAMM03.wav",
+        "USHAMM04": "data/sfx/USHAMM04.wav",
+        "USHAMM05": "data/sfx/USHAMM05.wav",
+        "USHAMM06": "data/sfx/USHAMM06.wav",
+        "USHAMM17": "data/sfx/USHAMM17.wav",
+        "USHAMM18": "data/sfx/USHAMM18.wav"
+    },
+    "bopeep": {
+        "_icon": "assets/icons/characters/bopeep.webp",
+        "USBOP02": "data/sfx/USBOP02.wav",
+        "USBOP04": "data/sfx/USBOP04.wav",
+        "USBOP05": "data/sfx/USBOP05.wav"
+    },
+    "rc": {
+        "_icon": "assets/icons/characters/rc.webp",
+        "CarEngin": "data/sfx/CarEngin.wav",
+        "CarSkid": "data/sfx/CarSkid.wav"
+    },
+    "mrpotatohead": {
+        "_icon": "assets/icons/characters/mrpotatohead.webp",
+        "USMRP01": "data/sfx/USMRP01.wav",
+        "USMRP02": "data/sfx/USMRP02.wav",
+        "USMRP06": "data/sfx/USMRP06.wav",
+        "USMRP09": "data/sfx/USMRP09.wav",
+        "USMRP10": "data/sfx/USMRP10.wav",
+        "USMRP11": "data/sfx/USMRP11.wav",
+        "USMRP12": "data/sfx/USMRP12.wav",
+        "USMRP31": "data/sfx/USMRP31.wav"
+    },
+    "sergeant": {
+        "_icon": "assets/icons/characters/sarge.webp",
+        "ussarg01": "data/sfx/ussarg01.wav",
+        "ussarg05": "data/sfx/ussarg05.wav",
+        "ussarg07": "data/sfx/ussarg07.wav"
+    },
+    "slinky": {
+        "_icon": "assets/icons/characters/slinky.webp",
+        "USLIN01": "data/sfx/USSLIN01.wav",
+        "USLIN13": "data/sfx/USSLIN13.wav",
+        "USLIN15": "data/sfx/USSLIN15.wav",
+        "USLIN17": "data/sfx/USSLIN17.wav"
+    },
+    "mama_chicken": {
+        "_icon": "assets/icons/characters/mama_chicken.webp",
+        "Chicken": "data/sfx/Chicken.wav"
+    },
+    "papa_chicken": {
+        "_icon": "assets/icons/characters/papa_chicken.webp",
+        "Cockerel": "data/sfx/Cockerel.wav"
+    },
+    "ufo": {
+        "_icon": "assets/icons/characters/ufo.webp",
+        "UfoLoop": "data/sfx/UfoLoop.wav"
+    },
+    "bullseye": {
+        "_icon": "assets/icons/characters/bullseye.webp",
+        "HorsShoe": "data/sfx/HorsShoe.wav"
+    },
+    "jessie": {
+        "_icon": "assets/icons/characters/jessie.webp",
+        "USJESS01": "data/sfx/USJESS01.wav",
+        "USJESS03": "data/sfx/USJESS03.wav",
+        "USJESS06": "data/sfx/USJESS06.wav",
+        "USJESS07": "data/sfx/USJESS07.wav"
+    },
+    "tikes": {
+        "_icon": "assets/icons/characters/luggage_tike.webp",
+        "Yippee": "data/sfx/Yippee.wav"
+    }
+}

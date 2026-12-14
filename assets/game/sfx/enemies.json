@@ -1,0 +1,130 @@
+{
+    "_icon": false,
+    "copter_robot": {
+        "_icon": "assets/icons/enemies/copter_robot.webp",
+        "RobCoptr": "data/sfx/RobCoptr.wav",
+        "Rob2lasr": "data/sfx/Rob2lasr.wav"
+    },
+    "jumper": {
+        "_icon": "assets/icons/enemies/jumper.webp",
+        "RobBoing": "data/sfx/RobBoing.wav"
+    },
+    "lawnmower": {
+        "_icon": "assets/icons/enemies/lawnmower.webp",
+        "Mower": "data/sfx/Mower.wav"
+    },
+    "zurgcar": {
+        "_icon": "assets/icons/enemies/zurgcar.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "flying_chicken": {
+        "_icon": "assets/icons/enemies/flying_chicken.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "planebox": {
+        "_icon": "assets/icons/enemies/planebox.webp",
+        "ToyPlane": "data/sfx/ToyPlane.wav"
+    },
+    "zurgboat": {
+        "_icon": "assets/icons/enemies/zurgboat.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "zurg_soldier": {
+        "_icon": "assets/icons/enemies/zurg_soldier.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "snake": {
+        "_icon": "assets/icons/enemies/snake.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "vulture": {
+        "_icon": "assets/icons/enemies/vulture.webp",
+        "VultFlap": "data/sfx/VultFlap.wav",
+        "VultSq1": "data/sfx/VultSq1.wav",
+        "VultDie": "data/sfx/VultDie.wav"
+    },
+    "gunman": {
+        "_icon": "assets/icons/enemies/gunman.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "tinrobot": {
+        "_icon": "assets/icons/enemies/tinrobot.webp",
+        "RobHit": "data/sfx/RobHit.wav",
+        "RoboWhir": "data/sfx/RoboWhir.wav",
+        "RobWind": "data/sfx/RobWind.wav"
+    },
+    "zurgkite": {
+        "_icon": "assets/icons/enemies/zurgkite.webp",
+        "KiteBoss": "data/sfx/KiteBoss.wav"
+    },
+    "bomberplane": {
+        "_icon": "assets/icons/enemies/bomberplane.webp",
+        "FlyBy1": "data/sfx/FlyBy1.wav",
+        "FlyBy2": "data/sfx/FlyBy2.wav"
+    },
+    "jackhammer": {
+        "_icon": "assets/icons/enemies/jackhammer.webp",
+        "DrilBos1": "data/sfx/DrilBos1.wav",
+        "DrilBos2": "data/sfx/DrilBos2.wav"
+    },
+    "clowntop": {
+        "_icon": "assets/icons/enemies/clowntop.webp",
+        "Clown2": "data/sfx/Clown2.wav"
+    },
+    "slime_monster": {
+        "_icon": "assets/icons/enemies/slime.webp",
+        "AllBoss": "data/sfx/AllBoss.wav",
+        "TrashLid": "data/sfx/TrashLid.wav"
+    },
+    "dinosaur": {
+        "_icon": "assets/icons/enemies/dinosaur.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "buggybuzz": {
+        "_icon": "assets/icons/enemies/buggybuzz.webp",
+        "BuggyEng": "data/sfx/BuggyEng.wav"
+    },
+    "laser_mothership": {
+        "_icon": "assets/icons/enemies/laser_mothership.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "spider_gunro": {
+        "_icon": "assets/icons/enemies/spider_gunro.webp",
+        "SpdrMove": "data/sfx/SpdrMove.wav",
+        "SpdrRoar": "data/sfx/SpdrRoar.wav",
+        "SpidrDie": "data/sfx/SpidrDie.wav"
+    },
+    "outlaw": {
+        "_icon": "assets/icons/enemies/gunslinger.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    },
+    "emperor_zurg": {
+        "_icon": "assets/icons/enemies/emperor_zurg.webp",
+        "ZurgShot": "data/sfx/ZurgShot.wav",
+        "USZURG01": "data/sfx/USZURG01.wav",
+        "USZURG04": "data/sfx/USZURG04.wav",
+        "USZURG06": "data/sfx/USZURG06.wav",
+        "USZURG07": "data/sfx/USZURG07.wav",
+        "USZURG10": "data/sfx/USZURG10.wav",
+        "USZURG12": "data/sfx/USZURG12.wav",
+        "USZURG13": "data/sfx/USZURG13.wav",
+        "USZURG16": "data/sfx/USZURG16.wav"
+    },
+    "stinkypete": {
+        "_icon": "assets/icons/enemies/stinkypete.webp",
+        "USPROS02": "data/sfx/USPROS02.wav",
+        "USPROS03": "data/sfx/USPROS03.wav",
+        "USPROS05": "data/sfx/USPROS05.wav",
+        "USPROS07": "data/sfx/USPROS07.wav",
+        "USPROS09": "data/sfx/USPROS09.wav",
+        "USPROS12": "data/sfx/USPROS12.wav",
+        "USPROS17": "data/sfx/USPROS17.wav",
+        "USPROS19": "data/sfx/USPROS19.wav",
+        "USPROS20": "data/sfx/USPROS20.wav",
+        "USPROS27": "data/sfx/USPROS27.wav"
+    },
+    "blacksmith": {
+        "_icon": "assets/icons/enemies/blacksmith.webp",
+        "buzjmp1": "data/sfx/buzjmp1.wav"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "levels": {
+        "1": "audio/fullhouse.wav",
+        "2": "audio/neighbou.wav",
+        "3": "audio/buzvred.wav",
+        "4": "audio/constr.wav",
+        "5": "audio/alley.wav",
+        "6": "audio/slime.wav",
+        "7": "audio/als_toyb.wav",
+        "8": "audio/spacelnd.wav",
+        "9": "audio/buzvbuz.wav",
+        "10": "audio/elev.wav",
+        "11": "audio/als_pent.wav",
+        "12": "audio/buzvzurg.wav",
+        "13": "audio/convey.wav",
+        "14": "audio/tarmac.wav",
+        "15": "audio/buzvpros.wav"
+    },
+    "others": {
+        "credits": "audio/complete.wav",
+        "level_complete": "audio/levcomp.wav",
+        "miniboss": "audio/miniboss.wav",
+        "race": "audio/minirace.wav",
+        "gameover": "audio/over.wav",
+        "titlescreen": "audio/titlescr.wav",
+        "menus": "audio/ygafim.wav"
+    }
+}

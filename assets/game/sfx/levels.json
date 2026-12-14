@@ -1,0 +1,103 @@
+{
+    "_icon": false,
+    "common": {
+        "_icon": false,
+        "hud": {
+            "_icon": false,
+            "50coins": "data/sfx/50coins.wav",
+            "TextBox1": "data/sfx/TextBox1.wav",
+            "TextBox2": "data/sfx/TextBox2.wav"
+        },
+        "others": {
+            "_icon": false,
+            "PzzaTokn": "data/sfx/PzzaTokn.wav"
+        }
+    },
+    "1": {
+        "_icon": false,
+        "Level01": "data/sfx/Level01.wav",
+        "ElecDril": "data/sfx/ElecDril.wav",
+        "ElecSaw": "data/sfx/ElecSaw.wav"
+    },
+    "2": {
+        "_icon": false,
+        "Level02": "data/sfx/Level02.wav",
+        "SoldrHuh": "data/sfx/SoldrHuh.wav",
+        "SoldrYes": "data/sfx/SoldrYes.wav",
+        "Inflate": "data/sfx/Inflate.wav",
+        "Mower": "data/sfx/Mower.wav"
+    },
+    "3": {
+        "_icon": false,
+        "Level03": "data/sfx/Level03.wav"
+    },
+    "4": {
+        "_icon": false,
+        "Level04": "data/sfx/Level04.wav",
+        "PistonDn": "data/sfx/PistonDn.wav",
+        "PistonUp": "data/sfx/PistonUp.wav"
+    },
+    "5": {
+        "_icon": false,
+        "Level05": "data/sfx/Level05.wav",
+        "DuckQuak": "data/sfx/DuckQuak.wav",
+        "Ballon": "data/sfx/Ballon.wav"
+    },
+    "6": {
+        "_icon": false,
+        "Level06": "data/sfx/Level06.wav"
+    },
+    "7": {
+        "_icon": false,
+        "Level07": "data/sfx/Level07.wav",
+        "ChickSqk": "data/sfx/ChickSqk.wav",
+        "BaskBall": "data/sfx/BaskBall.wav",
+        "TennisBl": "data/sfx/TennisBl.wav"
+    },
+    "8": {
+        "_icon": false,
+        "Level08": "data/sfx/Level08.wav",
+        "USALI01": "data/sfx/USALI01.wav",
+        "USALI02": "data/sfx/USALI02.wav",
+        "Vidgame1": "data/sfx/Vidgame1.wav",
+        "Vidgame2": "data/sfx/Vidgame2.wav",
+        "Vidgame3": "data/sfx/Vidgame3.wav"
+    },
+    "9": {
+        "_icon": false,
+        "Level09": "data/sfx/Level09.wav"
+    },
+    "10": {
+        "_icon": false,
+        "Level10": "data/sfx/Level10.wav",
+        "MouseSqk": "data/sfx/MouseSqk.wav",
+        "LiftLoop": "data/sfx/LiftLoop.wav",
+        "LIFTSTOP": "data/sfx/LIFTSTOP.wav"
+    },
+    "11": {
+        "_icon": false,
+        "Level11": "data/sfx/Level11.wav",
+        "RabChomp": "data/sfx/RabChomp.wav",
+        "Cannon": "data/sfx/Cannon.wav",
+        "ToyTrain": "data/sfx/ToyTrain.wav",
+        "BathWatr": "data/sfx/BathWatr.wav"
+    },
+    "12": {
+        "_icon": false,
+        "Level12": "data/sfx/Level12.wav"
+    },
+    "13": {
+        "_icon": false,
+        "Level13": "data/sfx/Level13.wav",
+        "PickAxe": "data/sfx/PickAxe.wav"
+    },
+    "14": {
+        "_icon": false,
+        "Level14": "data/sfx/Level14.wav",
+        "Helicopt": "data/sfx/Helicopt.wav"
+    },
+    "15": {
+        "_icon": false,
+        "Level15": "data/sfx/Level15.wav"
+    }
+}

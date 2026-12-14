@@ -1,0 +1,30 @@
+{
+    "french": {
+        "yes": {
+            "offset_start": "000f8cb0",
+            "offset_end": "000f8cb2",
+            "ansi_content": "oui",
+            "binary_content": "4F 55 49"
+        },
+        "no": {
+            "offset_start": "000f8cbc",
+            "offset_end": "000f8cbe",
+            "ansi_content": "non",
+            "binary_content": "4E 4F 4E"
+        }
+    },
+    "english_us": {
+        "yes": {
+            "offset_start": "000f5cb0",
+            "offset_end": "000f5cb2",
+            "ansi_content": "yes",
+            "binary_content": "59 45 53"
+        },
+        "no": {
+            "offset_start": "000f5cbc",
+            "offset_end": "000f5cbd",
+            "ansi_content": "no",
+            "binary_content": "4E 4F"
+        }
+    }
+}
