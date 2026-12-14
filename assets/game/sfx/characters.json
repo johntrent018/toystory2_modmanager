@@ -2,6 +2,7 @@
     "_icon": false,
     "buzz": {
         "_icon": "assets/icons/characters/buzz2.ico",
+		"BuzstpL": "data/sfx/BuzstpL.wav",
         "buzjmp1": "data/sfx/buzjmp1.wav",
         "buzfall1": "data/sfx/buzfall1.wav",
         "Splat": "data/sfx/Splat.wav",
@@ -30,6 +31,8 @@
         "buzdie1": "data/sfx/buzdie1.wav",
         "Bootlnch": "data/sfx/Bootlnch.wav",
         "bootloop": "data/sfx/bootloop.wav",
+		"BuzPole": "data/sfx/BuzPole.wav",
+        "CosShld": "data/sfx/CosShld.wav",
         "DiscFire": "data/sfx/DiscFire.wav",
         "GrapHook": "data/sfx/GrapHook.wav",
         "GrapLoop": "data/sfx/GrapLoop.wav",
@@ -45,6 +48,21 @@
                 "ru_RU": "fd856be25a5abf0942fa6e1923bde79a"
             }
         },
+        "Usbuz25": "data/sfx/Usbuz25.wav",
+        "Usbuz43": "data/sfx/Usbuz43.wav",
+        "Usbuz47": "data/sfx/Usbuz47.wav",
+        "Usbuz49": "data/sfx/Usbuz49.wav",
+        "Usbuz50": "data/sfx/Usbuz50.wav",
+        "Usbuz51": "data/sfx/Usbuz51.wav",
+        "Usbuz55": "data/sfx/Usbuz55.wav",
+        "Usbuz57": "data/sfx/Usbuz57.wav",
+        "Usbuz64": "data/sfx/Usbuz64.wav",
+        "Usbuz66": "data/sfx/Usbuz66.wav",
+        "Usbuz79": "data/sfx/Usbuz79.wav",
+        "Usbuz80": "data/sfx/Usbuz80.wav",
+        "Usbuz81": "data/sfx/Usbuz81.wav",
+        "Usbuz87": "data/sfx/Usbuz87.wav",
+        "Usbuzz01": "data/sfx/Usbuzz01.wav"
     },
     "rex": {
         "_icon": "assets/icons/characters/rex.webp",
