@@ -17,7 +17,7 @@ class HelpTab(ttk.Frame):
     help.info_1..3 et help.q1..3 / help.a1..3. Pour en ajouter, augmenter INFO_ITEM_COUNT et/ou FAQ_ITEM_COUNT.
     """
 
-    INFO_ITEM_COUNT = 5
+    INFO_ITEM_COUNT = 3
     FAQ_ITEM_COUNT = 5
 
     def __init__(self, parent: tk.Misc, lang: LanguageManager) -> None:
