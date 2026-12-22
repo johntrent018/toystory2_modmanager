@@ -105,6 +105,12 @@ class ModActivator:
             if other.mod_id != exclude_id and other.mod_id in active_ids and wanted & set(other.resource_ids)
         ]
 
+    def exe_language(self) -> str | None:
+        """Langue de l'exécutable du jeu (« fr_FR »…), ou None si elle n'est pas reconnue.
+        Language of the game's executable (e.g. "fr_FR"), or None if not recognised.
+        """
+        return self._game_path_manager.exe_language
+
     def original_file(self, resource: Resource) -> Path | None:
         """Fichier ORIGINAL d'une ressource : la sauvegarde de mods/_vanilla si elle existe, sinon le fichier du jeu.
         None si aucun des deux n'est disponible. Sert à écouter le son d'origine avant de le remplacer.

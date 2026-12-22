@@ -5,7 +5,13 @@
         "dialog_title": "Choose the game installation folder",
         "status_valid": "✔ Valid folder: mods can be enabled and disabled.",
         "status_invalid": "✘ No valid folder set: mods cannot be enabled or disabled.",
-        "invalid_selection": "This folder does not contain a “data” subfolder. Choose the game installation folder (the one that contains “data”)."
+        "invalid_selection": "This folder does not contain a “data” subfolder. Choose the game installation folder (the one that contains “data”).",
+        "exe_recognized": "Game executable recognised as the {version} version",
+        "exe_versions": {
+            "cz_CZ": "Czech", "po_PO": "Polish", "ru_RU": "Russian", "en_US": "USA", "en_GB": "UK",
+            "fr_FR": "French", "de_DE": "German", "se_SV": "Swedish", "no_NO": "Norwegian", "es_ES": "Spanish",
+            "nl_NL": "Dutch", "da_DK": "Danish", "it_IT": "Italian", "fi_FI": "Finnish"
+        }
     },
     "language": {
         "title": "Preferred language",

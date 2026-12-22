@@ -451,7 +451,7 @@
             "15": "data/gfx/level5c.ngn"
         }
     },
-    "dialogues": {
+    "texts": {
         "strings_separator_binary_value": "00",
         "special_characters_binary_value": {
             "¡": "a1",

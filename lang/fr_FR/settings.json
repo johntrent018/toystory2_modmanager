@@ -5,7 +5,13 @@
         "dialog_title": "Choisir le dossier d'installation du jeu",
         "status_valid": "✔ Dossier valide : les mods peuvent être activés et désactivés.",
         "status_invalid": "✘ Aucun dossier valide renseigné : les mods ne peuvent pas être activés ni désactivés.",
-        "invalid_selection": "Ce dossier ne contient pas de sous-dossier « data ». Choisissez le dossier d'installation du jeu (celui qui contient « data »)."
+        "invalid_selection": "Ce dossier ne contient pas de sous-dossier « data ». Choisissez le dossier d'installation du jeu (celui qui contient « data »).",
+		"exe_recognized": "Exécutable du jeu reconnu en version {version}",
+		"exe_versions": {
+			"cz_CZ": "tchèque", "po_PO": "polonaise", "ru_RU": "russe", "en_US": "états-unienne", "en_GB": "britannique",
+			"fr_FR": "française", "de_DE": "allemande", "se_SV": "suédoise", "no_NO": "norvégienne", "es_ES": "espagnole",
+			"nl_NL": "néerlandaise", "da_DK": "danoise", "it_IT": "italienne", "fi_FI": "finlandaise"
+		}
     },
     "language": {
         "title": "Langue préférée",

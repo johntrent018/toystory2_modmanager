@@ -7,8 +7,7 @@ from app.language_manager import LanguageManager
 from app.models.resource_table import ResourceId
 
 # Ordre d'affichage des catégories (aussi celui des sous-onglets de « Ressources modifiées »).
-CATEGORY_ORDER = ["levels", "bgm", "sfx", "screens", "cutscenes", "dialogues"]
-
+CATEGORY_ORDER = ["levels", "bgm", "sfx", "screens", "cutscenes", "texts"]
 
 def resource_label(lang: LanguageManager, resource_id: ResourceId) -> str:
     """Nom lisible d'une ressource : "4. Le chantier", "Chargement"…

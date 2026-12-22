@@ -8,10 +8,10 @@ from tkinter import filedialog, messagebox, ttk
 from app.controllers.settings_controller import SettingsController
 from app.event_bus import EventBus, Events
 from app.language_manager import LanguageManager
+from app.views.exe_info import flag_image, recognized_text
 
 GREEN = "#2e7d32"
 RED = "#c62828"
-
 
 class SettingsTab(ttk.Frame):
     """Choix du dossier d'installation du jeu. / Game installation folder selection.
@@ -42,6 +42,11 @@ class SettingsTab(ttk.Frame):
         ttk.Button(game, text=t("common.browse"), command=self._on_browse).grid(row=1, column=1)
         self._status = ttk.Label(game)
         self._status.grid(row=2, column=0, columnspan=2, sticky="w", pady=(8, 0))
+        # Édition (langue) de toy2.exe : drapeau + phrase, affichés seulement si elle est reconnue.
+        self._exe_flag: object = None  # référence à l'image du drapeau (sinon Tkinter la perd)
+        self._exe_label = ttk.Label(game, compound="left")
+        self._exe_label.grid(row=3, column=0, columnspan=2, sticky="w", pady=(4, 0))
+        self._exe_label.grid_remove()
 
         # --- Langue préférée
         language = ttk.LabelFrame(self, text=t("settings.language.title"), padding=12)
@@ -79,9 +84,21 @@ class SettingsTab(ttk.Frame):
         self._refresh()
 
     def _refresh(self) -> None:
-        """Affiche le chemin et son état (valide ou non). / Show the path and its status."""
+        """Affiche le chemin, son état (valide ou non) et l'édition reconnue de l'exécutable.
+        Show the path, its status and the recognised edition of the executable.
+        """
         self._path_var.set(self._controller.game_path_text())
-        if self._controller.is_game_path_valid():
+        valid = self._controller.is_game_path_valid()
+        if valid:
             self._status.configure(text=self._lang.t("settings.game_path.status_valid"), foreground=GREEN)
         else:
             self._status.configure(text=self._lang.t("settings.game_path.status_invalid"), foreground=RED)
+        code = self._controller.game_exe_language() if valid else None
+        if code is None:
+            self._exe_flag = None
+            self._exe_label.grid_remove()       # édition non reconnue : rien à afficher ici
+        else:
+            self._exe_flag = flag_image(code)   # None si le drapeau est introuvable : on affiche alors le texte seul
+            text = recognized_text(self._lang, code)
+            self._exe_label.configure(text=" " + text if self._exe_flag else text, image=self._exe_flag or "")
+            self._exe_label.grid()

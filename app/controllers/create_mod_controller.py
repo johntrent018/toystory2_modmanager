@@ -207,6 +207,12 @@ class CreateModController:
         """Le fichier choisi pour cette ressource, ou None."""
         return self._resources.get(resource_id)
 
+    def game_exe_language(self) -> str | None:
+        """Langue de l'exécutable du jeu (« fr_FR »…), ou None si elle n'est pas reconnue : sans elle, on ne
+        peut pas proposer de modifier les textes du jeu. / Language of the game's executable, or None.
+        """
+        return self._activator.exe_language()
+
     def original_audio(self, resource: Resource) -> Path | None:
         """Le fichier audio ORIGINAL du jeu pour cette ressource (sauvegarde _vanilla, sinon fichier du jeu).
         None si le jeu n'est pas configuré ou si le fichier est absent. L'appelant ne lit que ce dont il a besoin.

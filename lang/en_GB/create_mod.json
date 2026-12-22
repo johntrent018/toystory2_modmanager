@@ -41,5 +41,6 @@
     "remove_item": "Remove this item",
     "dialog_file": "Choose the modified file",
     "dialog_change_file": "Choose another file",
-    "files_of_type": "{type} files"
+    "files_of_type": "{type} files",
+    "texts_unrecognized": "The language of the game's executable could not be recognised. You will therefore not be able to include text changes in your mod."
 }

@@ -20,6 +20,10 @@ class SettingsController:
         """Le chemin enregistré est-il valide ? / Is the stored path valid?"""
         return self._game_path_manager.is_valid()
 
+    def game_exe_language(self) -> str | None:
+        """Langue de toy2.exe (« fr_FR »…), ou None si elle n'est pas reconnue. / Language of toy2.exe, or None."""
+        return self._game_path_manager.exe_language
+
     def set_game_path(self, folder: str) -> str | None:
         """Enregistre le dossier du jeu. / Store the game folder.
 

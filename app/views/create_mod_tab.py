@@ -17,7 +17,7 @@ from app.views.resource_labels import CATEGORY_ORDER, describe_resources
 from app.views.resource_panel import ResourcePanel
 from app.views.widgets import Avatar, SquareButton
 from app.views.audio_panel import AudioPanel
-
+from app.views.texts_panel import TextsPanel
 
 class CreateModTab(ttk.Frame):
     """Formulaire de création / modification d'un mod. / Mod creation / edition form.
@@ -33,12 +33,14 @@ class CreateModTab(ttk.Frame):
         self._controller = controller
         self._lang = lang
         self._panels: list[ResourcePanel] = []  # un panneau par catégorie de ressources gérée
+        self._texts_panel: TextsPanel | None = None  # sous-onglet « Textes » (dépend de l'exécutable du jeu)
         self._language_codes: list[str] = []  # codes de langue, dans l'ordre de la liste déroulante
         self._thumb_cache: dict[tuple, object] = {}  # miniatures déjà décodées (le décodage d'une grande image est lent)
         self._bold_font = tkfont.nametofont("TkDefaultFont").copy()
         self._bold_font.configure(weight="bold")
         self._build_ui()
         bus.subscribe(Events.EDIT_STATE_CHANGED, self._on_edit_state_changed, owner=self)
+        bus.subscribe(Events.GAME_PATH_CHANGED, self._on_game_path_changed, owner=self)
         self._refresh_all()
 
     # ------------------------------------------------------------ construction
@@ -97,12 +99,15 @@ class CreateModTab(ttk.Frame):
         resources.rowconfigure(0, weight=1)
         notebook = ttk.Notebook(resources)
         notebook.grid(row=0, column=0, sticky="nsew")
-        for category in CATEGORY_ORDER:  # Niveaux, Musiques, Effets sonores, Écrans, Cinématiques, Dialogues
+        for category in CATEGORY_ORDER:  # Niveaux, Musiques, Effets sonores, Écrans, Cinématiques, Textes
             if category in self.SUPPORTED_CATEGORIES:
                 panel_class = AudioPanel if category in ("sfx", "bgm") else ResourcePanel  # tableau à lecteurs pour les sons
                 panel = panel_class(notebook, self._controller, self._lang, category)
                 self._panels.append(panel)
                 notebook.add(panel, text=t(f"resource_types.{category}"))
+            elif category == "texts":  # textes du jeu : proposés selon l'édition (langue) de toy2.exe
+                self._texts_panel = TextsPanel(notebook, self._controller, self._lang)
+                notebook.add(self._texts_panel, text=t(f"resource_types.{category}"))
             else:  # prévu pour une prochaine version
                 placeholder = ttk.Frame(notebook, padding=12)
                 ttk.Label(placeholder, text=t("create_mod.coming_soon"), foreground="#777777").pack(anchor="w")
@@ -188,6 +193,14 @@ class CreateModTab(ttk.Frame):
         if select is None:
             select = self._image_strip.selected  # garde la sélection actuelle
         self._image_strip.set_items(items, select)
+
+    def _on_game_path_changed(self, **_: object) -> None:
+        """Le dossier du jeu a changé : son contenu (sons d'origine) et l'édition de toy2.exe aussi, peut-être."""
+        for panel in self._panels:
+            if isinstance(panel, AudioPanel):
+                panel.reload_originals()        # les sons d'origine viennent du dossier du jeu : on les relit
+        if self._texts_panel is not None:
+            self._texts_panel.refresh()
 
     def _on_edit_state_changed(self, mod: Mod | None = None, **_: object) -> None:
         """Le contrôleur entre/sort du mode modification : on (pré)remplit ou on vide le formulaire."""

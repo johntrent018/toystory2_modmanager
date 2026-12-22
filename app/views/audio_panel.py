@@ -481,6 +481,17 @@ class AudioPanel(ttk.Frame):
         self._prefetch([r for r in self._rows.values()
                         if not r.original.loaded or (r.source is not None and not r.modified.loaded)])
 
+    def reload_originals(self) -> None:
+        """Le dossier du jeu a changé (peut-être une autre édition, donc d'autres sons) : on relit les sons d'origine.
+        The game folder changed (maybe another edition, so other sounds): reread the original sounds.
+        """
+        if not self._built:
+            return                              # rien n'a encore été lu : les lignes créées plus tard liront le bon dossier
+        self._stop_current()
+        for item in self._rows.values():
+            item.original.loaded = False
+        self._prefetch(list(self._rows.values()))
+
     def _paint_source(self, item: _Row) -> None:
         """Affiche (ou cache) le lecteur du fichier de remplacement, son nom et le bon texte du bouton."""
         t = self._lang.t

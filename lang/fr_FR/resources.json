@@ -5,7 +5,7 @@
         "sfx": "Effets sonores",
         "screens": "Écrans",
         "cutscenes": "Cinématiques",
-        "dialogues": "Dialogues"
+        "texts": "Textes"
     },
     "resource_item": {
         "levels": "Niveau",
