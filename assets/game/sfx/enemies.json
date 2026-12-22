@@ -19,7 +19,8 @@
     },
     "flying_chicken": {
         "_icon": "assets/icons/enemies/flying_chicken.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+        "Lasrbeam": "data/sfx/Lasrbeam.wav",
+        "Lasrburn": "data/sfx/Lasrburn.wav"
     },
     "planebox": {
         "_icon": "assets/icons/enemies/planebox.webp",
@@ -34,7 +35,7 @@
     },
     "snake": {
         "_icon": "assets/icons/enemies/snake.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+        "SnakeHis": "data/sfx/SnakeHis.wav"
     },
     "vulture": {
         "_icon": "assets/icons/enemies/vulture.webp",
@@ -100,7 +101,8 @@
     },
     "outlaw": {
         "_icon": "assets/icons/enemies/gunslinger.webp",
-        "buzjmp1": "data/sfx/buzjmp1.wav"
+        "GunFire4": "data/sfx/GunFire4.wav",
+        "GunFire5": "data/sfx/GunFire5.wav"
     },
     "emperor_zurg": {
         "_icon": "assets/icons/enemies/emperor_zurg.webp",

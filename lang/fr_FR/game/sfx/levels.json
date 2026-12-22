@@ -14,11 +14,13 @@
             "PzzaTokn": "Jeton Pizza Planet qui apparaît",
             "ClokTick": "Tic-tac rapide du chronomètre de la course",
             "Elecbuzz": "Courant électrique qui circule",
+            "PlankDrp": "Planche de bois qui tombe",
             "GenBeep6": "Tic des jetons Pizza Planet qui apparaissent dans l'écran de bilan de fin du niveau"
         }
     },
     "1": {
         "Level01": "Bruitages sur l'écran de choix du niveau",
+        "SheepBaa": "Bêlement des moutons",
         "ElecDril": "Perceuses dans le garage",
         "ElecSaw": "Scies dans le garage"
     },
@@ -52,7 +54,8 @@
         "ChickSqk": "Bébé Poussin",
         "BBronco": "Bruit de traction de la botte de paille motorisée",
         "BaskBall": "Ballon de basket qui rebondit",
-        "TennisBl": "Balle de tennis tirée"
+        "TennisBl": "Balle de tennis tirée",
+        "SkBoard": "Skateboard qui roule"
     },
     "8": {
         "Level08": "Bruitages sur l'écran de choix du niveau",
@@ -87,7 +90,9 @@
     },
     "14": {
         "Level14": "Bruitages sur l'écran de choix du niveau",
-        "Helicopt": "Bruit de l'hélicoptère"
+        "Proplane": "Bruit de l'avion qui tourne en rond",
+        "Helicopt": "Bruit de l'hélicoptère",
+        "Thunder": "Bruit de la foudre"
     },
     "15": {
         "Level15": "Bruitages sur l'écran de choix du niveau"

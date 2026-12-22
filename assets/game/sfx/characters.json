@@ -11,6 +11,10 @@
             "_icon": "assets/icons/others/push.ico",
             "_path": "data/sfx/buzpush1.wav"
         },
+        "DragHevy": {
+            "_icon": "assets/icons/others/push.ico",
+            "_path": "data/sfx/DragHevy.wav"
+        },
         "BuzClimb": "data/sfx/BuzClimb.wav",
         "Buzshake": "data/sfx/Buzshake.wav",
         "Buzskid": "data/sfx/Buzskid.wav",
@@ -23,8 +27,12 @@
             "_icon": "assets/icons/others/stomp.ico",
             "_path": "data/sfx/BuzStomp.wav"
         },
-        "SprngJmp": "data/sfx/SprngJmp.wav",
+        "SprngJmp": {
+            "_icon": "assets/icons/others/stomp.ico",
+            "_path": "data/sfx/SprngJmp.wav"
+        },
         "BuzLaser": "data/sfx/BuzLaser.wav",
+        "LasrRic1": "data/sfx/LasrRic1.wav",
         "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
         "BuzYLasr": "data/sfx/BuzYLasr.wav",
         "buzjmp3": "data/sfx/buzjmp3.wav",

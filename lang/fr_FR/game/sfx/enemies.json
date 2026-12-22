@@ -19,7 +19,8 @@
     },
     "flying_chicken": {
         "_name": "Poulet volant",
-        "buzjmp1": "À remplir"
+        "Lasrbeam": "Laser vert lent",
+        "Lasrburn": "Laser qui brûle la surface sur son passage"
     },
     "planebox": {
         "_name": "Boîte à avions",
@@ -34,7 +35,7 @@
     },
     "snake": {
         "_name": "Serpent à sonnette",
-        "buzjmp1": "À remplir"
+        "SnakeHis": "Sifflement du serpent à sonnette"
     },
     "vulture": {
         "_name": "Vautour",
@@ -100,7 +101,8 @@
     },
     "outlaw": {
         "_name": "Hors-la-loi",
-        "buzjmp1": "À remplir"
+        "GunFire4": "Tir du hors-la-loi",
+        "GunFire5": "Tir du hors-la-loi (2)"
     },
     "emperor_zurg": {
         "_name": "Le maléfique empereur Zurg",
