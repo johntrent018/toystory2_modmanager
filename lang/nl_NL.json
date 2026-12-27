@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Niveaus",
-        "bgm": "Muziek",
+        "musics": "Muziek",
         "sfx": "Geluidseffecten",
         "screens": "Schermen",
         "cutscenes": "Cinematics",
         "dialogues": "Dialogen"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Niveaus",
             "others": "Andere muziek"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Niveau",
         "screens": "Scherm",
-        "bgm": "Muziek",
+        "musics": "Muziek",
         "cutscenes": "Cinematic"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Laden"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Credits",
             "level_complete": "Niveau voltooid",

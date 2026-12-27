@@ -1,0 +1,10 @@
+{
+  "misc": {
+    "intro_choose_resolution": "تشغيل اللعبة - اختيار الدقة",
+    "bonus_movie_awarded": "تم فتح الفيلم الإضافي",
+    "boss_defeated": "تم هزيمة الزعيم",
+    "congrats_50tokens": "تم الحصول على 50 رمزًا",
+    "game_won": "تم إنهاء اللعبة",
+    "loading": "جاري التحميل"
+  }
+}

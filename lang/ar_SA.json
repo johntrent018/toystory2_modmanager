@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "المستويات",
-        "bgm": "الموسيقى",
+        "musics": "الموسيقى",
         "sfx": "المؤثرات الصوتية",
         "screens": "الشاشات",
         "cutscenes": "المشاهد السينمائية",
         "dialogues": "الحوارات"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "المستويات",
             "others": "موسيقى أخرى"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "المستوى",
         "screens": "الشاشة",
-        "bgm": "الموسيقى",
+        "musics": "الموسيقى",
         "cutscenes": "المشهد السينمائي"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "جاري التحميل"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "قائمة المطورين",
             "level_complete": "اكتمل المستوى",

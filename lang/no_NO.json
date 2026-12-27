@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Nivåer",
-        "bgm": "Musikk",
+        "musics": "Musikk",
         "sfx": "Lydeffekter",
         "screens": "Skjermer",
         "cutscenes": "Cutscenes",
         "dialogues": "Dialoger"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Nivåer",
             "others": "Annen musikk"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Nivå",
         "screens": "Skjerm",
-        "bgm": "Musikk",
+        "musics": "Musikk",
         "cutscenes": "Cutscene"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Laster"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Rulletekster",
             "level_complete": "Nivå fullført",

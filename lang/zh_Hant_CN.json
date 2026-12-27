@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "關卡",
-        "bgm": "背景音樂",
+        "musics": "背景音樂",
         "sfx": "音效",
         "screens": "畫面",
         "cutscenes": "過場動畫",
         "dialogues": "對話"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "關卡",
             "others": "其他背景音樂"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "關卡",
         "screens": "畫面",
-        "bgm": "背景音樂",
+        "musics": "背景音樂",
         "cutscenes": "過場動畫"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "加載中"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "製作人員名單",
             "level_complete": "關卡完成",

@@ -214,14 +214,14 @@
   },
   "resource_types": {
     "levels": "Niveauer",
-    "bgm": "Musik",
+    "musics": "Musik",
     "sfx": "Lydeffekter",
     "screens": "Skærme",
     "cutscenes": "Cutscenes",
     "dialogues": "Dialoger"
   },
   "resource_groups": {
-    "bgm": {
+    "musics": {
       "levels": "Niveauer",
       "others": "Anden musik"
     },
@@ -237,7 +237,7 @@
   "resource_item": {
     "levels": "Niveau",
     "screens": "Skærm",
-    "bgm": "Musik",
+    "musics": "Musik",
     "cutscenes": "Cutscene"
   },
   "screens": {
@@ -250,7 +250,7 @@
       "loading": "Indlæser"
     }
   },
-  "bgm": {
+  "musics": {
     "others": {
       "credits": "Rulletekster",
       "level_complete": "Niveau gennemført",

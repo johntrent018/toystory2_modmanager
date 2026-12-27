@@ -214,16 +214,16 @@
     },
     "resource_types": {
         "levels": "ステージ",
-        "bgm": "BGM",
+        "musics": "musics",
         "sfx": "効果音",
         "screens": "画面",
         "cutscenes": "ムービー",
         "dialogues": "台詞"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "ステージ",
-            "others": "その他のBGM"
+            "others": "その他のmusics"
         },
         "cutscenes": {
             "intro": "導入",
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "ステージ",
         "screens": "画面",
-        "bgm": "BGM",
+        "musics": "musics",
         "cutscenes": "ムービー"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "読み込み中"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "スタッフロール",
             "level_complete": "ステージクリア",

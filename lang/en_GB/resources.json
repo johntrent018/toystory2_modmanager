@@ -1,7 +1,7 @@
 {
     "resource_types": {
         "levels": "Levels",
-        "bgm": "Music",
+        "musics": "musics",
         "sfx": "Sound effects",
         "screens": "Screens",
         "cutscenes": "Cutscenes",
@@ -10,13 +10,13 @@
     "resource_item": {
         "levels": "Level",
         "screens": "Screen",
-        "bgm": "Music track",
+        "musics": "musics track",
         "cutscenes": "Cutscene"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Levels",
-            "others": "Other music"
+            "others": "Other musics"
         },
         "cutscenes": {
             "intro": "Intro",

@@ -17,7 +17,7 @@
         "col_description": "Descripción",
         "col_original": "Recurso original",
         "col_modified": "Recurso modificado",
-        "hint_bgm": "Escuche una pista de música con el reproductor y luego reemplácela por un archivo .wav de 5 minutos como máximo.",
+        "hint_musics": "Escuche una pista de música con el reproductor y luego reemplácela por un archivo .wav de 5 minutos como máximo.",
         "expand_all": "Expandir todo",
         "collapse_all": "Contraer todo"
     }

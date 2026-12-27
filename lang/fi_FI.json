@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Tasot",
-        "bgm": "Musiikit",
+        "musics": "Musiikit",
         "sfx": "Äänitehosteet",
         "screens": "Ruudut",
         "cutscenes": "Välivideot",
         "dialogues": "Vuoropuhelut"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Tasot",
             "others": "Muut musiikit"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Taso",
         "screens": "Ruutu",
-        "bgm": "Musiikki",
+        "musics": "Musiikki",
         "cutscenes": "Välivideo"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Lataus"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Tekijätiedot",
             "level_complete": "Taso suoritettu",

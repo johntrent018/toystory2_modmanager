@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Nivåer",
-        "bgm": "Musik",
+        "musics": "Musik",
         "sfx": "Ljudeffekter",
         "screens": "Skärmar",
         "cutscenes": "Cutscenes",
         "dialogues": "Dialoger"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Nivåer",
             "others": "Annan musik"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Nivå",
         "screens": "Skärm",
-        "bgm": "Musik",
+        "musics": "Musik",
         "cutscenes": "Cutscene"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Laddar"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Eftertexter",
             "level_complete": "Nivå avklarad",

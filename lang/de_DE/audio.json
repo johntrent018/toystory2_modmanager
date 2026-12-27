@@ -17,7 +17,7 @@
         "col_description": "Beschreibung",
         "col_original": "Originalressource",
         "col_modified": "Modifizierte Ressource",
-        "hint_bgm": "Hören Sie sich einen Titel mit dem Player an und ersetzen Sie ihn dann durch eine .wav-Datei von maximal 5 Minuten Länge.",
+        "hint_musics": "Hören Sie sich einen Titel mit dem Player an und ersetzen Sie ihn dann durch eine .wav-Datei von maximal 5 Minuten Länge.",
         "expand_all": "Alle aufklappen",
         "collapse_all": "Alle einklappen"
     }

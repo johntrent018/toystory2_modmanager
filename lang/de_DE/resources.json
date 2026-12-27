@@ -1,7 +1,7 @@
 {
     "resource_types": {
         "levels": "Level",
-        "bgm": "Musik",
+        "musics": "Musik",
         "sfx": "Soundeffekte",
         "screens": "Bildschirme",
         "cutscenes": "Zwischensequenzen",
@@ -10,11 +10,11 @@
     "resource_item": {
         "levels": "Level",
         "screens": "Bildschirm",
-        "bgm": "Musikstück",
+        "musics": "Musikstück",
         "cutscenes": "Zwischensequenz"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Level",
             "others": "Andere Musik"
         },

@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Уровни",
-        "bgm": "Музыка",
+        "musics": "Музыка",
         "sfx": "Звуковые эффекты",
         "screens": "Экраны",
         "cutscenes": "Кат-сцены",
         "dialogues": "Диалоги"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Уровни",
             "others": "Другая музыка"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Уровень",
         "screens": "Экран",
-        "bgm": "Музыка",
+        "musics": "Музыка",
         "cutscenes": "Кат-сцена"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Загрузка"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Титры",
             "level_complete": "Уровень завершен",

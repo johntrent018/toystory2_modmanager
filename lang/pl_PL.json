@@ -214,14 +214,14 @@
   },
   "resource_types": {
     "levels": "Poziomy",
-    "bgm": "Muzyka",
+    "musics": "Muzyka",
     "sfx": "Efekty dźwiękowe",
     "screens": "Ekrany",
     "cutscenes": "Przerywniki filmowe",
     "dialogues": "Dialogi"
   },
   "resource_groups": {
-    "bgm": {
+    "musics": {
       "levels": "Poziomy",
       "others": "Inna muzyka"
     },
@@ -237,7 +237,7 @@
   "resource_item": {
     "levels": "Poziom",
     "screens": "Ekran",
-    "bgm": "Muzyka",
+    "musics": "Muzyka",
     "cutscenes": "Przerywnik filmowy"
   },
   "screens": {
@@ -250,7 +250,7 @@
       "loading": "Ładowanie"
     }
   },
-  "bgm": {
+  "musics": {
     "others": {
       "credits": "Napisy końcowe",
       "level_complete": "Poziom ukończony",

@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Livelli",
-        "bgm": "Musiche",
+        "musics": "Musiche",
         "sfx": "Effetti sonori",
         "screens": "Schermate",
         "cutscenes": "Filmati",
         "dialogues": "Dialoghi"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Livelli",
             "others": "Altre musiche"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Livello",
         "screens": "Schermata",
-        "bgm": "Musica",
+        "musics": "Musica",
         "cutscenes": "Filmato"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Caricamento"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Crediti",
             "level_complete": "Livello completato",

@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "شعار Activision",
+    "logo_disney_interactive": "شعار Disney Interactive",
+    "travellers_tales": "شعار Travellers Tales",
+    "pixar_aliens_ts2": "العرض الدعائي الأول (بيكسر، الفضائيون، قصة لعبة 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "المستوى 1 - آل يسرق وودي",
+    "toy_gang_leaves_house": "المستوى 2 - عصابة الألعاب تغادر المنزل",
+    "rex_playing_game": "المستوى 3 (إضافي) - ريكس يلعب لعبة",
+    "toy_gang_across_street_night": "المستوى 4 - عصابة الألعاب تعبر الشارع ليلاً",
+    "woody_meets_jesse": "المستوى 5 - وودي يلتقي بجيسي",
+    "road_accident": "المستوى 6 (إضافي) - حادث مرور",
+    "toy_gang_enters_atb": "المستوى 7 - عصابة الألعاب تدخل حظيرة ألعاب آل",
+    "buzz_meets_buzz": "المستوى 8 - باز يواجه باز الآخر",
+    "buzz_leaves_atb_zurg": "المستوى 9 (إضافي) - باز يغادر حظيرة الألعاب (زرغ)",
+    "toy_gang_climb_elevator": "المستوى 10 - عصابة الألعاب تصعد في المصعد",
+    "woody_playing_with_jesse": "المستوى 11 - وودي يلعب مع جيسي",
+    "zurg_confronts_buzz": "المستوى 12 - زرغ يواجه باز",
+    "buzz_drives_car": "المستوى 12 (إضافي) - باز يقود السيارة",
+    "toy_gang_enters_airport": "المستوى 13 - عصابة الألعاب تدخل المطار",
+    "saving_jesse": "المستوى 14 - إنقاذ جيسي",
+    "stinky_pete_defeated": "المستوى 15 (إضافي 1) - هزيمة المنقب البغيض",
+    "jumping_off_plane": "المستوى 15 (إضافي 2) - القفز من الطائرة",
+    "happy_ending": "المشهد السينمائي للنهاية"
+  }
+}

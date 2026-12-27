@@ -1,7 +1,7 @@
 {
     "resource_types": {
         "levels": "Niveaux",
-        "bgm": "Musiques",
+        "musics": "Musiques",
         "sfx": "Effets sonores",
         "screens": "Écrans",
         "cutscenes": "Cinématiques",
@@ -10,11 +10,11 @@
     "resource_item": {
         "levels": "Niveau",
         "screens": "Écran",
-        "bgm": "Musique",
+        "musics": "Musique",
         "cutscenes": "Cinématique"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Niveaux",
             "others": "Autres musiques"
         },

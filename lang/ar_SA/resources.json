@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "المستويات",
+    "musics": "الموسيقى",
+    "sfx": "المؤثرات الصوتية",
+    "screens": "الشاشات",
+    "cutscenes": "المشاهد السينمائية",
+    "dialogues": "الحوارات"
+  },
+  "resource_item": {
+    "levels": "المستوى",
+    "screens": "الشاشة",
+    "musics": "الموسيقى",
+    "cutscenes": "المشهد السينمائي"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "المستويات",
+      "others": "موسيقى أخرى"
+    },
+    "cutscenes": {
+      "intro": "المقدمة",
+      "movie_bits": "مقتطفات من الفيلم"
+    },
+    "screens": {
+      "misc": "شاشات متنوعة",
+      "levels_loading": "تحميل المستويات"
+    }
+  }
+}

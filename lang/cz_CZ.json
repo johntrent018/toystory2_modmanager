@@ -214,14 +214,14 @@
     },
     "resource_types": {
         "levels": "Úrovně",
-        "bgm": "Hudba",
+        "musics": "Hudba",
         "sfx": "Zvukové efekty",
         "screens": "Obrazovky",
         "cutscenes": "Filmové scény",
         "dialogues": "Dialogy"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "Úrovně",
             "others": "Ostatní hudba"
         },
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "Úroveň",
         "screens": "Obrazovka",
-        "bgm": "Hudba",
+        "musics": "Hudba",
         "cutscenes": "Filmová scéna"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "Načítání"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "Titulky",
             "level_complete": "Úroveň dokončena",

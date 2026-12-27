@@ -214,16 +214,16 @@
     },
     "resource_types": {
         "levels": "스테이지",
-        "bgm": "BGM",
+        "musics": "musics",
         "sfx": "효과음",
         "screens": "화면",
         "cutscenes": "시네마틱",
         "dialogues": "대사"
     },
     "resource_groups": {
-        "bgm": {
+        "musics": {
             "levels": "스테이지",
-            "others": "기타 BGM"
+            "others": "기타 musics"
         },
         "cutscenes": {
             "intro": "인트로",
@@ -237,7 +237,7 @@
     "resource_item": {
         "levels": "스테이지",
         "screens": "화면",
-        "bgm": "BGM",
+        "musics": "musics",
         "cutscenes": "시네마틱"
     },
     "screens": {
@@ -250,7 +250,7 @@
             "loading": "로딩 중"
         }
     },
-    "bgm": {
+    "musics": {
         "others": {
             "credits": "크레딧",
             "level_complete": "스테이지 클리어",

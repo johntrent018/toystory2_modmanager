@@ -217,7 +217,7 @@
 	},
 	"resource_types": {
 		"levels": "Levels",
-		"bgm": "Music",
+		"musics": "musics",
 		"sfx": "Sound effects",
 		"screens": "Screens",
 		"cutscenes": "Cutscenes",
@@ -226,13 +226,13 @@
 	"resource_item": {
 		"levels": "Level",
 		"screens": "Screen",
-		"bgm": "Music track",
+		"musics": "musics track",
 		"cutscenes": "Cutscene"
 	},
 	"resource_groups": {
-		"bgm": {
+		"musics": {
 			"levels": "Levels",
-			"others": "Other music"
+			"others": "Other musics"
 		},
 		"cutscenes": {
 			"intro": "Intro",
@@ -261,7 +261,7 @@
 		"col_description": "Description",
 		"col_original": "Original resource",
 		"col_modified": "Modified resource",
-		"hint_bgm": "Listen to a track with the player, then replace it with a .wav file of 5 minutes maximum.",
+		"hint_musics": "Listen to a track with the player, then replace it with a .wav file of 5 minutes maximum.",
 		"expand_all": "Expand all",
 		"collapse_all": "Collapse all"
 	},
@@ -276,7 +276,7 @@
 		},
 		"loading_levels_label": "{level}"
 	},
-	"bgm": {
+	"musics": {
 		"others": {
 			"credits": "Credits",
 			"level_complete": "Level complete",
