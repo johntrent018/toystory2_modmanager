@@ -79,7 +79,7 @@ class ResourcePanel(ttk.Frame):
                 widget.bind("<Double-Button-1>", lambda _e, r=resource: self._on_change(r))
 
         self._available = self._controller.available_resources(self._category)
-        # Titres de groupes seulement si le type a plusieurs sous-catégories (ex. bgm/levels + bgm/others).
+        # Titres de groupes seulement si le type a plusieurs sous-catégories (ex. musics/levels + musics/others).
         all_categories = list(dict.fromkeys(r.id.category for r in get_resources().in_group(self._category)))
         groups = []
         for category in all_categories:

@@ -1,6 +1,6 @@
 """Organisation des listes de sons (effets sonores, musiques), sans Tkinter. / Layout of the sound lists.
 
-Transforme l'arbre d'un type de ressource (`sfx`, `bgm`) de game_resources.json et les textes de la langue
+Transforme l'arbre d'un type de ressource (`sfx`, `musics`) de game_resources.json et les textes de la langue
 courante en une liste à plat d'entrées à afficher, dans l'ordre : début de groupe, sons, fin de groupe.
 
 Règle d'affichage (pour que la liste reste correcte quoi qu'on ajoute, modifie ou retire) :
@@ -56,7 +56,7 @@ def _sound_text_key(resource: Resource) -> str:
 
 def _sound_label(lang: LanguageManager, resource: Resource) -> str | None:
     """Libellé d'un son, ou None s'il n'en a pas. / Label of a sound, or None."""
-    if resource.category == ("bgm", "levels") and resource.key.isdigit():
+    if resource.category == ("musics", "levels") and resource.key.isdigit():
         return lang.level_label(int(resource.key))  # la musique d'un niveau porte le nom du niveau
     key = _sound_text_key(resource)
     return lang.t(key) if lang.has(key) else None
@@ -88,7 +88,7 @@ def _visit(lang: LanguageManager, group: ResourceGroup, depth: int) -> list[Audi
 
 
 def build_audio_entries(lang: LanguageManager, table: ResourceTable, top: str) -> list[AudioEntry]:
-    """La liste à plat des entrées à afficher pour un type (« sfx », « bgm »). / The flat list of entries."""
+    """La liste à plat des entrées à afficher pour un type (« sfx », « musics »). / The flat list of entries."""
     return _visit(lang, table.tree(top), 0)
 
 

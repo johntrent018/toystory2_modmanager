@@ -22,10 +22,13 @@ LANGUAGE_ALIASES = {"en_UK": "en_GB"}
 LANG_DIR = "lang"
 INFO_FILE = "info"  # le fichier qui décrit la langue (clé _meta.language_name) : sa présence « déclare » une langue
 
-# Une langue = un DOSSIER lang/<code>/ de petits fichiers JSON. Les CLÉS DES TEXTES ne changent pas
-# (« mod_list.enable » reste « mod_list.enable ») : seul leur rangement dans des fichiers change.
-#   fichier (sans .json) → clé de la racine dont il contient la valeur ;
-#   None                 → le fichier contient directement plusieurs clés de la racine.
+# Une langue = un DOSSIER lang/<code>/ de petits fichiers JSON (certains dans le sous-dossier game/). Les CLÉS DES TEXTES
+# ne changent pas (« mod_list.enable » reste « mod_list.enable ») : seul leur rangement dans des fichiers change.
+#   fichier (chemin relatif au dossier de la langue, sans .json) → chemin de clé dont il contient la VALEUR :
+#       "about" → "about"   « le fichier about.json contient la valeur de la clé about »
+#       "game/sfx/characters" → "sfx.characters"   « …la valeur de sfx.characters » (clé en deux morceaux)
+#   None → le fichier contient directement plusieurs clés de la racine.
+# Le fichier game/texts.json n'est pas encore utilisé : il est volontairement absent de ce tableau.
 # Pour ajouter un fichier de textes : l'inscrire ici (et, si c'est un fichier « à la racine », ses clés dans ROOT_KEYS).
 LANG_FILES: dict[str, str | None] = {
     "about": "about",
@@ -33,10 +36,13 @@ LANG_FILES: dict[str, str | None] = {
     "create_mod": "create_mod",
     "crop": "crop",
     "errors": "errors",
-    "game_cutscenes": "cutscenes",
-    "game_music": "bgm",
-    "game_screens": "screens",
-    "game_sfx": "sfx",
+    "game/cutscenes": "cutscenes",
+    "game/musics": "musics",
+    "game/screens": "screens",
+    "game/sfx/characters": "sfx.characters",
+    "game/sfx/enemies": "sfx.enemies",
+    "game/sfx/interface": "sfx.interface",
+    "game/sfx/levels": "sfx.levels",
     "help": "help",
     "image_viewer": "image_viewer",
     "info": None,
@@ -51,8 +57,9 @@ ROOT_KEYS: dict[str, str] = {
     "_meta": "info", "app_data": "info", "common": "info",
     "resource_types": "resources", "resource_item": "resources", "resource_groups": "resources",
 }
-ROOT_FILES = tuple(stem for stem, root_key in LANG_FILES.items() if root_key is None)
-FILE_OF_ROOT_KEY = {root_key: stem for stem, root_key in LANG_FILES.items() if root_key is not None}
+ROOT_FILES = tuple(stem for stem, key_path in LANG_FILES.items() if key_path is None)
+FILE_OF_KEY_PATH = {key_path: stem for stem, key_path in LANG_FILES.items() if key_path is not None}
+MAX_PREFIX_PARTS = max(len(key_path.split(".")) for key_path in FILE_OF_KEY_PATH)
 
 
 def normalize_language_code(code: str) -> str:
@@ -69,7 +76,7 @@ class LanguageTexts:
     """Les textes d'UNE langue, rangés dans les fichiers JSON d'un dossier. / One language's texts, in a folder of JSON files.
 
     Chaque fichier n'est lu qu'au PREMIER besoin, puis gardé en mémoire : l'onglet « Effets sonores »
-    (un fichier de 10 Ko) n'est lu que si on l'ouvre, et au démarrage on ne lit que le strict nécessaire.
+    (quatre petits fichiers) n'est lu que si on l'ouvre, et au démarrage on ne lit que le strict nécessaire.
     """
 
     def __init__(self, folder: Path | None) -> None:
@@ -94,30 +101,33 @@ class LanguageTexts:
             self._files[stem] = data
         return self._files[stem]
 
-    def _locate(self, root_key: str) -> tuple[str | None, bool]:
-        """(fichier qui contient cette clé de racine, ce fichier contient-il la VALEUR de la clé ?)."""
-        if root_key in FILE_OF_ROOT_KEY:
-            return FILE_OF_ROOT_KEY[root_key], True
+    def _locate(self, parts: list[str]) -> tuple[str | None, int]:
+        """(fichier qui contient cette clé, nombre de morceaux de la clé que le fichier « contient déjà »).
+        Le fichier game/sfx/characters (qui contient la valeur de « sfx.characters ») absorbe 2 morceaux.
+        """
+        for size in range(min(len(parts), MAX_PREFIX_PARTS), 0, -1):  # on essaie d'abord le chemin le plus long
+            prefix = ".".join(parts[:size])
+            if prefix in FILE_OF_KEY_PATH:
+                return FILE_OF_KEY_PATH[prefix], size
+        root_key = parts[0]
         if root_key in ROOT_KEYS:
-            return ROOT_KEYS[root_key], False
+            return ROOT_KEYS[root_key], 0
         if root_key not in self._extra_roots:      # clé inconnue du tableau : on regarde dans les fichiers « à la racine »
             for stem in ROOT_FILES:
                 content = self._load(stem)
                 if isinstance(content, dict) and root_key in content:
                     self._extra_roots[root_key] = stem
                     break
-        stem = self._extra_roots.get(root_key)
-        return stem, False
+        return self._extra_roots.get(root_key), 0
 
     def lookup(self, key: str) -> str | None:
         """Le texte de la clé (« mod_list.enable »), ou None s'il n'existe pas. / The text for a key, or None."""
-        root_key, _, rest = key.partition(".")
-        stem, holds_value = self._locate(root_key)
+        parts = key.split(".")
+        stem, consumed = self._locate(parts)
         if stem is None:
             return None
         node: Any = self._load(stem)
-        parts = rest.split(".") if holds_value and rest else ([] if holds_value else key.split("."))
-        for part in parts:
+        for part in parts[consumed:]:
             if isinstance(node, dict) and part in node:
                 node = node[part]
             else:
@@ -127,14 +137,18 @@ class LanguageTexts:
     def to_dict(self) -> dict[str, Any]:
         """Tout l'arbre de textes réassemblé (comme l'ancien fichier unique). Pour les outils et les tests."""
         tree: dict[str, Any] = {}
-        for stem, root_key in LANG_FILES.items():
+        for stem, key_path in LANG_FILES.items():
             content = self._load(stem)
             if not isinstance(content, dict) or not content:
                 continue
-            if root_key is None:
+            if key_path is None:
                 tree.update(content)
-            else:
-                tree[root_key] = content
+                continue
+            *parents, last = key_path.split(".")
+            node = tree
+            for parent in parents:
+                node = node.setdefault(parent, {})
+            node[last] = content
         return tree
 
 

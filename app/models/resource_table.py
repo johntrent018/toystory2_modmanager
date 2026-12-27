@@ -2,19 +2,20 @@
 Table of the game's moddable resources (loaded from the assets/game/ folder).
 
 Les fichiers JSON de assets/game/ sont LA source de vérité : ils relient chaque nom de l'interface (ex. le niveau 3,
-la musique du menu…) au fichier du jeu à remplacer. Rangement :
+la musique du menu…) au fichier du jeu à remplacer. Rangement (même structure que lang/<langue>/game/) :
 
-    assets/game/levels/position.json       →  {"3": "data/level06/level.ngn", ...}
-    assets/game/bgm/position.json          →  {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}
-    assets/game/screens/position.json      →  {"misc": {…}, "loading_levels": {…}}
-    assets/game/cutscenes/position.json    →  {"intro": {…}, "movie_bits": {…}}
-    assets/game/sfx/<groupe>.json          →  un fichier par grand groupe d'effets sonores
-                                              (interface.json, characters.json, enemies.json, levels.json…)
+    assets/game/levels.json       →  {"3": "data/level06/level.ngn", ...}
+    assets/game/musics.json        →  {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}
+    assets/game/screens.json      →  {"misc": {…}, "loading_levels": {…}}
+    assets/game/cutscenes.json    →  {"intro": {…}, "movie_bits": {…}}
+    assets/game/sfx/<groupe>.json →  un fichier par grand groupe d'effets sonores
+                                     (interface.json, characters.json, enemies.json, levels.json…)
 
-Ces fichiers sont réassemblés en UN SEUL arbre, identique à l'ancien game_resources.json :
+Ces fichiers sont réassemblés en UN SEUL arbre, dont les clés de premier niveau sont les TYPES de ressources
+(levels, musics, screens, cutscenes, sfx) :
 
     "levels": {"3": "data/level06/level.ngn", ...}                  → catégorie ("levels",), clé "3"
-    "bgm": {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}  → catégorie ("bgm", "levels"), clé "1"
+    "musics": {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}  → catégorie ("musics", "levels"), clé "1"
 
 Les dictionnaires imbriqués forment les dossiers (catégories) ; les textes sont les ressources.
 (Le dossier assets/game/texts/ n'est pas encore utilisé.)
@@ -30,8 +31,18 @@ from typing import Any
 from app.app_paths import resource_path
 
 GAME_DIR = "assets/game"
-# Types de ressources décrits par un fichier « <type>/position.json » (l'ordre est sans importance).
-POSITION_TYPES = ("levels", "bgm", "screens", "cutscenes")
+
+# Type de ressources → fichier(s) de assets/game/ qui le décrivent. Si plusieurs noms sont donnés, le premier qui
+# existe est utilisé (musics.json ou musics.json : les deux écritures sont acceptées). Ajouter un type = ajouter une ligne.
+GAME_FILES: dict[str, tuple[str, ...]] = {
+    "levels": ("levels.json",),
+    "musics": ("musics.json", "musics.json"),
+    "screens": ("screens.json",),
+    "cutscenes": ("cutscenes.json",),
+}
+
+SFX_FOLDER = "sfx"   # assets/game/sfx/<groupe>.json : les effets sonores sont trop nombreux pour un seul fichier
+
 # Grands groupes d'effets sonores, dans l'ordre d'affichage. Un fichier sfx/<nom>.json absent de cette liste
 # est ajouté ensuite (ordre alphabétique) : ajouter un groupe = déposer un fichier, sans toucher au code.
 SFX_ORDER = ("interface", "characters", "enemies", "levels")
@@ -50,15 +61,15 @@ def _read_json_object(path: Path) -> dict[str, Any]:
 
 
 def assemble_game_data(root: Path) -> dict[str, Any]:
-    """Réassemble les fichiers de assets/game/ en un seul arbre {"levels": …, "bgm": …, "sfx": {…}, …}.
+    """Réassemble les fichiers de assets/game/ en un seul arbre {"levels": …, "musics": …, "sfx": {…}, …}.
     Un dossier ou un fichier absent est simplement ignoré. / A missing folder or file is simply ignored.
     """
     data: dict[str, Any] = {}
-    for name in POSITION_TYPES:
-        position = root / name / "position.json"
-        if position.is_file():
-            data[name] = _read_json_object(position)
-    sfx_folder = root / "sfx"
+    for resource_type, file_names in GAME_FILES.items():
+        path = next((root / name for name in file_names if (root / name).is_file()), None)
+        if path is not None:
+            data[resource_type] = _read_json_object(path)
+    sfx_folder = root / SFX_FOLDER
     if sfx_folder.is_dir():
         files = {path.stem: path for path in sfx_folder.glob("*.json") if not path.stem.startswith("_")}
         ordered = [name for name in SFX_ORDER if name in files] + sorted(name for name in files if name not in SFX_ORDER)
@@ -73,7 +84,7 @@ HIDDEN_CATEGORIES: set[str] = set()
 
 # Durée maximale (en secondes) d'un fichier audio fourni, par type de ressource.
 # Les musiques d'origine durent de 10 s à 3 min 16 s : 5 minutes laissent de la marge sans alourdir le jeu.
-AUDIO_MAX_SECONDS = {"bgm": 300.0}
+AUDIO_MAX_SECONDS = {"musics": 300.0}
 
 
 @dataclass(frozen=True)
@@ -99,7 +110,7 @@ class ResourceId:
     """Identifiant d'une ressource : sa catégorie et sa clé dans les fichiers de assets/game/.
     Identifier of a resource: its category and its key in the assets/game/ files.
 
-    `category` est le chemin de dossiers séparé par "/" : "levels", "screens", "bgm/levels"…
+    `category` est le chemin de dossiers séparé par "/" : "levels", "screens", "musics/levels"…
     """
 
     category: str
@@ -107,7 +118,7 @@ class ResourceId:
 
     @property
     def top_category(self) -> str:
-        """Première partie de la catégorie ("bgm/levels" → "bgm"). / First part of the category."""
+        """Première partie de la catégorie ("musics/levels" → "musics"). / First part of the category."""
         return self.category.split("/")[0]
 
 
@@ -115,7 +126,7 @@ class ResourceId:
 class Resource:
     """Un fichier du jeu pouvant être remplacé par un mod. / A game file a mod can replace."""
 
-    category: tuple[str, ...]  # chemin de dossiers dans le JSON, ex. ("bgm", "levels")
+    category: tuple[str, ...]  # chemin de dossiers dans le JSON, ex. ("musics", "levels")
     key: str                   # nom de la ressource dans le JSON, ex. "3" ou "menus"
     game_path: Path            # chemin du fichier, relatif à la racine du jeu
     icon: str | bool | None = None  # icône PROPRE à cette ressource (chemin) ; False = aucune ; None = celle du groupe
@@ -171,7 +182,7 @@ class Resource:
         Where the original file's backup is kept, relative to mods/_vanilla.
 
         Dossiers = catégories du JSON ; nom = clé + extension d'origine
-        (ex. levels/3.ngn, bgm/others/menus.wav).
+        (ex. levels/3.ngn, musics/others/menus.wav).
         """
         return Path(*self.category) / f"{self.key}{self.game_path.suffix}"
 
@@ -266,7 +277,7 @@ class ResourceTable:
         return build(self._data.get(top, {}), (top,))
 
     def in_group(self, top: str) -> list[Resource]:
-        """Ressources d'un TYPE (première partie de la catégorie : "bgm" → bgm/levels + bgm/others),
+        """Ressources d'un TYPE (première partie de la catégorie : "musics" → musics/levels + musics/others),
         dans l'ordre du JSON (niveaux : par numéro), sans les catégories masquées.
         Resources of a TYPE, in JSON order (levels: by number), hidden categories excluded.
         """

@@ -26,7 +26,7 @@ class CreateModTab(ttk.Frame):
     sont dans le contrôleur ; la vue ne fait qu'afficher et relayer les clics.
     """
 
-    SUPPORTED_CATEGORIES = {"levels", "bgm", "sfx", "screens", "cutscenes"}  # types de ressources déjà gérés (les autres : « bientôt »)
+    SUPPORTED_CATEGORIES = {"levels", "musics", "sfx", "screens", "cutscenes"}  # types de ressources déjà gérés (les autres : « bientôt »)
 
     def __init__(self, parent: tk.Misc, controller: CreateModController, lang: LanguageManager, bus: EventBus) -> None:
         super().__init__(parent, padding=12)
@@ -101,7 +101,7 @@ class CreateModTab(ttk.Frame):
         notebook.grid(row=0, column=0, sticky="nsew")
         for category in CATEGORY_ORDER:  # Niveaux, Musiques, Effets sonores, Écrans, Cinématiques, Textes
             if category in self.SUPPORTED_CATEGORIES:
-                panel_class = AudioPanel if category in ("sfx", "bgm") else ResourcePanel  # tableau à lecteurs pour les sons
+                panel_class = AudioPanel if category in ("sfx", "musics") else ResourcePanel  # tableau à lecteurs pour les sons
                 panel = panel_class(notebook, self._controller, self._lang, category)
                 self._panels.append(panel)
                 notebook.add(panel, text=t(f"resource_types.{category}"))

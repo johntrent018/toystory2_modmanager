@@ -74,7 +74,7 @@ RU_EA, RU_NFS = StringMark(0x0F5CB0, b"ea"), StringMark(0x0F5CBC, b"nfs")
 EXE_VERSIONS = (
     # emplacement à confirmer : les deux sont acceptés
     ExeVersion("cz_CZ", "Czech", "B4791938", "CZ", (OFFSET_US_BASED, OFFSET_STANDARD), (US_YES, US_NO, CZ_ANO, CZ_NE)),
-    ExeVersion("po_PO", "Polish", "B4791938", "PL", (OFFSET_US_BASED,), (US_YES, US_NO, PL_TAK, PL_NIE)),
+    ExeVersion("pl_PL", "Polish", "B4791938", "PL", (OFFSET_US_BASED,), (US_YES, US_NO, PL_TAK, PL_NIE)),
     ExeVersion("ru_RU", "Russian", "B4791938", "RU", (OFFSET_US_BASED,), (RU_EA, RU_NFS)),
     ExeVersion("en_US", "US", "B4791938", "US", (OFFSET_US_BASED,), (US_YES, US_NO), absent=(CZ_ANO, CZ_NE, PL_TAK, PL_NIE)),
     ExeVersion("en_GB", "UK", "FF958338", "GB"),

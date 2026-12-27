@@ -29,7 +29,7 @@ As regards level mods, this app is not designed to create mods but to manage the
 
 ## What can be modified without using ToyTwoToolbox?
 
-- There are resources – other than the levels linked to NGN files – that can be modified very easily: music;
+- There are resources – other than the levels linked to NGN files – that can be modified very easily: musics;
  sound effects (in .wav format) and cutscenes. Simply replace the original file (make a backup first) with the modified file, which must have the same name in order to replace it;
 - As for cutscenes, these are simply MPG videos which – for some unknown reason, but probably to obfuscate things on the part of the game’s developers – have a .dll file extension; you simply need to rename this to .mpg to open the cutscene in any video player. So, in theory, placing an MPG video (with the same name as an in-game cutscene) with the file extension renamed to .dll will replace the cutscene;
 - However, **you don’t need to bother with these technical steps**: the mod manager can do this for you automatically when you create or edit a mod. All you need to do is import the resources into the relevant sub-tab.

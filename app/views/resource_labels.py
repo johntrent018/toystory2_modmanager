@@ -7,16 +7,16 @@ from app.language_manager import LanguageManager
 from app.models.resource_table import ResourceId
 
 # Ordre d'affichage des catégories (aussi celui des sous-onglets de « Ressources modifiées »).
-CATEGORY_ORDER = ["levels", "bgm", "sfx", "screens", "cutscenes", "texts"]
+CATEGORY_ORDER = ["levels", "musics", "sfx", "screens", "cutscenes", "texts"]
 
 def resource_label(lang: LanguageManager, resource_id: ResourceId) -> str:
     """Nom lisible d'une ressource : "4. Le chantier", "Chargement"…
     Readable name of a resource.
 
     Les textes sont dans les fichiers de langue sous le chemin de la catégorie
-    (levels.4, screens.loading, bgm.levels.3…).
+    (levels.4, screens.loading, musics.levels.3…).
     """
-    if resource_id.category in ("levels", "bgm/levels"):  # la musique d'un niveau porte le nom du niveau
+    if resource_id.category in ("levels", "musics/levels"):  # la musique d'un niveau porte le nom du niveau
         return lang.level_label(int(resource_id.key))
     if resource_id.category == "screens/loading_levels":  # « Chargement - 5. Ruelles et caniveaux »
         return lang.t("screens.loading_levels_label", level=lang.level_label(int(resource_id.key)))
@@ -34,5 +34,5 @@ def describe_resources(lang: LanguageManager, resource_ids: Iterable[ResourceId]
     return " ; ".join(f"{lang.t('resource_types.' + top)} : {', '.join(groups[top])}" for top in ordered)
 
 def group_title(lang: LanguageManager, category: str) -> str:
-    """Titre d'un groupe dans une liste déroulante : "bgm/others" → « Autres musiques »."""
+    """Titre d'un groupe dans une liste déroulante : "musics/others" → « Autres musiques »."""
     return lang.t("resource_groups." + category.replace("/", "."))

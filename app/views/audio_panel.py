@@ -1,5 +1,5 @@
 """Sous-onglets « Effets sonores » et « Musiques » : tableau de sons avec lecteurs et remplacement.
-SFX and Music sub-tabs: a table of sounds with players and a replace button.
+SFX and musics sub-tabs: a table of sounds with players and a replace button.
 
 Colonnes : Description (icône + nom) | Ressource d'origine (lecteur) | Ressource modifiée (lecteur) | Action.
 La ligne de titres des colonnes reste épinglée en haut ; chaque groupe peut être replié (accordéon).
@@ -45,8 +45,8 @@ COL_PLAYER = 232        # colonnes « origine » et « modifiée »
 COL_ACTION = 104
 FILE_NAME_MAX = 24      # nombre de caractères du nom de fichier affichés avant « … »
 
-HINT_KEYS = {"sfx": "sfx_panel.hint", "bgm": "audio_panel.hint_bgm"}
-EXPANDED_BY_DEFAULT = {"sfx": False, "bgm": True}  # effets sonores : tout replié au départ (beaucoup de lignes)
+HINT_KEYS = {"sfx": "sfx_panel.hint", "musics": "audio_panel.hint_musics"}
+EXPANDED_BY_DEFAULT = {"sfx": False, "musics": True}  # effets sonores : tout replié au départ (beaucoup de lignes)
 
 
 @dataclass
@@ -114,7 +114,7 @@ class _Row:
 
 
 class AudioPanel(ttk.Frame):
-    """Contenu d'un sous-onglet de sons (« sfx » ou « bgm »). Vue passive : l'état est dans le contrôleur.
+    """Contenu d'un sous-onglet de sons (« sfx » ou « musics »). Vue passive : l'état est dans le contrôleur.
 
     Les sons ne sont pas gardés en mémoire (on ne lit que leur en-tête pour la durée) : une musique de
     plusieurs minutes n'est lue qu'au moment où on l'écoute.
@@ -124,7 +124,7 @@ class AudioPanel(ttk.Frame):
         super().__init__(parent, padding=(0, 6, 0, 0))
         self._controller = controller
         self._lang = lang
-        self._category = category              # "sfx" ou "bgm"
+        self._category = category              # "sfx" ou "musics"
         self._default_expanded = EXPANDED_BY_DEFAULT.get(category, True)
         self._rows: dict = {}                  # ResourceId → _Row (seulement les lignes déjà créées)
         self._visuals: list[_Visual] = []      # tous les éléments déjà créés, dans l'ordre de création

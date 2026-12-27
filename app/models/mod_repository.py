@@ -28,7 +28,7 @@ class ModRepository:
     Arborescence gérée :
         mods/
         ├── _vanilla/        sauvegardes des fichiers d'origine, créées à l'activation d'un mod
-        │   └── levels/3.ngn, bgm/others/menus.wav…  (dossiers = catégories de game_resources.json)
+        │   └── levels/3.ngn, musics/others/menus.wav…  (dossiers = catégories de game_resources.json)
         ├── active_mods.json (géré par ModActivator)
         └── <mod_id>.zip     un mod = une archive
     """

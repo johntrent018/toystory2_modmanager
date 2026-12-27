@@ -149,7 +149,7 @@ class CreateModController:
     # -------------------------------------------------------------- ressources
 
     def available_resources(self, top: str) -> list[Resource]:
-        """Ressources d'un TYPE (levels, bgm, cutscenes, screens…) pas encore ajoutées au mod."""
+        """Ressources d'un TYPE (levels, musics, cutscenes, screens…) pas encore ajoutées au mod."""
         return [r for r in get_resources().in_group(top) if r.id not in self._resources]
 
     def selected_resources(self, top: str) -> list[tuple[Resource, FileSource]]:
