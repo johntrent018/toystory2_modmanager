@@ -1,0 +1,10 @@
+{
+  "misc": {
+    "intro_choose_resolution": "ゲーム起動 - 解像度の選択",
+    "bonus_movie_awarded": "ボーナスムービー解禁",
+    "boss_defeated": "ボス撃破",
+    "congrats_50tokens": "トークン50個獲得",
+    "game_won": "ゲームクリア",
+    "loading": "読み込み中"
+  }
+}

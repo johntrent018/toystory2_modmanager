@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Spelets installationsmapp",
+    "help": "Ange installationsmappen för Toy Story 2: Den mapp som direkt innehåller mappen « data ». Den krävs för att aktivera eller inaktivera moddar (inte för att skapa dem).",
+    "dialog_title": "Välj spelets installationsmapp",
+    "status_valid": "✔ Giltig mapp: Moddar kan aktiveras och inaktiveras.",
+    "status_invalid": "✘ Ingen giltig mapp har angetts: Moddar kan inte aktiveras eller inaktiveras.",
+    "invalid_selection": "Denna mapp innehåller inte undermappen « data ». Välj spelets installationsmapp (den som innehåller « data »)."
+  },
+  "language": {
+    "title": "Föredraget språk",
+    "help": "Gränssnittsspråk (tillämpas omedelbart). Detta är också standardspråket för moddar du skapar. Du kan senare lägga till översättningar av namn, beskrivning och varning under fliken « Skapa mod ». En mod som inte finns på ditt språk kommer att visas på engelska om den innehåller det, annars på sitt eget standardspråk."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Polski"
+  },
+  "app_data": {
+    "title": "Menedżer modów – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Lista modów",
+      "create_mod": "Utwórz mod",
+      "settings": "Ustawienia",
+      "help": "Pomoc",
+      "about": "O programie"
+    }
+  },
+  "common": {
+    "error": "Błąd",
+    "success": "Sukces",
+    "browse": "Przeglądaj…"
+  }
+}

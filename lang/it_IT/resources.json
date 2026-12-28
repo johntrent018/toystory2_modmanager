@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Livelli",
+    "musics": "Musiche",
+    "sfx": "Effetti sonori",
+    "screens": "Schermate",
+    "cutscenes": "Filmati",
+    "dialogues": "Dialoghi"
+  },
+  "resource_item": {
+    "levels": "Livello",
+    "screens": "Schermata",
+    "musics": "Musica",
+    "cutscenes": "Filmato"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Livelli",
+      "others": "Altre musiche"
+    },
+    "cutscenes": {
+      "intro": "Introduzione",
+      "movie_bits": "Estratti del film"
+    },
+    "screens": {
+      "misc": "Schermate varie",
+      "levels_loading": "Caricamento dei livelli"
+    }
+  }
+}

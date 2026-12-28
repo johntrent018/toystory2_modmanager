@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Dansk"
+  },
+  "app_data": {
+    "title": "Mod-styring – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Mod-liste",
+      "create_mod": "Opret mod",
+      "settings": "Indstillinger",
+      "help": "Hjælp",
+      "about": "Om"
+    }
+  },
+  "common": {
+    "error": "Fejl",
+    "success": "Succes",
+    "browse": "Gennemse…"
+  }
+}

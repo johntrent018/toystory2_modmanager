@@ -1,0 +1,10 @@
+{
+  "misc": {
+    "intro_choose_resolution": "게임 실행 - 해상도 선택",
+    "bonus_movie_awarded": "보너스 시네마틱 해제",
+    "boss_defeated": "보스 격파",
+    "congrats_50tokens": "토큰 50개 획득",
+    "game_won": "게임 클리어",
+    "loading": "로딩 중"
+  }
+}

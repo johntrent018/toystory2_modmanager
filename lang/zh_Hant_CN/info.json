@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "繁體中文"
+  },
+  "app_data": {
+    "title": "Mod 管理器 – 玩具總動員 2 PC",
+    "tabs": {
+      "mod_list": "Mod 列表",
+      "create_mod": "創建 Mod",
+      "settings": "設置",
+      "help": "幫助",
+      "about": "關於"
+    }
+  },
+  "common": {
+    "error": "錯誤",
+    "success": "成功",
+    "browse": "瀏覽…"
+  }
+}

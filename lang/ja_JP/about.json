@@ -1,0 +1,11 @@
+{
+  "version": "バージョン {version}",
+  "developed_by": "Application developed by {author} ({handle}).",
+  "thanks": "コミュニティの皆様（{discord}）に心より感謝申し上げます。",
+  "discord": "Discord",
+  "license_title": "ライセンス",
+  "license_name": "GNU General Public License v3",
+  "license_url": "https://gnu.org",
+  "license_note": "注意: このライセンスは、本アプリケーションのソースコードにのみ適用され、Modファイル自体やオリジナルの Toy Story 2 のゲームファイルには適用されません。商用利用の有無に関わらず、本アプリケーションの変更されたバージョン（つまり、そのソースコード）を自由に配布することができますが、その場合、ソフトウェアの自由を尊重し続けるために、配布する変更版自体も GNU GPL v3 ライセンスを維持する必要があります（これがコピーレフトの基本原則です）。詳細については、上記のライセンスリンクをクリックしてご確認ください。",
+  "credits_title": "クレジット"
+}

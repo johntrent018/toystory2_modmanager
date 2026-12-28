@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Logo Activision",
+    "logo_disney_interactive": "Logo Disney Interactive",
+    "travellers_tales": "Logo Travellers Tales",
+    "pixar_aliens_ts2": "První trailer (Pixar, mimozemšťané, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Úroveň 1 - Al krade Woodyho",
+    "toy_gang_leaves_house": "Úroveň 2 - Banda hraček opouští dům",
+    "rex_playing_game": "Úroveň 3 (Bonus) - Rex hraje hru",
+    "toy_gang_across_street_night": "Úroveň 4 - Banda hraček přechází ulici v noci",
+    "woody_meets_jesse": "Úroveň 5 - Woody potkává Jessie",
+    "road_accident": "Úroveň 6 (Bonus) - Dopravní nehoda",
+    "toy_gang_enters_atb": "Úroveň 7 - Banda hraček vchází do Alva obchodu s hračkami",
+    "buzz_meets_buzz": "Úroveň 8 - Buzz potkává Buzze",
+    "buzz_leaves_atb_zurg": "Úroveň 9 (Bonus) - Buzz opouští obchod s hračkami (Zurg)",
+    "toy_gang_climb_elevator": "Úroveň 10 - Banda hraček stoupá ve výtahu",
+    "woody_playing_with_jesse": "Úroveň 11 - Woody si hraje s Jessie",
+    "zurg_confronts_buzz": "Úroveň 12 - Zurg čelí Buzzovi",
+    "buzz_drives_car": "Úroveň 12 (Bonus) - Buzz řídí auto",
+    "toy_gang_enters_airport": "Úroveň 13 - Banda hraček vchází na letiště",
+    "saving_jesse": "Úroveň 14 - Záchrana Jessie",
+    "stinky_pete_defeated": "Úroveň 15 (Bonus 1) - Zlatokop je poražen",
+    "jumping_off_plane": "Úroveň 15 (Bonus 2) - Výskok z letadla",
+    "happy_ending": "Závěrečná filmová scéna"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Úrovně",
+    "musics": "Hudba",
+    "sfx": "Zvukové efekty",
+    "screens": "Obrazovky",
+    "cutscenes": "Filmové scény",
+    "dialogues": "Dialogy"
+  },
+  "resource_item": {
+    "levels": "Úroveň",
+    "screens": "Obrazovka",
+    "musics": "Hudba",
+    "cutscenes": "Filmová scéna"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Úrovně",
+      "others": "Ostatní hudba"
+    },
+    "cutscenes": {
+      "intro": "Úvod",
+      "movie_bits": "Ukázky z filmu"
+    },
+    "screens": {
+      "misc": "Různé obrazovky",
+      "levels_loading": "Načítání úrovní"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "others": {
+    "credits": "Tekijätiedot",
+    "level_complete": "Taso suoritettu",
+    "miniboss": "Minipomo",
+    "race": "Kilpa-ajo",
+    "gameover": "Peli ohi",
+    "titlescreen": "Alkuvalikko",
+    "menus": "Valikot"
+  }
+}

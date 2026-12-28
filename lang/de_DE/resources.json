@@ -1,30 +1,30 @@
 {
-    "resource_types": {
-        "levels": "Level",
-        "musics": "Musik",
-        "sfx": "Soundeffekte",
-        "screens": "Bildschirme",
-        "cutscenes": "Zwischensequenzen",
-        "dialogues": "Dialoge"
+  "resource_types": {
+    "levels": "Levels",
+    "musics": "Musik",
+    "sfx": "Soundeffekte",
+    "screens": "Bildschirme",
+    "cutscenes": "Zwischensequenzen",
+    "dialogues": "Dialoge"
+  },
+  "resource_item": {
+    "levels": "Level",
+    "screens": "Bildschirm",
+    "musics": "Musik",
+    "cutscenes": "Zwischensequenz"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Levels",
+      "others": "Andere Musik"
     },
-    "resource_item": {
-        "levels": "Level",
-        "screens": "Bildschirm",
-        "musics": "Musikstück",
-        "cutscenes": "Zwischensequenz"
+    "cutscenes": {
+      "intro": "Einleitung",
+      "movie_bits": "Filmausschnitte"
     },
-    "resource_groups": {
-        "musics": {
-            "levels": "Level",
-            "others": "Andere Musik"
-        },
-        "cutscenes": {
-            "intro": "Intro",
-            "movie_bits": "Videoclips"
-        },
-        "screens": {
-            "misc": "Verschiedene Bildschirme",
-            "loading_levels": "Level-Ladebildschirme"
-        }
+    "screens": {
+      "misc": "Verschiedene Bildschirme",
+      "levels_loading": "Level-Ladebildschirme"
     }
+  }
 }

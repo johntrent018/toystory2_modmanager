@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Niveauer",
+    "musics": "Musik",
+    "sfx": "Lydeffekter",
+    "screens": "Skærme",
+    "cutscenes": "Cutscenes",
+    "dialogues": "Dialoger"
+  },
+  "resource_item": {
+    "levels": "Niveau",
+    "screens": "Skærm",
+    "musics": "Musik",
+    "cutscenes": "Cutscene"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Niveauer",
+      "others": "Anden musik"
+    },
+    "cutscenes": {
+      "intro": "Introduktion",
+      "movie_bits": "Klip fra filmen"
+    },
+    "screens": {
+      "misc": "Diverse skærme",
+      "levels_loading": "Indlæsning af niveauer"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Poziomy",
+    "musics": "Muzyka",
+    "sfx": "Efekty dźwiękowe",
+    "screens": "Ekrany",
+    "cutscenes": "Przerywniki filmowe",
+    "dialogues": "Dialogi"
+  },
+  "resource_item": {
+    "levels": "Poziom",
+    "screens": "Ekran",
+    "musics": "Muzyka",
+    "cutscenes": "Przerywnik filmowy"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Poziomy",
+      "others": "Inna muzyka"
+    },
+    "cutscenes": {
+      "intro": "Wprowadzenie",
+      "movie_bits": "Fragmenty z filmu"
+    },
+    "screens": {
+      "misc": "Różne ekrany",
+      "levels_loading": "Ładowanie poziomów"
+    }
+  }
+}

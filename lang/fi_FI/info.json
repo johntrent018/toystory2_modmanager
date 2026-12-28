@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Suomi"
+  },
+  "app_data": {
+    "title": "Modien hallintaohjelma – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Modiluettelo",
+      "create_mod": "Luo modi",
+      "settings": "Asetukset",
+      "help": "Ohje",
+      "about": "Tietoa"
+    }
+  },
+  "common": {
+    "error": "Virhe",
+    "success": "Onnistui",
+    "browse": "Selaa…"
+  }
+}

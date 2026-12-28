@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Logo Activision",
+    "logo_disney_interactive": "Logo Disney Interactive",
+    "travellers_tales": "Logo Travellers Tales",
+    "pixar_aliens_ts2": "Pierwszy zwiastun (Pixar, obcy, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Poziom 1 - Al kradnie Chudego",
+    "toy_gang_leaves_house": "Poziom 2 - Paczka zabawek opuszcza dom",
+    "rex_playing_game": "Poziom 3 (Bonus) - Rex gra w grę",
+    "toy_gang_across_street_night": "Poziom 4 - Paczka zabawek przechodzi przez ulicę w nocy",
+    "woody_meets_jesse": "Poziom 5 - Chudy poznaje Jessie",
+    "road_accident": "Poziom 6 (Bonus) - Wypadek drogowy",
+    "toy_gang_enters_atb": "Poziom 7 - Paczka zabawek wchodzi do zabawkowej stodoły Ala",
+    "buzz_meets_buzz": "Poziom 8 - Buzz spotyka Buzza",
+    "buzz_leaves_atb_zurg": "Poziom 9 (Bonus) - Buzz opuszcza zabawkową stodołę (Zurg)",
+    "toy_gang_climb_elevator": "Poziom 10 - Paczka zabawek wchodzi do windy",
+    "woody_playing_with_jesse": "Poziom 11 - Chudy bawi się z Jessie",
+    "zurg_confronts_buzz": "Poziom 12 - Zurg mierzy się z Buzzem",
+    "buzz_drives_car": "Poziom 12 (Bonus) - Buzz prowadzi samochód",
+    "toy_gang_enters_airport": "Poziom 13 - Paczka zabawek wchodzi na lotnisko",
+    "saving_jesse": "Poziom 14 - Ratowanie Jessie",
+    "stinky_pete_defeated": "Poziom 15 (Bonus 1) - Pete Śmierdziel zostaje pokonany",
+    "jumping_off_plane": "Poziom 15 (Bonus 2) - Skok z samolotu",
+    "happy_ending": "Finałowy przerywnik filmowy"
+  }
+}

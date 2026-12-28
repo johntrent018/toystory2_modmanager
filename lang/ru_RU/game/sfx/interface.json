@@ -1,0 +1,9 @@
+{
+	"_name": "Éléments sonores des menus",
+	"buzbrth1": "Déplacement du curseur dans les menus",
+	"buzbrth2": "Déplacement du curseur dans les menus (2)",
+	"BoxFall": "Sélection d'une option dans le menu principal ou le menu des options, scroll dans le menu des options, etc.",
+	"Cancel": "Annulation et retour au menu précédent (hors niveaux)",
+	"Pickup1": "Sélection d'une option dans le menu Pause",
+	"Pickup5": "Objet de course ou jeton Pizza Planet récupéré / Fermeture d'une fenêtre de dialogue"
+}

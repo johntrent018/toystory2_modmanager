@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision 로고",
+    "logo_disney_interactive": "Disney Interactive 로고",
+    "travellers_tales": "Travellers Tales 로고",
+    "pixar_aliens_ts2": "첫 번째 트레일러 (Pixar, 외계인, 토이 스토리 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "스테이지 1 - 알, 우디를 훔치다",
+    "toy_gang_leaves_house": "스테이지 2 - 장난감 친구들, 집을 떠나다",
+    "rex_playing_game": "스테이지 3 (보너스) - 렉스, 게임을 하다",
+    "toy_gang_across_street_night": "스테이지 4 - 장난감 친구들, 밤의 거리를 건너다",
+    "woody_meets_jesse": "스테이지 5 - 우디, 제시를 만나다",
+    "road_accident": "스테이지 6 (보너스) - 교통사고",
+    "toy_gang_enters_atb": "스테이지 7 - 장난감 친구들, 알의 장난감 창고로 들어가다",
+    "buzz_meets_buzz": "스테이지 8 - 버즈, 버즈를 만나다",
+    "buzz_leaves_atb_zurg": "스테이지 9 (보너스) - 버즈, 장난감 창고를 떠나다 (저그)",
+    "toy_gang_climb_elevator": "스테이지 10 - 장난감 친구들, 엘리베이터를 오르다",
+    "woody_playing_with_jesse": "스테이지 11 - 우디, 제시와 놀다",
+    "zurg_confronts_buzz": "스테이지 12 - 저그, 버즈와 대치하다",
+    "buzz_drives_car": "스테이지 12 (보너스) - 버즈, 차를 운전하다",
+    "toy_gang_enters_airport": "스테이지 13 - 장난감 친구들, 공항으로 들어가다",
+    "saving_jesse": "스테이지 14 - 제시 구출",
+    "stinky_pete_defeated": "스테이지 15 (보너스 1) - 프로스펙터, 패배하다",
+    "jumping_off_plane": "스테이지 15 (보너스 2) - 비행기에서 탈출",
+    "happy_ending": "엔딩 시네마틱"
+  }
+}

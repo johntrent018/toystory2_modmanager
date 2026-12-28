@@ -1,0 +1,10 @@
+{
+  "misc": {
+    "intro_choose_resolution": "游戏启动 - 选择分辨率",
+    "bonus_movie_awarded": "奖励电影解锁",
+    "boss_defeated": "首领被击败",
+    "congrats_50tokens": "获得 50 枚代币",
+    "game_won": "游戏通关",
+    "loading": "加载中"
+  }
+}

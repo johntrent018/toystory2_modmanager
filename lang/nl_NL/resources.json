@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Niveaus",
+    "musics": "Muziek",
+    "sfx": "Geluidseffecten",
+    "screens": "Schermen",
+    "cutscenes": "Cinematics",
+    "dialogues": "Dialogen"
+  },
+  "resource_item": {
+    "levels": "Niveau",
+    "screens": "Scherm",
+    "musics": "Muziek",
+    "cutscenes": "Cinematic"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Niveaus",
+      "others": "Andere muziek"
+    },
+    "cutscenes": {
+      "intro": "Introductie",
+      "movie_bits": "Fragmenten uit de film"
+    },
+    "screens": {
+      "misc": "Diverse schermen",
+      "levels_loading": "Laden van niveaus"
+    }
+  }
+}

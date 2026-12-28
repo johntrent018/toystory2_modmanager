@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Folder instalacyjny gry",
+    "help": "Podaj folder instalacyjny gry Toy Story 2: ten, który bezpośrednio zawiera folder „data”. Jest on wymagany do włączania lub wyłączania modów (nie do ich tworzenia).",
+    "dialog_title": "Wybierz folder instalacyjny gry",
+    "status_valid": "✔ Prawidłowy folder: mody mogą być włączane i wyłączane.",
+    "status_invalid": "✘ Nie podano prawidłowego folderu: mody nie mogą być włączane ani wyłączane.",
+    "invalid_selection": "Ten folder nie zawiera podfolderu „data”. Wybierz folder instalacyjny gry (ten, który zawiera „data”)."
+  },
+  "language": {
+    "title": "Preferowany język",
+    "help": "Język interfejsu (stosowany natychmiastowo). Jest to również domyślny język tworzonych modów. Tłumaczenia nazwy, opisu i ostrzeżenia można dodać później w zakładce „Utwórz mod”. Mod, który nie istnieje w Twoim języku, zostanie wyświetlony po angielsku, jeśli go zawiera, w przeciwnym razie w swoim własnym języku domyślnym."
+  }
+}

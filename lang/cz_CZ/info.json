@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Čeština"
+  },
+  "app_data": {
+    "title": "Správce modů – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Seznam modů",
+      "create_mod": "Vytvořit mod",
+      "settings": "Nastavení",
+      "help": "Nápověda",
+      "about": "O aplikaci"
+    }
+  },
+  "common": {
+    "error": "Chyba",
+    "success": "Úspěch",
+    "browse": "Procházet…"
+  }
+}

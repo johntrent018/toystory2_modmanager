@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision 标志",
+    "logo_disney_interactive": "Disney Interactive 标志",
+    "travellers_tales": "Travellers Tales 标志",
+    "pixar_aliens_ts2": "第一支预告片 (皮克斯，外星人，玩具总动员 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "关卡 1 - 阿爾偷走胡迪",
+    "toy_gang_leaves_house": "关卡 2 - 玩具伙伴们离开家",
+    "rex_playing_game": "关卡 3 (奖励) - 抱抱龙玩游戏",
+    "toy_gang_across_street_night": "关卡 4 - 玩具伙伴们夜间过马路",
+    "woody_meets_jesse": "关卡 5 - 胡迪遇到翠丝",
+    "road_accident": "关卡 6 (奖励) - 交通事故",
+    "toy_gang_enters_atb": "关卡 7 - 玩具伙伴们进入阿爾的玩具仓库",
+    "buzz_meets_buzz": "关卡 8 - 巴斯光年遇到另一个巴斯",
+    "buzz_leaves_atb_zurg": "关卡 9 (奖励) - 巴斯离开玩具仓库 (扎克天王)",
+    "toy_gang_climb_elevator": "关卡 10 - 玩具伙伴们爬电梯",
+    "woody_playing_with_jesse": "关卡 11 - 胡迪与翠丝玩耍",
+    "zurg_confronts_buzz": "关卡 12 - 扎克天王对抗巴斯",
+    "buzz_drives_car": "关卡 12 (奖励) - 巴斯开车",
+    "toy_gang_enters_airport": "关卡 13 - 玩具伙伴们进入机场",
+    "saving_jesse": "关卡 14 - 营救翠丝",
+    "stinky_pete_defeated": "关卡 15 (奖励 1) - 邋遢彼得被击败",
+    "jumping_off_plane": "关卡 15 (奖励 2) - 跳下飞机",
+    "happy_ending": "结局动画"
+  }
+}

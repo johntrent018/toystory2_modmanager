@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision-logotyp",
+    "logo_disney_interactive": "Disney Interactive-logotyp",
+    "travellers_tales": "Travellers Tales-logotyp",
+    "pixar_aliens_ts2": "Första trailern (Pixar, utomjordingar, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Nivå 1 - Al stjäl Woody",
+    "toy_gang_leaves_house": "Nivå 2 - Leksaksgänget lämnar huset",
+    "rex_playing_game": "Nivå 3 (Bonus) - Rex spelar ett spel",
+    "toy_gang_across_street_night": "Nivå 4 - Leksaksgänget korsar gatan på natten",
+    "woody_meets_jesse": "Nivå 5 - Woody möter Jessie",
+    "road_accident": "Nivå 6 (Bonus) - Trafikolycka",
+    "toy_gang_enters_atb": "Nivå 7 - Leksaksgänget går in i Als leksakslada",
+    "buzz_meets_buzz": "Nivå 8 - Buzz möter Buzz",
+    "buzz_leaves_atb_zurg": "Nivå 9 (Bonus) - Buzz lämnar leksaksladan (Zurg)",
+    "toy_gang_climb_elevator": "Nivå 10 - Leksaksgänget åker upp i hissen",
+    "woody_playing_with_jesse": "Nivå 11 - Woody leker med Jessie",
+    "zurg_confronts_buzz": "Nivå 12 - Zurg konfronterar Buzz",
+    "buzz_drives_car": "Nivå 12 (Bonus) - Buzz kör bilen",
+    "toy_gang_enters_airport": "Nivå 13 - Leksaksgänget går in på flygplatsen",
+    "saving_jesse": "Nivå 14 - Rädda Jessie",
+    "stinky_pete_defeated": "Nivå 15 (Bonus 1) - Stinky Pete är besegrad",
+    "jumping_off_plane": "Nivå 15 (Bonus 2) - Hoppa ut från flygplanet",
+    "happy_ending": "Slutscen"
+  }
+}

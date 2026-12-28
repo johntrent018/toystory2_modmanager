@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "한국어"
+  },
+  "app_data": {
+    "title": "모드 매니저 – 토이 스토리 2 PC",
+    "tabs": {
+      "mod_list": "모드 목록",
+      "create_mod": "모드 만들기",
+      "settings": "설정",
+      "help": "도움말",
+      "about": "정보"
+    }
+  },
+  "common": {
+    "error": "오류",
+    "success": "성공",
+    "browse": "찾아보기…"
+  }
+}

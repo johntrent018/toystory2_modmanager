@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Cartella di installazione del gioco",
+    "help": "Indica la cartella di installazione di Toy Story 2: quella che contiene direttamente la cartella « data ». È necessaria per attivare o disattivare le mod (non per crearle).",
+    "dialog_title": "Scegli la cartella di installazione del gioco",
+    "status_valid": "✔ Cartella valida: le mod possono essere attivate e disattivate.",
+    "status_invalid": "✘ Nessuna cartella valida inserita: le mod non possono essere attivate né disattivate.",
+    "invalid_selection": "Questa cartella non contiene la sottocartella « data ». Scegli la cartella di installazione del gioco (quella che contiene « data »)."
+  },
+  "language": {
+    "title": "Lingua preferita",
+    "help": "Lingua dell'interfaccia (applicata immediatamente). È anche la lingua predefinita delle mod che crei. Potrai in seguito aggiungere traduzioni del nome, della descrizione e dell'avvertimento dalla scheda « Crea una mod ». Una mod che non esiste nella tua lingua verrà visualizzata in inglese se lo contiene, altrimenti nella sua lingua predefinita."
+  }
+}

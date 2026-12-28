@@ -1,0 +1,11 @@
+{
+  "version": "Versie {version}",
+  "developed_by": "Applicatie ontwikkeld door {author} ({handle}).",
+  "thanks": "Speciale dank aan de Toy Story 2-community op {discord}.",
+  "discord": "Discord",
+  "license_title": "Licentie",
+  "license_name": "GNU GPL v3 Publieke Licentie",
+  "license_url": "gnu.org",
+  "license_note": "Opmerking: deze licentie is uitsluitend van toepassing op de broncode van deze applicatie en niet op de mod-bestanden zelf, noch op de bestanden van het originele Toy Story 2-spel. Het staat u vrij om elke gewijzigde versie van deze applicatie (met andere woorden, de broncode ervan) te distribueren, ongeacht het commerciële gebruik ervan, maar als u dit doet, moet uw gewijzigde versie zelf de GNU GPL v3-licentie behouden om de computervrijheden te blijven respecteren (dit is het essentiële principe van copyleft). U vindt meer informatie door op de bovenstaande licentielink te klikken.",
+  "credits_title": "Credits"
+}

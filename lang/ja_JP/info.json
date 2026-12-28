@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "日本語"
+  },
+  "app_data": {
+    "title": "Modマネージャー – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Modリスト",
+      "create_mod": "Mod作成",
+      "settings": "設定",
+      "help": "ヘルプ",
+      "about": "ツールについて"
+    }
+  },
+  "common": {
+    "error": "エラー",
+    "success": "成功",
+    "browse": "参照…"
+  }
+}

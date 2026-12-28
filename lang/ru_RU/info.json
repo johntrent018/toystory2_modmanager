@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Русский"
+  },
+  "app_data": {
+    "title": "Менеджер модов – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Список модов",
+      "create_mod": "Создать мод",
+      "settings": "Настройки",
+      "help": "Справка",
+      "about": "О программе"
+    }
+  },
+  "common": {
+    "error": "Ошибка",
+    "success": "Успех",
+    "browse": "Обзор…"
+  }
+}

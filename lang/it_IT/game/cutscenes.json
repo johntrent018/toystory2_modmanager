@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Logo Activision",
+    "logo_disney_interactive": "Logo Disney Interactive",
+    "travellers_tales": "Logo Travellers Tales",
+    "pixar_aliens_ts2": "Primo trailer (Pixar, alieni, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Livello 1 - Al ruba Woody",
+    "toy_gang_leaves_house": "Livello 2 - La banda di giocattoli lascia la casa",
+    "rex_playing_game": "Livello 3 (Bonus) - Rex gioca a un gioco",
+    "toy_gang_across_street_night": "Livello 4 - La banda di giocattoli attraversa la strada di notte",
+    "woody_meets_jesse": "Livello 5 - Woody incontra Jessie",
+    "road_accident": "Livello 6 (Bonus) - Incidente stradale",
+    "toy_gang_enters_atb": "Livello 7 - La banda di giocattoli entra nell'Altoparlante dei giocattoli di Al",
+    "buzz_meets_buzz": "Livello 8 - Buzz incontra Buzz",
+    "buzz_leaves_atb_zurg": "Livello 9 (Bonus) - Buzz lascia l'Altoparlante dei giocattoli (Zurg)",
+    "toy_gang_climb_elevator": "Livello 10 - La banda di giocattoli sale in ascensore",
+    "woody_playing_with_jesse": "Livello 11 - Woody gioca con Jessie",
+    "zurg_confronts_buzz": "Livello 12 - Zurg affronta Buzz",
+    "buzz_drives_car": "Livello 12 (Bonus) - Buzz guida l'auto",
+    "toy_gang_enters_airport": "Livello 13 - La banda di giocattoli entra in aeroporto",
+    "saving_jesse": "Livello 14 - Salvare Jessie",
+    "stinky_pete_defeated": "Livello 15 (Bonus 1) - Il Cercatore d'oro è sconfitto",
+    "jumping_off_plane": "Livello 15 (Bonus 2) - Salto dall'aereo",
+    "happy_ending": "Filmato finale"
+  }
+}

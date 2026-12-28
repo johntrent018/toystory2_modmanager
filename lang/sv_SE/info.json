@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Svenska"
+  },
+  "app_data": {
+    "title": "Mod-hanterare – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Mod-lista",
+      "create_mod": "Skapa mod",
+      "settings": "Inställningar",
+      "help": "Hjälp",
+      "about": "Om"
+    }
+  },
+  "common": {
+    "error": "Fel",
+    "success": "Slutförd",
+    "browse": "Bläddra…"
+  }
+}

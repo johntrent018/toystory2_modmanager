@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "关卡",
+    "musics": "背景音乐",
+    "sfx": "音效",
+    "screens": "画面",
+    "cutscenes": "过场动画",
+    "dialogues": "对话"
+  },
+  "resource_item": {
+    "levels": "关卡",
+    "screens": "画面",
+    "musics": "背景音乐",
+    "cutscenes": "过场动画"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "关卡",
+      "others": "其他背景音乐"
+    },
+    "cutscenes": {
+      "intro": "引入",
+      "movie_bits": "电影片段"
+    },
+    "screens": {
+      "misc": "杂项画面",
+      "levels_loading": "关卡加载"
+    }
+  }
+}

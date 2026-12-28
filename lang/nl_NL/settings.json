@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Installatiemap van het spel",
+    "help": "Geef de installatiemap van Toy Story 2 op: de map die direct de map « data » bevat. Dit is vereist om mods in of uit te schakelen (niet om ze te maken).",
+    "dialog_title": "Installatiemap van het spel kiezen",
+    "status_valid": "✔ Geldige map: mods kunnen worden in- en uitgeschakeld.",
+    "status_invalid": "✘ Geen geldige map ingevuld: mods kunnen niet worden in- of uitgeschakeld.",
+    "invalid_selection": "Deze map bevat geen submap « data ». Kies de installatiemap van het spel (degene die « data » bevat)."
+  },
+  "language": {
+    "title": "Voorkeurstaal",
+    "help": "Taal van de interface (wordt onmiddellijk toegepast). Dit is ook de standaardtaal van de mods die u maakt. U kunt later vertalingen van de naam, beschrijving en waarschuwing toevoegen via het tabblad « Mod maken ». Een mod die niet in uw taal bestaat, wordt in het Engels weergegeven als deze dat bevat, anders in zijn eigen standaardtaal."
+  }
+}

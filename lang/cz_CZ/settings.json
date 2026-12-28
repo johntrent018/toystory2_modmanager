@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Instalační složka hry",
+    "help": "Zadejte instalační složku hry Toy Story 2: tu, která přímo obsahuje složku „data“. Je nutná pro aktivaci nebo deaktivaci modů (ne pro jejich vytváření).",
+    "dialog_title": "Vybrat instalační složku hry",
+    "status_valid": "✔ Platná složka: mody lze aktivovat a deaktivovat.",
+    "status_invalid": "✘ Nebyla zadána platná složka: mody nelze aktivovat ani deaktivovat.",
+    "invalid_selection": "Tato složka neobsahuje podsložku „data“. Vyberte instalační složku hry (tu, která obsahuje „data“)."
+  },
+  "language": {
+    "title": "Preferovaný jazyk",
+    "help": "Jazyk rozhraní (použije se okamžitě). Je to také výchozí jazyk modů, které vytvoříte. Překlady názvu, popisu a varování můžete později přidat na kartě „Vytvořit mod“. Mod, který neexistuje ve vašem jazyce, se zobrazí v angličtině, pokud ji obsahuje, jinak ve svém vlastním výchozím jazyce."
+  }
+}

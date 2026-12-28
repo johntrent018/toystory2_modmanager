@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Tasot",
+    "musics": "Musiikit",
+    "sfx": "Äänitehosteet",
+    "screens": "Ruudut",
+    "cutscenes": "Välivideot",
+    "dialogues": "Vuoropuhelut"
+  },
+  "resource_item": {
+    "levels": "Taso",
+    "screens": "Ruutu",
+    "musics": "Musiikki",
+    "cutscenes": "Välivideo"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Tasot",
+      "others": "Muut musiikit"
+    },
+    "cutscenes": {
+      "intro": "Johdanto",
+      "movie_bits": "Katkelmat elokuvasta"
+    },
+    "screens": {
+      "misc": "Sekalaiset ruudut",
+      "levels_loading": "Tasojen lataus"
+    }
+  }
+}

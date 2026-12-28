@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision ロゴ",
+    "logo_disney_interactive": "Disney Interactive ロゴ",
+    "travellers_tales": "Travellers Tales ロゴ",
+    "pixar_aliens_ts2": "ファーストトレーラー (Pixar, エイリアン, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "ステージ1 - アル、ウッディを盗む",
+    "toy_gang_leaves_house": "ステージ2 - おもちゃの仲間たち、家を出る",
+    "rex_playing_game": "ステージ3 (ボーナス) - レックス、ゲームで遊ぶ",
+    "toy_gang_across_street_night": "ステージ4 - おもちゃの仲間たち、夜の通りを渡る",
+    "woody_meets_jesse": "ステージ5 - ウッディ、ジェシーと出会う",
+    "road_accident": "ステージ6 (ボーナス) - 交通事故",
+    "toy_gang_enters_atb": "ステージ7 - おもちゃの仲間たち、アルのトイ・バーンに入る",
+    "buzz_meets_buzz": "ステージ8 - バズ、バズと出会う",
+    "buzz_leaves_atb_zurg": "ステージ9 (ボーナス) - バズ、トイ・バーンを去る (ザーグ)",
+    "toy_gang_climb_elevator": "ステージ10 - おもちゃの仲間たち、エレベーターを登る",
+    "woody_playing_with_jesse": "ステージ11 - ウッディ、ジェシーと遊ぶ",
+    "zurg_confronts_buzz": "ステージ12 - ザーグ、バズと対峙する",
+    "buzz_drives_car": "ステージ12 (ボーナス) - バズ、車を運転する",
+    "toy_gang_enters_airport": "ステージ13 - おもちゃの仲間たち、空港に入る",
+    "saving_jesse": "ステージ14 - ジェシーの救出",
+    "stinky_pete_defeated": "ステージ15 (ボーナス1) - プロスペクター、敗れる",
+    "jumping_off_plane": "ステージ15 (ボーナス2) - 飛行機からの脱出",
+    "happy_ending": "エンディングムービー"
+  }
+}

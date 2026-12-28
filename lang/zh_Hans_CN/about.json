@@ -1,0 +1,11 @@
+{
+  "version": "版本 {version}",
+  "developed_by": "应用程序开发者：{author} ({handle})。",
+  "thanks": "特别感谢位于 {discord} 上的玩具总动员 2 社区。",
+  "discord": "Discord",
+  "license_title": "许可证",
+  "license_name": "GNU GPL v3 开源许可证",
+  "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "license_note": "注意：此许可证仅适用于本应用程序的源代码，而不适用于 Mod 文件本身，也不适用于原版《玩具总动员 2》的游戏文件。您可以自由分发本应用程序的任何修改版本（换句话说，即其源代码），无论是否用于商业用途，但如果您这样做，您的修改版本本身必须保留 GNU GPL v3 许可证，以便继续尊重软件自由（这是强传染性开源开源的核心原则）。点击上方的许可证链接可获取更多信息。",
+  "credits_title": "致谢"
+}

@@ -1,0 +1,11 @@
+{
+  "others": {
+    "credits": "スタッフロール",
+    "level_complete": "ステージクリア",
+    "miniboss": "中ボス",
+    "race": "レース",
+    "gameover": "ゲームオーバー",
+    "titlescreen": "タイトル画面",
+    "menus": "メニュー"
+  }
+}

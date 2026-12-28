@@ -19,6 +19,7 @@
         "col_modified": "Ressource modifiée",
         "hint_musics": "Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum.",
         "expand_all": "Tout déplier",
-        "collapse_all": "Tout replier"
+        "collapse_all": "Tout replier",
+        "spoken_in": "Voix dans une autre langue que celle du jeu : {language}"
     }
 }

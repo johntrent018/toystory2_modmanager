@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "Nivåer",
+    "musics": "Musikk",
+    "sfx": "Lydeffekter",
+    "screens": "Skjermer",
+    "cutscenes": "Cutscenes",
+    "dialogues": "Dialoger"
+  },
+  "resource_item": {
+    "levels": "Nivå",
+    "screens": "Skjerm",
+    "musics": "Musikk",
+    "cutscenes": "Cutscene"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Nivåer",
+      "others": "Annen musikk"
+    },
+    "cutscenes": {
+      "intro": "Introduksjon",
+      "movie_bits": "Klipp fra filmen"
+    },
+    "screens": {
+      "misc": "Diverse skjermer",
+      "levels_loading": "Lasting av nivåer"
+    }
+  }
+}

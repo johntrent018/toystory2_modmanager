@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "language_name": "Norsk"
+  },
+  "app_data": {
+    "title": "Mod-behandler – Toy Story 2 PC",
+    "tabs": {
+      "mod_list": "Mod-liste",
+      "create_mod": "Opprett mod",
+      "settings": "Innstillinger",
+      "help": "Hjelp",
+      "about": "Om"
+    }
+  },
+  "common": {
+    "error": "Feil",
+    "success": "Suksess",
+    "browse": "Bla gjennom…"
+  }
+}

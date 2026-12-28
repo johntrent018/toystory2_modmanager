@@ -1,0 +1,11 @@
+{
+  "version": "Version {version}",
+  "developed_by": "Applikation udviklet af {author} ({handle}).",
+  "thanks": "Særlig tak til Toy Story 2-communityet på {discord}.",
+  "discord": "Discord",
+  "license_title": "Licens",
+  "license_name": "GNU General Public License v3",
+  "license_url": "gnu.org",
+  "license_note": "Bemærk: Denne licens gælder kun for denne applikations kildekode og ikke for selve mod-filerne eller filerne fra det originale Toy Story 2-spil. Du står frit for at distribuere enhver modificeret version af denne applikation (med andre ord dens kildekode), uanset dens kommercielle anvendelse, men hvis du gør det, skal din modificerede version selv bevare GNU GPL v3-licensen for fortsat respektere softwarefrihederne (dette er copyleft-princippet). Du finder flere oplysninger ved at klikke på licenslinket ovenfor.",
+  "credits_title": "Anerkendelser"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "Versio {version}",
+  "developed_by": "Sovelluksen on kehittänyt {author} ({handle}).",
+  "thanks": "Erityiskiitokset Toy Story 2 -yhteisölle alustalla {discord}.",
+  "discord": "Discord",
+  "license_title": "Lisenssi",
+  "license_name": "GNU GPL v3 -yleinen julkinen lisenssi",
+  "license_url": "gnu.org",
+  "license_note": "Huomautus: tämä lisenssi koskee vain tämän sovelluksen lähdekoodia, ei itse moditiedostoja eikä alkuperäisen Toy Story 2 -pelin tiedostoja. Voit vapaasti levittää mitä tahansa tämän sovelluksen muokattua versiota (toisin sanoen sen lähdekoodia) riippumatta sen kaupallisesta käytöstä, mutta jos teet niin, muokatun versiosi on itsessään säilytettävä GNU GPL v3 -lisenssi, jotta tietoteknisiä vapauksia kunnioitetaan edelleen (tämä on copyleftin olennainen periaate). Löydät lisätietoja napsauttamalla yllä olevaa lisenssilinkkiä.",
+  "credits_title": "Tekijät"
+}

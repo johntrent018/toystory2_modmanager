@@ -1,0 +1,11 @@
+{
+  "version": "Verze {version}",
+  "developed_by": "Aplikaci vyvinul {author} ({handle}).",
+  "thanks": "Zvláštní poděkování komunitě Toy Story 2 na {discord}.",
+  "discord": "Discord",
+  "license_title": "Licence",
+  "license_name": "GNU General Public License v3",
+  "license_url": "gnu.org",
+  "license_note": "Poznámka: Tato licence se vztahuje pouze na zdrojový kód této aplikace, nikoli na samotné soubory modů ani na původní soubory hry Toy Story 2. Jakoukoli upravenou verzi této aplikace (jinými slovy její zdrojový kód) můžete svobodně distribuovat bez ohledu na její komerční využití, ale pokud tak učiníte, vaše upravená verze musí sama zachovat licenci GNU GPL v3, aby byly nadále respektovány softwarové svobody (to je základní princip copyleftu). Více informací naleznete kliknutím na odkaz na licenci výše.",
+  "credits_title": "Autoři"
+}

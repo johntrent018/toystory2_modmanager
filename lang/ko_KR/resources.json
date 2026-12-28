@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "스테이지",
+    "musics": "musics",
+    "sfx": "효과음",
+    "screens": "화면",
+    "cutscenes": "시네마틱",
+    "dialogues": "대사"
+  },
+  "resource_item": {
+    "levels": "스테이지",
+    "screens": "화면",
+    "musics": "musics",
+    "cutscenes": "시네마틱"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "스테이지",
+      "others": "기타 musics"
+    },
+    "cutscenes": {
+      "intro": "인트로",
+      "movie_bits": "영화의 한 장면"
+    },
+    "screens": {
+      "misc": "기타 화면",
+      "levels_loading": "스테이지 로딩"
+    }
+  }
+}

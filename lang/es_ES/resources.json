@@ -1,30 +1,30 @@
 {
-    "resource_types": {
-        "levels": "Niveles",
-        "musics": "Música",
-        "sfx": "Efectos de sonido",
-        "screens": "Pantallas",
-        "cutscenes": "Cinemáticas",
-        "dialogues": "Diálogos"
+  "resource_types": {
+    "levels": "Niveles",
+    "musics": "Música",
+    "sfx": "Efectos de sonido",
+    "screens": "Pantallas",
+    "cutscenes": "Cinemáticas",
+    "dialogues": "Diálogos"
+  },
+  "resource_item": {
+    "levels": "Nivel",
+    "screens": "Pantalla",
+    "musics": "Música",
+    "cutscenes": "Cinemática"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "Niveles",
+      "others": "Otra música"
     },
-    "resource_item": {
-        "levels": "Nivel",
-        "screens": "Pantalla",
-        "musics": "Pista de música",
-        "cutscenes": "Cinemática"
+    "cutscenes": {
+      "intro": "Introducción",
+      "movie_bits": "Fragmentos de la película"
     },
-    "resource_groups": {
-        "musics": {
-            "levels": "Niveles",
-            "others": "Otras músicas"
-        },
-        "cutscenes": {
-            "intro": "Introducción",
-            "movie_bits": "Fragmentos de película"
-        },
-        "screens": {
-            "misc": "Pantallas diversas",
-            "loading_levels": "Pantallas de carga de niveles"
-        }
+    "screens": {
+      "misc": "Pantallas diversas",
+      "levels_loading": "Carga de niveles"
     }
+  }
 }

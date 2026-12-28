@@ -1,0 +1,30 @@
+{
+  "resource_types": {
+    "levels": "ステージ",
+    "musics": "musics",
+    "sfx": "効果音",
+    "screens": "画面",
+    "cutscenes": "ムービー",
+    "dialogues": "台詞"
+  },
+  "resource_item": {
+    "levels": "ステージ",
+    "screens": "画面",
+    "musics": "musics",
+    "cutscenes": "ムービー"
+  },
+  "resource_groups": {
+    "musics": {
+      "levels": "ステージ",
+      "others": "その他のmusics"
+    },
+    "cutscenes": {
+      "intro": "導入",
+      "movie_bits": "映画のワンシーン"
+    },
+    "screens": {
+      "misc": "各種画面",
+      "levels_loading": "ステージ読み込み"
+    }
+  }
+}

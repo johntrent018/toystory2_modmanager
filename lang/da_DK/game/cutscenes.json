@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision-logo",
+    "logo_disney_interactive": "Disney Interactive-logo",
+    "travellers_tales": "Travellers Tales-logo",
+    "pixar_aliens_ts2": "Første trailer (Pixar, rumvæsner, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Niveau 1 - Al stjæler Woody",
+    "toy_gang_leaves_house": "Niveau 2 - Legetøjsbanden forlader huset",
+    "rex_playing_game": "Niveau 3 (Bonus) - Rex spiller et spil",
+    "toy_gang_across_street_night": "Niveau 4 - Legetøjsbanden krydser gaden om natten",
+    "woody_meets_jesse": "Niveau 5 - Woody møder Jessie",
+    "road_accident": "Niveau 6 (Bonus) - Trafikulykke",
+    "toy_gang_enters_atb": "Niveau 7 - Legetøjsbanden går ind i Als legetøjslade",
+    "buzz_meets_buzz": "Niveau 8 - Buzz møder Buzz",
+    "buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz forlader legetøjsladen (Zurg)",
+    "toy_gang_climb_elevator": "Niveau 10 - Legetøjsbanden går op i elevatoren",
+    "woody_playing_with_jesse": "Niveau 11 - Woody leger med Jessie",
+    "zurg_confronts_buzz": "Niveau 12 - Zurg konfronterer Buzz",
+    "buzz_drives_car": "Niveau 12 (Bonus) - Buzz kører bilen",
+    "toy_gang_enters_airport": "Niveau 13 - Legetøjsbanden går ind i lufthavnen",
+    "saving_jesse": "Niveau 14 - Red Jessie",
+    "stinky_pete_defeated": "Niveau 15 (Bonus 1) - Stinky Pete er besejret",
+    "jumping_off_plane": "Niveau 15 (Bonus 2) - Hop ud af flyet",
+    "happy_ending": "Slutsekvens"
+  }
+}

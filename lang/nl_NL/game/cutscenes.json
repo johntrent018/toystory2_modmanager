@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activision-logo",
+    "logo_disney_interactive": "Disney Interactive-logo",
+    "travellers_tales": "Travellers Tales-logo",
+    "pixar_aliens_ts2": "Eerste trailer (Pixar, aliens, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Niveau 1 - Al steelt Woody",
+    "toy_gang_leaves_house": "Niveau 2 - De speelgoedgroep verlaat het huis",
+    "rex_playing_game": "Niveau 3 (Bonus) - Rex speelt een spel",
+    "toy_gang_across_street_night": "Niveau 4 - De speelgoedgroep steekt 's nachts de straat over",
+    "woody_meets_jesse": "Niveau 5 - Woody ontmoet Jessie",
+    "road_accident": "Niveau 6 (Bonus) - Verkeersongeval",
+    "toy_gang_enters_atb": "Niveau 7 - De speelgoedgroep gaat Al's speelgoedstal binnen",
+    "buzz_meets_buzz": "Niveau 8 - Buzz ontmoet Buzz",
+    "buzz_leaves_atb_zurg": "Niveau 9 (Bonus) - Buzz verlaat de speelgoedstal (Zurg)",
+    "toy_gang_climb_elevator": "Niveau 10 - De speelgoedgroep gaat omhoog in de lift",
+    "woody_playing_with_jesse": "Niveau 11 - Woody speelt met Jessie",
+    "zurg_confronts_buzz": "Niveau 12 - Zurg confronteert Buzz",
+    "buzz_drives_car": "Niveau 12 (Bonus) - Buzz bestuurt de auto",
+    "toy_gang_enters_airport": "Niveau 13 - De speelgoedgroep gaat de luchthaven binnen",
+    "saving_jesse": "Niveau 14 - Jessie redden",
+    "stinky_pete_defeated": "Niveau 15 (Bonus 1) - De Goudzoeker is verslagen",
+    "jumping_off_plane": "Niveau 15 (Bonus 2) - Uit het vliegtuig springen",
+    "happy_ending": "Eindscène"
+  }
+}

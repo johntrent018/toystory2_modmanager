@@ -1,0 +1,11 @@
+{
+  "others": {
+    "credits": "크레딧",
+    "level_complete": "스테이지 클리어",
+    "miniboss": "중간 보스",
+    "race": "레이스",
+    "gameover": "게임 오버",
+    "titlescreen": "타이틀 화면",
+    "menus": "메뉴"
+  }
+}

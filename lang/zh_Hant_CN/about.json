@@ -1,0 +1,11 @@
+{
+  "version": "版本 {version}",
+  "developed_by": "應用程序開發者：{author} ({handle})。",
+  "thanks": "特別感謝位於 {discord} 上的玩具總動員 2 社區。",
+  "discord": "Discord",
+  "license_title": "許可證",
+  "license_name": "GNU GPL v3 開源許可證",
+  "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "license_note": "注意：此許可證僅適用於本應用程序的源代碼，而不適用於 Mod 文件本身，也不適用於原版《玩具總動員 2》的遊戲文件。您可以自由分發本應用程序的任何修改版本（換句話說，即其源代碼），無論是否用於商業用途，但如果您這樣做，您的修改版本本身必須保留 GNU GPL v3 許可證，以便繼續尊重軟件自由（這是強傳染性開源的核心原則）。點擊上方的許可證鏈接可獲取更多信息。",
+  "credits_title": "致謝"
+}

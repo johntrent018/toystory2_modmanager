@@ -1,0 +1,28 @@
+{
+  "intro": {
+    "logo_activision": "Activisionin logo",
+    "logo_disney_interactive": "Disney Interactiven logo",
+    "travellers_tales": "Travellers Talesin logo",
+    "pixar_aliens_ts2": "Ensimmäinen traileri (Pixar, muukalaiset, Toy Story 2)"
+  },
+  "movie_bits": {
+    "al_stealing_woody": "Taso 1 - Al varastaa Woodyn",
+    "toy_gang_leaves_house": "Taso 2 - Lelujoukko jättää talon",
+    "rex_playing_game": "Taso 3 (Bonus) - Rex pelaa peliä",
+    "toy_gang_across_street_night": "Taso 4 - Lelujoukko ylittää kadun yöllä",
+    "woody_meets_jesse": "Taso 5 - Woody tapaa Jessien",
+    "road_accident": "Taso 6 (Bonus) - Liikenneonnettomuus",
+    "toy_gang_enters_atb": "Taso 7 - Lelujoukko menee Alin lelulatoliiteriin",
+    "buzz_meets_buzz": "Taso 8 - Buzz tapaa Buzzin",
+    "buzz_leaves_atb_zurg": "Taso 9 (Bonus) - Buzz lähtee lelulatoliiteristä (Zurg)",
+    "toy_gang_climb_elevator": "Taso 10 - Lelujoukko nousee hississä",
+    "woody_playing_with_jesse": "Taso 11 - Woody leikkii Jessien kanssa",
+    "zurg_confronts_buzz": "Taso 12 - Zurg kohtaa Buzzin",
+    "buzz_drives_car": "Taso 12 (Bonus) - Buzz ajaa autoa",
+    "toy_gang_enters_airport": "Taso 13 - Lelujoukko menee lentokentälle",
+    "saving_jesse": "Taso 14 - Pelasta Jessie",
+    "stinky_pete_defeated": "Taso 15 (Bonus 1) - Pahan pojan Pete on voitettu",
+    "jumping_off_plane": "Taso 15 (Bonus 2) - Hyppy koneesta",
+    "happy_ending": "Loppuvideo"
+  }
+}

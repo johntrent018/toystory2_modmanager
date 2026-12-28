@@ -1,0 +1,14 @@
+{
+  "game_path": {
+    "title": "Pelin asennuskansio",
+    "help": "Määritä Toy Story 2 -pelin asennuskansio: se, joka sisältää suoraan « data »-kansion. Tätä tarvitaan modien käyttöönottamiseksi tai käytöstä poistamiseksi (ei niiden luomiseen).",
+    "dialog_title": "Valitse pelin asennuskansio",
+    "status_valid": "✔ Kelvollinen kansio: modeja voidaan ottaa käyttöön ja poistaa käytöstä.",
+    "status_invalid": "✘ Kelvollista kansiota ei ole määritetty: modeja ei voida ottaa käyttöön eikä poistaa käytöstä.",
+    "invalid_selection": "Tämä kansio ei sisällä « data »-alikansiota. Valitse pelin asennuskansio (se, joka sisältää « data »-kansion)."
+  },
+  "language": {
+    "title": "Ensisijainen kieli",
+    "help": "Käyttöliittymän kieli (otetaan käyttöön välittömästi). Tämä on myös luomiesi modien oletuskieli. Voit myöhemmin lisätä nimen, kuvauksen ja varoituksen käännöksiä « Luo modi » -välilehdeltä. Modi, jota ei ole saatavilla omalla kielelläsi, näytetään englanniksi, jos se sisältää sen, muussa tapauksessa omalla oletuskielellään."
+  }
+}
