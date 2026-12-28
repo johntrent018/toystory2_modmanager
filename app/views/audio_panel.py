@@ -531,27 +531,30 @@ class AudioPanel(ttk.Frame):
         self._update_spoken_language(item, path)
 
     def _update_spoken_language(self, item: _Row, wav_path: Path | None) -> None:
-        """Si le .wav d'origine est dans une AUTRE langue que le jeu : drapeau de cette langue + ce que dit le .wav
-        DANS cette langue. Sinon : description normale. Ne fait rien pour les sons sans empreintes MD5.
-        If the original .wav is in another language than the game: show that language's flag and what the .wav says in it.
+        """Affiche la réplique dans la langue de la VOIX (celle du .wav), pas dans celle de l'interface. Si la voix n'est pas
+        dans la langue du jeu : drapeau de sa langue à gauche. Ne fait rien pour les sons sans empreintes MD5.
+        Show the line in the language of the VOICE (the .wav's), not the interface's; add a flag if it is not the game's.
         """
         if not item.resource.lang_md5 or item.description is None:
             return
-        code = spoken_language(item.resource, wav_path, self._controller.game_exe_language())
-        if code is None:
+        spoken = spoken_language(item.resource, wav_path, self._controller.game_exe_language())
+        if spoken is None:                                          # langue du jeu inconnue et voix non identifiée
             item.description.configure(text=item.default_text)
             if item.flag_label is not None:
                 item.flag_label.pack_forget()
             return
         key = ".".join(item.resource.category) + "." + item.resource.key
-        text = self._lang.text_in(code, key) or item.default_text   # texte dans la langue du .wav (à défaut : le nôtre)
-        flag = flag_image(code, FLAG_HEIGHT)
-        if flag is None:                                            # pas de drapeau disponible : on écrit le code de langue
-            if item.flag_label is not None:
-                item.flag_label.pack_forget()
-            item.description.configure(text=f"[{code}] {text}")
+        text = self._lang.text_in(spoken.code, key) or item.default_text   # texte dans la langue de la voix (à défaut : le nôtre)
+        flag = flag_image(spoken.code, FLAG_HEIGHT) if spoken.foreign else None
+        if item.flag_label is not None and not (spoken.foreign and flag is not None):
+            item.flag_label.pack_forget()
+        if not spoken.foreign:                                      # voix dans la langue du jeu : texte seul
+            item.description.configure(text=text)
             return
-        tip = self._lang.t("audio_panel.spoken_in", language=self._lang.language_name(code))
+        if flag is None:                                            # voix étrangère sans drapeau disponible : on écrit le code
+            item.description.configure(text=f"[{spoken.code}] {text}")
+            return
+        tip = self._lang.t("audio_panel.spoken_in", language=self._lang.language_name(spoken.code))
         if item.flag_label is None:
             item.flag_label = tk.Label(item.description_frame, background=self._background, borderwidth=0)
             item.flag_tooltip = Tooltip(item.flag_label, tip)
