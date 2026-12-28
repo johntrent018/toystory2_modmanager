@@ -1,30 +1,30 @@
 {
-  "resource_types": {
-    "levels": "Уровни",
-    "musics": "Музыка",
-    "sfx": "Звуковые эффекты",
-    "screens": "Экраны",
-    "cutscenes": "Кат-сцены",
-    "dialogues": "Диалоги"
-  },
-  "resource_item": {
-    "levels": "Уровень",
-    "screens": "Экран",
-    "musics": "Музыка",
-    "cutscenes": "Кат-сцена"
-  },
-  "resource_groups": {
-    "musics": {
-      "levels": "Уровни",
-      "others": "Другая музыка"
+    "resource_types": {
+        "levels": "Уровни",
+        "musics": "Музыка",
+        "sfx": "Звуковые эффекты",
+        "screens": "Экраны",
+        "cutscenes": "Видеоролики",
+        "texts": "Тексты"
     },
-    "cutscenes": {
-      "intro": "Вступление",
-      "movie_bits": "Фрагменты из фильма"
+    "resource_item": {
+        "levels": "Уровень",
+        "screens": "Экран",
+        "musics": "Музыкальная композиция",
+        "cutscenes": "Видеоролик"
     },
-    "screens": {
-      "misc": "Разные экраны",
-      "levels_loading": "Загрузка уровней"
+    "resource_groups": {
+        "musics": {
+            "levels": "Уровни",
+            "others": "Прочая музыка"
+        },
+        "cutscenes": {
+            "intro": "Вступление",
+            "movie_bits": "Фрагменты из мультфильма"
+        },
+        "screens": {
+            "misc": "Прочие экраны",
+            "loading_levels": "Экраны загрузки уровней"
+        }
     }
-  }
 }

@@ -1,138 +1,138 @@
 {
-    "_name": "Ennemis",
+    "_name": "Враги",
     "copter_robot": {
-        "_name": "Robot bleu qui vole",
-        "RobCoptr": "Hélice du robot",
-        "Rob2lasr": "Tirs du robot"
+        "_name": "Летающий синий робот",
+        "RobCoptr": "Винт робота",
+        "Rob2lasr": "Выстрелы робота"
     },
     "jumper": {
-        "_name": "Robot rouge qui bondit",
-        "RobBoing": "Saut du robot"
+        "_name": "Прыгающий красный робот",
+        "RobBoing": "Прыжок робота"
     },
     "lawnmower": {
-        "_name": "Tondeuse à gazon",
-        "Mower": "Bruit de la tondeuse"
+        "_name": "Газонокосилка",
+        "Mower": "Звук газонокосилки"
     },
     "zurgcar": {
-        "_name": "Voiture Zurg",
-        "buzjmp1": "À remplir"
+        "_name": "Машина Зурга",
+        "buzjmp1": ""
     },
     "flying_chicken": {
-        "_name": "Poulet volant",
-        "Lasrbeam": "Laser vert lent",
-        "Lasrburn": "Laser qui brûle la surface sur son passage"
+        "_name": "Летающий цыплёнок",
+        "Lasrbeam": "Медленный зелёный лазер",
+        "Lasrburn": "Лазер, прожигающий поверхность на своём пути"
     },
     "planebox": {
-        "_name": "Boîte à avions",
-        "ToyPlane": "Bruit de l'avion à réaction en vol"
+        "_name": "Коробка с самолётиками",
+        "ToyPlane": "Звук летящего реактивного самолётика"
     },
     "zurgboat": {
-        "_name": "Bâteau Zurg"
+        "_name": "Катер Зурга"
     },
     "zurg_soldier": {
-        "_name": "Soldat de Zurg",
-        "buzjmp1": "À remplir"
+        "_name": "Солдат Зурга",
+        "buzjmp1": ""
     },
     "snake": {
-        "_name": "Serpent à sonnette",
-        "SnakeHis": "Sifflement du serpent à sonnette"
+        "_name": "Гремучая змея",
+        "SnakeHis": "Шипение гремучей змеи"
     },
     "vulture": {
-        "_name": "Vautour",
-        "VultFlap": "Battement d'ailes du vautour",
-        "VultSq1": "Vautour blessé",
-        "VultDie": "Vautour qui meurt"
+        "_name": "Гриф",
+        "VultFlap": "Взмахи крыльев грифа",
+        "VultSq1": "Гриф ранен",
+        "VultDie": "Гриф погибает"
     },
     "gunman": {
-        "_name": "Bandit",
-        "buzjmp1": "À remplir"
+        "_name": "Бандит",
+        "buzjmp1": ""
     },
     "tinrobot": {
-        "_name": "Robot en fer blanc",
-        "RobHit": "Robot qui subit des dégâts",
-        "RoboWhir": "Robot qui se déplace",
-        "RobWind": "Clé dans le dos du robot qui le remonte"
+        "_name": "Жестяной робот",
+        "RobHit": "Робот получает урон",
+        "RoboWhir": "Робот движется",
+        "RobWind": "Ключ на спине робота заводит его"
     },
     "zurgkite": {
-        "_name": "Cerf-volant Zurg",
-        "KiteBoss": "Rire du boss Cerf-Volant"
+        "_name": "Воздушный змей Зурга",
+        "KiteBoss": "Смех босса Воздушного змея"
     },
     "bomberplane": {
-        "_name": "Bombardier",
-        "FlyBy1": "Boss qui vole tout près de Buzz (1)",
-        "FlyBy2": "Boss qui vole tout près de Buzz (2)"
+        "_name": "Бомбардировщик",
+        "FlyBy1": "Босс пролетает вплотную к Баззу (1)",
+        "FlyBy2": "Босс пролетает вплотную к Баззу (2)"
     },
     "jackhammer": {
-        "_name": "Marteau-piqueur",
-        "DrilBos1": "Marteau-piqueur qui se déplace",
-        "DrilBos2": "Rire du boss Marteau-Piqueur"
+        "_name": "Отбойный молоток",
+        "DrilBos1": "Отбойный молоток движется",
+        "DrilBos2": "Смех босса Отбойного молотка"
     },
     "clowntop": {
-        "_name": "Toupie Clown",
-        "Clown2": "Rire du boss Toupie Clown"
+        "_name": "Юла-клоун",
+        "Clown2": "Смех босса Юлы-клоуна"
     },
     "slime_monster": {
-        "_name": "Monstre Poubelle",
-        "AllBoss": "Rire du boss",
-        "TrashLid": "Couvercle de la poubelle qui tombe au sol"
+        "_name": "Мусорный монстр",
+        "AllBoss": "Смех босса",
+        "TrashLid": "Крышка мусорного бака падает на землю"
     },
     "dinosaur": {
-        "_name": "Jouet dinosaure",
-        "DragBrF": "Le dinosaure crache des flammes",
-        "DragRrr": "Le dinosaure prend des dégâts"
+        "_name": "Игрушечный динозавр",
+        "DragBrF": "Динозавр извергает пламя",
+        "DragRrr": "Динозавр получает урон"
     },
     "buggybuzz": {
-        "_name": "Buzz l'éclair en Buggy",
-        "BuggyEng": "Moteur du Buggy du boss"
+        "_name": "Базз Лайтер на багги",
+        "BuggyEng": "Двигатель багги босса"
     },
     "laser_mothership": {
-        "_name": "Vaisseau-mère",
-        "AlienHum": "Le vaisseau-mère se déplace",
-        "AlienDie": "Le vaisseau-mère prend des dégâts",
-        "AlnBoss1": "Le vaisseau-mère rit quand il inflige des dégâts à Buzz",
-        "AlnPods": "Une capsule se détache du vaisseau-mère",
-        "AlnExpo": "Le vaisseau-mère explose"
+        "_name": "Корабль-матка",
+        "AlienHum": "Корабль-матка движется",
+        "AlienDie": "Корабль-матка получает урон",
+        "AlnBoss1": "Корабль-матка смеётся, когда наносит урон Баззу",
+        "AlnPods": "От корабля-матки отделяется капсула",
+        "AlnExpo": "Корабль-матка взрывается"
     },
     "spider_gunro": {
-        "_name": "Araignée",
-        "SpdrMove": "Boss araignée qui se déplace",
-        "SpdrRoar": "Boss araignée qui crie",
-        "SpidrDie": "Boss araignée qui meurt"
+        "_name": "Паук",
+        "SpdrMove": "Босс-паук движется",
+        "SpdrRoar": "Босс-паук рычит",
+        "SpidrDie": "Босс-паук погибает"
     },
     "outlaw": {
-        "_name": "Hors-la-loi",
-        "GunFire4": "Tir du hors-la-loi",
-        "GunFire5": "Tir du hors-la-loi (2)"
+        "_name": "Разбойник",
+        "GunFire4": "Выстрел разбойника",
+        "GunFire5": "Выстрел разбойника (2)"
     },
     "emperor_zurg": {
-        "_name": "Le maléfique empereur Zurg",
-        "ZurgShot": "Zurg tire des balles en plastique",
-        "USZURG01": "Buzz l'éclair : ta défaite sera ma plus grande victoire !",
-        "USZURG04": "Détruisez Buzz l'éclair !",
-        "USZURG06": "Je te tiens enfin, Buzz l'éclair !",
-        "USZURG07": "Ah ah ah ah ! Je serais bientôt maître de l'univers !",
-        "USZURG10": "Aaaaah !!!",
-        "USZURG12": "Je me vengerais !!!",
-        "USZURG13": "Ooo-aah !!!",
-        "USZURG16": "Attrapez-moi ce Buzz l'éclair !"
+        "_name": "Коварный император Зург",
+        "ZurgShot": "Зург стреляет пластиковыми шариками",
+        "USZURG01": "Базз Лайтер: твоё поражение станет моей величайшей победой!",
+        "USZURG04": "Уничтожить Базза Лайтера!",
+        "USZURG06": "Наконец-то ты попался, Базз Лайтер!",
+        "USZURG07": "Ха-ха-ха-ха! Скоро я стану властелином вселенной!",
+        "USZURG10": "Аааааа!!!",
+        "USZURG12": "Я отомщу!!!",
+        "USZURG13": "Ууу-аа!!!",
+        "USZURG16": "Схватить этого Базза Лайтера!"
     },
     "stinkypete": {
-        "_name": "Papy Pépite",
-        "USPROS02": "Choppez-le, les gars !",
-        "USPROS03": "Aaaaarrgh !",
-        "USPROS05": "Fiche nous la paix !",
-        "USPROS07": "Jouet de l'espace à la noix !",
-        "USPROS09": "Amuse toi avec ça, espèce de... de jouet !",
-        "USPROS10": "C'est pas des façons de traiter un jouet de collection",
-        "USPROS12": "Allez, rentre dans ton coffre à jouets, va !",
-        "USPROS17": "Aïe !",
-        "USPROS19": "Arrête !",
-        "USPROS20": "Assez !",
-        "USPROS27": "Ah ah ah ah ah ah !",
-        "PickAxe": "Bruit du coup de pioche"
+        "_name": "Вонючка Пит",
+        "USPROS02": "Хватайте его, ребята!",
+        "USPROS03": "Аааааргх!",
+        "USPROS05": "Оставь нас в покое!",
+        "USPROS07": "Жалкая космическая игрушка!",
+        "USPROS09": "Поиграй-ка с этим, жалкая... игрушка!",
+        "USPROS10": "Нельзя так обращаться с коллекционной игрушкой",
+        "USPROS12": "А ну, полезай обратно в свой ящик с игрушками!",
+        "USPROS17": "Ай!",
+        "USPROS19": "Прекрати!",
+        "USPROS20": "Хватит!",
+        "USPROS27": "Ха-ха-ха-ха-ха-ха!",
+        "PickAxe": "Звук удара киркой"
     },
     "blacksmith": {
-        "_name": "Maréchal ferrant",
-        "buzjmp1": "À remplir"
+        "_name": "Кузнец",
+        "buzjmp1": ""
     }
 }

@@ -1,10 +1,11 @@
 {
   "misc": {
-    "intro_choose_resolution": "Запуск игры - Выбор разрешения",
-    "bonus_movie_awarded": "Бонусный фильм разблокирован",
-    "boss_defeated": "Босс побежден",
-    "congrats_50tokens": "Получено 50 жетонов",
+    "intro_choose_resolution": "Запуск игры — Выбор разрешения",
+    "bonus_movie_awarded": "Бонусный ролик разблокирован",
+    "boss_defeated": "Босс побеждён",
+    "congrats_50tokens": "Собрано 50 жетонов",
     "game_won": "Игра пройдена",
     "loading": "Загрузка"
-  }
+  },
+	"loading_levels_label": "{level}"
 }

@@ -1,100 +1,100 @@
 {
-    "_name": "Niveaux",
+    "_name": "Уровни",
     "common": {
-        "_name": "Effets sonores communs à tous les niveaux",
+        "_name": "Общие звуковые эффекты для всех уровней",
         "hud": {
-            "_name": "Affichage Tête Haute",
-            "50coins": "50 pièces récoltées sur l'ATH",
-            "TextBox1": "Boîte de dialogue qui apparaît",
-            "TextBox2": "Boîte de dialogue qui disparaît",
-            "GenBeep4": "Scroll dans le menu de pause"
+            "_name": "Интерфейс (HUD)",
+            "50coins": "Собрано 50 монет на индикаторе (HUD)",
+            "TextBox1": "Появление диалогового окна",
+            "TextBox2": "Исчезновение диалогового окна",
+            "GenBeep4": "Прокрутка в меню паузы"
         },
         "others": {
-            "_name": "Autres sons",
-            "PzzaTokn": "Jeton Pizza Planet qui apparaît",
-            "ClokTick": "Tic-tac rapide du chronomètre de la course",
-            "Elecbuzz": "Courant électrique qui circule",
-            "PlankDrp": "Planche de bois qui tombe",
-            "GenBeep6": "Tic des jetons Pizza Planet qui apparaissent dans l'écran de bilan de fin du niveau"
+            "_name": "Прочие звуки",
+            "PzzaTokn": "Появление жетона «Планеты Пицца»",
+            "ClokTick": "Быстрое тиканье таймера гонки",
+            "Elecbuzz": "Прохождение электрического тока",
+            "PlankDrp": "Падение деревянной доски",
+            "GenBeep6": "Звук подсчёта жетонов «Планеты Пицца» на экране итогов уровня"
         }
     },
     "1": {
-        "Level01": "Bruitages sur l'écran de choix du niveau",
-        "SheepBaa": "Bêlement des moutons",
-        "ElecDril": "Perceuses dans le garage",
-        "ElecSaw": "Scies dans le garage"
+        "Level01": "Звуки на экране выбора уровня",
+        "SheepBaa": "Блеяние овец",
+        "ElecDril": "Дрели в гараже",
+        "ElecSaw": "Пилы в гараже"
     },
     "2": {
-        "Level02": "Bruitages sur l'écran de choix du niveau",
-        "SoldrHuh": "Cri d'un petit soldat",
-        "SoldrYes": "Petit soldat récolté",
-        "Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
-        "Mower": "Tondeuse à gazon"
+        "Level02": "Звуки на экране выбора уровня",
+        "SoldrHuh": "Крик солдатика",
+        "SoldrYes": "Солдатик подобран",
+        "Inflate": "Надувание утиного круга (и шариков на 5-м уровне?)",
+        "Mower": "Газонокосилка"
     },
     "3": {
-        "Level03": "Bruitages sur l'écran de choix du niveau",
-        "BiPlane": "Avion qui vole normalement"
+        "Level03": "Звуки на экране выбора уровня",
+        "BiPlane": "Обычный полёт самолёта"
     },
     "4": {
-        "Level04": "Bruitages sur l'écran de choix du niveau",
-        "PistonUp": "Pistons qui remontent",
-        "PistonDn": "Pistons qui écrasent"
+        "Level04": "Звуки на экране выбора уровня",
+        "PistonUp": "Поршни поднимаются",
+        "PistonDn": "Поршни опускаются и давят"
     },
     "5": {
-        "Level05": "Bruitages sur l'écran de choix du niveau",
-        "DuckQuak": "Canard (Maman + bébés)",
-        "Ballon": "Ballons de baudruche qui se gonflent"
+        "Level05": "Звуки на экране выбора уровня",
+        "DuckQuak": "Утка (мама + утята)",
+        "Ballon": "Надувание воздушных шариков"
     },
     "6": {
-        "Level06": "Bruitages sur l'écran de choix du niveau",
-        "BigWind": "Bruits du vent (dans le niveau)"
+        "Level06": "Звуки на экране выбора уровня",
+        "BigWind": "Звуки ветра (на уровне)"
     },
     "7": {
-        "Level07": "Bruitages sur l'écran de choix du niveau",
-        "ChickSqk": "Bébé Poussin",
-        "BBronco": "Bruit de traction de la botte de paille motorisée",
-        "BaskBall": "Ballon de basket qui rebondit",
-        "TennisBl": "Balle de tennis tirée",
-        "SkBoard": "Skateboard qui roule"
+        "Level07": "Звуки на экране выбора уровня",
+        "ChickSqk": "Цыплёнок",
+        "BBronco": "Звук тяги моторизованного тюка сена",
+        "BaskBall": "Отскок баскетбольного мяча",
+        "TennisBl": "Выстрел теннисным мячом",
+        "SkBoard": "Езда скейтборда"
     },
     "8": {
-        "Level08": "Bruitages sur l'écran de choix du niveau",
-        "USALI01": "Oooooh !",
-        "USALI02": "Aaaaah !",
-        "Vidgame1": "Bruit n°1 dees bornes d'arcade",
-        "Vidgame2": "Bruit n°2 dees bornes d'arcade",
-        "Vidgame3": "Bruit n°3 dees bornes d'arcade"
+        "Level08": "Звуки на экране выбора уровня",
+        "USALI01": "Ооооо!",
+        "USALI02": "Ааааа!",
+        "Vidgame1": "Звук игровых автоматов №1",
+        "Vidgame2": "Звук игровых автоматов №2",
+        "Vidgame3": "Звук игровых автоматов №3"
     },
     "9": {
-        "Level09": "Bruitages sur l'écran de choix du niveau"
+        "Level09": "Звуки на экране выбора уровня"
     },
     "10": {
-        "Level10": "Bruitages sur l'écran de choix du niveau",
-        "MouseSqk": "Bruit des souriceaux",
-        "LiftLoop": "Ascenseur qui bouge",
-        "LIFTSTOP": "Ascenseur qui s'arrête"
+        "Level10": "Звуки на экране выбора уровня",
+        "MouseSqk": "Писк мышат",
+        "LiftLoop": "Лифт движется",
+        "LIFTSTOP": "Лифт останавливается"
     },
     "11": {
-        "Level11": "Bruitages sur l'écran de choix du niveau",
-        "RabChomp": "Bruit de mâchouille des lapins",
-        "Cannon": "Boulet de canon tiré",
-        "ToyTrain": "Train qui siffle",
-        "BathWatr": "Le niveau de l'eau change dans la salle de bain"
+        "Level11": "Звуки на экране выбора уровня",
+        "RabChomp": "Чавканье кроликов",
+        "Cannon": "Выстрел пушечным ядром",
+        "ToyTrain": "Гудок поезда",
+        "BathWatr": "Изменение уровня воды в ванной"
     },
     "12": {
-        "Level12": "Bruitages sur l'écran de choix du niveau"
+        "Level12": "Звуки на экране выбора уровня"
     },
     "13": {
-        "Level13": "Bruitages sur l'écran de choix du niveau",
-        "PickAxe": "Pioche de Papy Pépite"
+        "Level13": "Звуки на экране выбора уровня",
+        "PickAxe": "Кирка Вонючки Пита"
     },
     "14": {
-        "Level14": "Bruitages sur l'écran de choix du niveau",
-        "Proplane": "Bruit de l'avion qui tourne en rond",
-        "Helicopt": "Bruit de l'hélicoptère",
-        "Thunder": "Bruit de la foudre"
+        "Level14": "Звуки на экране выбора уровня",
+        "Proplane": "Звук самолёта, кружащего по кругу",
+        "Helicopt": "Звук вертолёта",
+        "Thunder": "Раскат грома"
     },
     "15": {
-        "Level15": "Bruitages sur l'écran de choix du niveau"
+        "Level15": "Звуки на экране выбора уровня"
     }
 }

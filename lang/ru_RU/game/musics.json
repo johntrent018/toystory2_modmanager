@@ -1,11 +1,11 @@
 {
   "others": {
     "credits": "Титры",
-    "level_complete": "Уровень завершен",
+    "level_complete": "Уровень пройден",
     "miniboss": "Мини-босс",
     "race": "Гонка",
     "gameover": "Конец игры",
-    "titlescreen": "Титульный экран",
+    "titlescreen": "Главный экран",
     "menus": "Меню"
   }
 }
