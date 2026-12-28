@@ -143,9 +143,30 @@
     },
     "sergeant": {
         "_icon": "assets/icons/characters/sarge.webp",
-        "ussarg01": "data/sfx/ussarg01.wav",
-        "ussarg05": "data/sfx/ussarg05.wav",
-        "ussarg07": "data/sfx/ussarg07.wav"
+        "ussarg01": {
+            "_path": "data/sfx/ussarg01.wav",
+            "lang_hash_md5": {
+                "fr_FR": "fceee0a7c409fa5a13ad9e4c6b8bd939",
+                "en_US": "19d161890e3663d4f3336d7256fc37f0",
+                "ru_RU": "7e8c076c81a051c1fafa2a6f9b710168"
+            }
+        },
+        "ussarg05": {
+            "_path": "data/sfx/ussarg05.wav",
+            "lang_hash_md5": {
+                "fr_FR": "5fd196ff9a661ed0ce23fbc9615418fd",
+                "en_US": "27fcde65c7e4e75a414a8f1ec1635d2f",
+                "ru_RU": "026c1454f68d03baed872424a1f6c4aa"
+            }
+        },
+        "ussarg07": {
+            "_path": "data/sfx/ussarg07.wav",
+            "lang_hash_md5": {
+                "fr_FR": "2fb7bf9eafbf88f16d6375089138ad44",
+                "en_US": "6a9f6720ef4e4433c25876910bf87222",
+                "ru_RU": "981b5a3e4934aa02dd2e60c904c7baf7"
+            }
+        }
     },
     "slinky": {
         "_icon": "assets/icons/characters/slinky.webp",
