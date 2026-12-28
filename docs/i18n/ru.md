@@ -183,16 +183,19 @@ Unlike Arabic, *Toy Story 2: Buzz Lightyear to the Rescue!* (1999) had an offici
 
 ---
 
-### 3.10. Resource Types & Audio Panel (`resources.json` & `audio_panel.json`)
+### 3.10. Resource Types (`resources.json`)
 
 | Key | French (Source) | Russian (`ru_RU`) | LQA / Adaptation Notes |
 | :--- | :--- | :--- | :--- |
+| `resource_types.levels` | Niveaux | Уровни | Plural nominative. |
 | `resource_types.musics` | Musiques | Музыка | Uncountable collective noun in Russian. |
+| `resource_types.sfx` | Effets sonores | Звуковые эффекты | Standard audio term. |
+| `resource_types.screens` | Écrans | Экраны | Plural nominative. |
+| `resource_types.cutscenes` | Cinématiques | Видеоролики | Standard gaming term for cutscenes. |
+| `resource_types.texts` | Textes | Тексты | Plural nominative. |
 | `resource_item.musics` | Musique | Музыкальная композиция | Uses `Музыкальная композиция` (music track) because `Музыка` cannot be counted directly in Russian. |
 | `resource_groups.cutscenes.movie_bits` | Extraits du film | Фрагменты из мультфильма | Uses `мультфильма` (animated movie) rather than `фильма` (live-action movie). |
-| `sfx_panel.hint` | Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono). | Прослушайте звук в плеере, а затем замените его файлом .wav (игра плохо поддерживает стерео: лучше использовать моно). | Keeps `.wav` and standard Russian audio terms (`стерео`, `моно`). |
-| `player.play` / `player.replay` | Lecture / Réécouter | Воспроизвести / Повтор | Concise Russian media player button labels. |
-| `audio_panel.spoken_in` | Voix dans une autre langue que celle du jeu : {language} | Озвучка на другом языке (отличном от языка игры): {language} | Uses `Озвучка` (voice-over/dubbing), standard among Russian gamers and modders. |
+
 
 ### 3.11. Mod List Tab (`mod_list.json`)
 
@@ -251,3 +254,14 @@ Unlike Arabic, *Toy Story 2: Buzz Lightyear to the Rescue!* (1999) had an offici
 | `about.developed_by` | Application développée par {author} ({handle}). | Разработчик приложения: {author} ({handle}). | Clean, gender-neutral attribution format in Russian. |
 | `about.license_note` | ...quelle que soit son utilisation commerciale... (c'est le principe essentiel du copyleft)... | ...как в некоммерческих, так и в коммерческих целях... (это главный принцип копилефта)... | Idiomatic Russian legal phrasing for commercial/non-commercial distribution and standard transliteration `копилефт` (*Copyleft*). |
 | `about.credits_title` | Crédits | Авторы и благодарности | Natural Russian "Credits & Acknowledgments" section title. |
+
+### 3.16. Audio & SFX Panel (`audio.json`)
+
+| Key | French (Source) | Russian (`ru_RU`) | LQA / Adaptation Notes |
+| :--- | :--- | :--- | :--- |
+| `sfx_panel.hint` | Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono). | Прослушайте звук в плеере, а затем замените его файлом .wav (игра плохо поддерживает стерео: лучше использовать моно). | Keeps `.wav` and standard Russian audio terms (`стерео`, `моно`). |
+| `player.play` / `pause` / `replay` | Lecture / Pause / Réécouter | Воспроизвести / Пауза / Повтор | Concise Russian media player button labels. |
+| `audio_panel.col_original` / `col_modified` | Ressource d'origine / Ressource modifiée | Исходный ресурс / Изменённый ресурс | Harmonized with `Исходный файл` (`errors.json`) and `Изменённые ресурсы` (`create_mod.json`). |
+| `audio_panel.hint_musics` | Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum. | Прослушайте музыку в плеере, а затем замените её файлом .wav длительностью не более 5 минут. | Preserves `.wav` and 5-minute constraint clearly. |
+| `audio_panel.expand_all` / `collapse_all` | Tout déplier / Tout replier | Развернуть всё / Свернуть всё | Standard Russian tree-view UI controls. |
+| `audio_panel.spoken_in` | Voix dans une autre langue que celle du jeu : {language} | Озвучка на другом языке (отличном от языка игры): {language} | Uses `Озвучка` (voice-over/dubbing), standard among Russian gamers and modders, and preserves `{language}`. |

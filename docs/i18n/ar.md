@@ -257,3 +257,13 @@ Because *Toy Story 2: Buzz Lightyear to the Rescue!* (1999) never received an of
 | `about.license_name` | Licence publique GNU GPL v3 | رخصة جنو العمومية الإصدار 3 (GNU GPL v3) | Official FSF Arabic name (`رخصة جنو العمومية`). |
 | `about.license_note` | ...quelle que soit son utilisation commerciale... (c'est le principe essentiel du copyleft)... | ...سواء أكان ذلك لأغراض تجارية أم غير تجارية... (وهو المبدأ الأساسي للحقوق المتروكة - Copyleft)... | Clarifies commercial/non-commercial scope legally and uses official Arabic term `الحقوق المتروكة` for *Copyleft*. |
 | `about.credits_title` | Crédits | فريق العمل والشكر والتقدير | Natural Arabic credits section title. |
+
+### 3.16. Audio & SFX Panel (`audio.json`)
+
+| Key | French (Source) | Arabic (`ar`) | LQA / Adaptation Notes |
+| :--- | :--- | :--- | :--- |
+| `sfx_panel.hint` | Écoutez un son avec le lecteur, puis remplacez-le par un fichier .wav (le jeu gère mal le stéréo : préférez un son mono). | استمع إلى الصوت باستخدام المشغّل، ثم استبدله بملف .wav (اللعبة لا تدعم الصوت الستيريو جيدًا: يُفضّل استخدام صوت أحادي Mono). | Includes `(Mono)` for audio export clarity and preserves `.wav`. |
+| `player.play` / `pause` / `replay` | Lecture / Pause / Réécouter | تشغيل / إيقاف مؤقت / إعادة التشغيل | Standard Arabic media player button labels. |
+| `audio_panel.col_modified` | Ressource modifiée | المورد المعدّل | Harmonized with `الموارد المعدّلة` (with *shadda*). |
+| `audio_panel.hint_musics` | Écoutez une musique avec le lecteur, puis remplacez-la par un fichier .wav de 5 minutes maximum. | استمع إلى المقطوعة الموسيقية باستخدام المشغّل، ثم استبدلها بملف .wav بمدة لا تتجاوز 5 دقائق. | Uses `المقطوعة الموسيقية` for countable music tracks. |
+| `audio_panel.spoken_in` | Voix dans une autre langue que celle du jeu : {language} | الأداء الصوتي بلغة مختلفة عن لغة اللعبة: {language} | Uses `الأداء الصوتي` (voice-over/dubbing) and preserves `{language}`. |
