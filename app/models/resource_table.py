@@ -130,6 +130,13 @@ class Resource:
     key: str                   # nom de la ressource dans le JSON, ex. "3" ou "menus"
     game_path: Path            # chemin du fichier, relatif à la racine du jeu
     icon: str | bool | None = None  # icône PROPRE à cette ressource (chemin) ; False = aucune ; None = celle du groupe
+    lang_md5: tuple[tuple[str, str], ...] = ()  # (langue, empreinte MD5 du .wav dans cette langue), ex. (("fr_FR", "ab12…"),)
+
+    def languages_for_md5(self, digest: str) -> list[str]:
+        """Langues dont l'empreinte MD5 est `digest` (plusieurs si le même .wav sert à plusieurs langues).
+        Languages whose MD5 is `digest` (several if the same .wav is shared).
+        """
+        return [language for language, known in self.lang_md5 if known == digest.lower()]
 
     @property
     def id(self) -> ResourceId:
@@ -220,19 +227,24 @@ class ResourceTable:
                     self._icons[category] = value
                 continue
             if isinstance(value, dict) and isinstance(value.get("_path"), str):
-                self._add(category, key, value["_path"], value.get("_icon"))
+                self._add(category, key, value["_path"], value.get("_icon"), value.get("lang_hash_md5"))
             elif isinstance(value, dict):
                 self._walk(value, category + (key,))  # un sous-objet = un sous-dossier
             elif isinstance(value, str):
                 self._add(category, key, value, None)
 
-    def _add(self, category: tuple[str, ...], key: str, path_text: str, icon: object) -> None:
-        """Enregistre une ressource après avoir vérifié son chemin. / Register a resource after checking its path."""
+    def _add(self, category: tuple[str, ...], key: str, path_text: str, icon: object, lang_hashes: object = None) -> None:
+        """Enregistre une ressource après avoir vérifié son chemin. / Register a resource after checking its path.
+
+        `lang_hashes` : l'objet "lang_hash_md5" du JSON ({"fr_FR": "<md5>", …}) ; les entrées invalides sont ignorées.
+        """
         game_path = Path(path_text)
         if game_path.is_absolute() or ".." in game_path.parts:
             raise ValueError(f"Chemin de ressource non autorisé dans {GAME_DIR} : {path_text!r}")
         own_icon = icon if isinstance(icon, str) or icon is False else None  # texte = icône ; false = aucune ; sinon héritée
-        self._resources[(category, key)] = Resource(category, key, game_path, own_icon)
+        hashes = tuple((str(language), digest.strip().lower()) for language, digest in lang_hashes.items()
+                       if isinstance(digest, str) and digest.strip()) if isinstance(lang_hashes, dict) else ()
+        self._resources[(category, key)] = Resource(category, key, game_path, own_icon, hashes)
 
     @classmethod
     def load(cls) -> "ResourceTable":

@@ -174,6 +174,7 @@ class LanguageManager:
         self.language = self.preferred_language  # langue actuelle de l'interface
         self._translations = self._texts_for(self.language)
         self._missing_reported: set[str] = set()  # clés déjà signalées (une seule alerte par clé)
+        self._other_languages: dict[str, LanguageTexts] = {}  # textes des AUTRES langues, lus à la demande
 
     # ------------------------------------------------------------- langues
 
@@ -246,6 +247,21 @@ class LanguageManager:
     def has(self, key: str) -> bool:
         """Cette clé existe-t-elle (langue courante ou langue de secours) ? / Does this key exist?"""
         return self._translations.lookup(key) is not None or self._fallback.lookup(key) is not None
+
+    def text_in(self, code: str, key: str) -> str | None:
+        """Le texte d'une clé dans une AUTRE langue que celle de l'interface (None si la langue ou la clé n'existe pas).
+        Text of a key in ANOTHER language than the interface's (None if the language or the key does not exist).
+
+        Sert à afficher ce que dit un .wav dans sa langue (ex. une réplique française dans un jeu américain).
+        Aucun texte de secours : un texte absent doit rester absent, pour que l'appelant le sache.
+        """
+        if code not in self._available:
+            return None
+        if code == self.language:
+            return self._translations.lookup(key)
+        if code not in self._other_languages:
+            self._other_languages[code] = self._texts_for(code)
+        return self._other_languages[code].lookup(key)
 
     def level_label(self, number: int) -> str:
         """Libellé d'un niveau, ex. "4. Le chantier". / Level label."""

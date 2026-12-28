@@ -16,6 +16,7 @@ import tkinter as tk
 from dataclasses import dataclass, field
 from tkinter import filedialog, messagebox, ttk
 from tkinter import font as tkfont
+from pathlib import Path
 
 from PIL import Image, ImageTk
 
@@ -25,7 +26,9 @@ from app.language_manager import LanguageManager
 from app.models.audio import PreviewPlayer, default_backend, format_time
 from app.models.resource_table import Resource, get_resources
 from app.views.audio_layout import AudioEntry, build_audio_entries, missing_texts
-from app.views.widgets import IconButton, ScrollableFrame
+from app.views.widgets import IconButton, ScrollableFrame, Tooltip
+from app.models.audio_language import spoken_language
+from app.views.exe_info import flag_image
 
 ICON_SIZE = 24          # taille de l'icône de l'entité qui émet le son
 BASE_X = 8              # marge gauche des groupes de plus haut niveau (alignés à gauche)
@@ -37,6 +40,8 @@ PLAYING_ICON = {"playing": "pause", "finished": "refresh"}  # icône du bouton s
 PREFETCH_BATCH = 12     # lignes préparées par « tour » d'arrière-plan
 BUILD_BUDGET = 0.03     # secondes de construction de groupes par « tour » pour « Tout déplier »
 COLUMNS = 4             # description | origine | modifiée | action
+FLAG_HEIGHT = 14        # hauteur du drapeau de langue affiché à gauche d'une réplique
+FLAG_SPACE = 26         # largeur réservée pour ce drapeau dans la description
 
 # Largeurs des colonnes en pixels. Elles sont FIXES : ni le contenu affiché, ni les groupes dépliés ne les changent
 # (les textes trop longs passent à la ligne ou sont raccourcis). Seule la colonne « description » s'élargit avec la fenêtre.
@@ -95,7 +100,6 @@ class _Visual:
     ancestors: tuple[_Group, ...]
     row: "_Row | None" = None
 
-
 @dataclass
 class _Row:
     """Les widgets d'UNE ligne (un son). Le lecteur « modifié » n'est créé qu'au premier fichier choisi."""
@@ -111,7 +115,11 @@ class _Row:
     file_label: ttk.Label | None = None
     trash: IconButton | None = None
     source: object = None       # FileSource de remplacement actuellement pris en compte (ou None)
-
+    description: tk.Label | None = None        # texte de la description (nom ou réplique)
+    description_frame: tk.Frame | None = None  # cellule qui contient [icône][drapeau][description]
+    default_text: str = ""                     # texte dans la langue de l'interface
+    flag_label: tk.Label | None = None         # drapeau de la langue parlée (créé seulement si besoin)
+    flag_tooltip: Tooltip | None = None
 
 class AudioPanel(ttk.Frame):
     """Contenu d'un sous-onglet de sons (« sfx » ou « musics »). Vue passive : l'état est dans le contrôleur.
@@ -431,8 +439,11 @@ class AudioPanel(ttk.Frame):
         if holder:
             self._icon_holder(left, entry.icon).pack(side="left", anchor="n")
         wrap = max(90, COL_DESCRIPTION - indent - 4 - (ICON_SIZE + 6 if holder else 0) - 8)   # ne dépasse jamais la colonne
-        tk.Label(left, text=entry.text, background=self._background, anchor="w", justify="left",
-                 wraplength=wrap).pack(side="left", anchor="n", padx=(2, 0))
+        if resource.lang_md5:   # un drapeau de langue pourra s'afficher à gauche du texte : on lui réserve sa place
+            wrap = max(90, wrap - FLAG_SPACE)
+        description = tk.Label(left, text=entry.text, background=self._background, anchor="w", justify="left",
+                               wraplength=wrap)
+        description.pack(side="left", anchor="n", padx=(2, 0))
 
         original_frame = tk.Frame(grid, background=self._background)
         original_frame.grid(row=row, column=1, sticky="nw", padx=4, pady=2)
@@ -445,7 +456,8 @@ class AudioPanel(ttk.Frame):
         upload = ttk.Button(grid, text=t("sfx_panel.replace"), width=-10)
         upload.grid(row=row, column=3, sticky="ne", padx=(4, 8), pady=2)
 
-        item = _Row(resource, original, modified_cell, placeholder, upload)
+        item = _Row(resource, original, modified_cell, placeholder, upload,
+                    description=description, description_frame=left, default_text=entry.text)
         self._rows[resource.id] = item
         upload.configure(command=lambda r=item: self._choose_file(r))
         self._add_visual([left, original_frame, modified_cell, upload], group.chain if group else (), item)
@@ -513,8 +525,42 @@ class AudioPanel(ttk.Frame):
 
     def _load_original(self, item: _Row) -> None:
         item.original.loaded = True
-        item.original.player.load(self._controller.original_audio(item.resource))
+        path = self._controller.original_audio(item.resource)
+        item.original.player.load(path)
         self._after_load(item.original)
+        self._update_spoken_language(item, path)
+
+    def _update_spoken_language(self, item: _Row, wav_path: Path | None) -> None:
+        """Si le .wav d'origine est dans une AUTRE langue que le jeu : drapeau de cette langue + ce que dit le .wav
+        DANS cette langue. Sinon : description normale. Ne fait rien pour les sons sans empreintes MD5.
+        If the original .wav is in another language than the game: show that language's flag and what the .wav says in it.
+        """
+        if not item.resource.lang_md5 or item.description is None:
+            return
+        code = spoken_language(item.resource, wav_path, self._controller.game_exe_language())
+        if code is None:
+            item.description.configure(text=item.default_text)
+            if item.flag_label is not None:
+                item.flag_label.pack_forget()
+            return
+        key = ".".join(item.resource.category) + "." + item.resource.key
+        text = self._lang.text_in(code, key) or item.default_text   # texte dans la langue du .wav (à défaut : le nôtre)
+        flag = flag_image(code, FLAG_HEIGHT)
+        if flag is None:                                            # pas de drapeau disponible : on écrit le code de langue
+            if item.flag_label is not None:
+                item.flag_label.pack_forget()
+            item.description.configure(text=f"[{code}] {text}")
+            return
+        tip = self._lang.t("audio_panel.spoken_in", language=self._lang.language_name(code))
+        if item.flag_label is None:
+            item.flag_label = tk.Label(item.description_frame, background=self._background, borderwidth=0)
+            item.flag_tooltip = Tooltip(item.flag_label, tip)
+        else:
+            item.flag_tooltip.set_text(tip)
+        item.flag_label.configure(image=flag)
+        item.flag_label.image = flag                                # garder l'image en vie (piège de Tkinter)
+        item.flag_label.pack(side="left", before=item.description, padx=(2, 0))   # à gauche du texte
+        item.description.configure(text=text)
 
     def _load_modified(self, item: _Row) -> None:
         item.modified.loaded = True
