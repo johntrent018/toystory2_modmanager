@@ -102,6 +102,7 @@
             "_path": "data/sfx/USBOP02.wav",
             "lang_hash_md5": {
                 "fr_FR": "8480ca5743027e7df445cb19fecc3e24",
+                "en_GB": "b4d04830ff5e2d494df7bc7f38afd752",
                 "en_US": "b4d04830ff5e2d494df7bc7f38afd752",
                 "ru_RU": "1bf1eca5a607665fb78cff1460ff2b45"
             }
@@ -110,6 +111,7 @@
             "_path": "data/sfx/USBOP04.wav",
             "lang_hash_md5": {
                 "fr_FR": "ad31a5239b5decfeb2bc51654b977280",
+                "en_GB": "6dd4088669c18221e932545b224d8cce",
                 "en_US": "6dd4088669c18221e932545b224d8cce",
                 "ru_RU": "2184d80013c92a713784a69c7877c16e"
             }
