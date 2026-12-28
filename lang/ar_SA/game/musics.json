@@ -1,11 +1,11 @@
 {
   "others": {
     "credits": "قائمة المطورين",
-    "level_complete": "اكتمل المستوى",
-    "miniboss": "الزعيم الصغير",
+    "level_complete": "إنهاء المرحلة",
+    "miniboss": "الزعيم الفرعي",
     "race": "السباق",
-    "gameover": "شاشة الخسارة",
-    "titlescreen": "شاشة العنوان",
+    "gameover": "انتهاء اللعبة",
+    "titlescreen": "شاشة البداية",
     "menus": "القوائم"
   }
 }

@@ -1,20 +1,20 @@
 {
-  "_meta": {
-    "language_name": "العربية"
-  },
-  "app_data": {
-    "title": "مدير المودات – قصة لعبة 2 للكمبيوتر",
-    "tabs": {
-      "mod_list": "قائمة المودات",
-      "create_mod": "إنشاء مود",
-      "settings": "الإعدادات",
-      "help": "المساعدة",
-      "about": "حول البرنامج"
-    }
-  },
-  "common": {
-    "error": "خطأ",
-    "success": "نجاح",
-    "browse": "تصفح…"
-  }
+	"_meta": {
+		"language_name": "العربية"
+	},
+	"app_data": {
+		"title": "مدير المودات – Toy Story 2 PC",
+		"tabs": {
+			"mod_list": "قائمة المودات",
+			"create_mod": "إنشاء مود",
+			"settings": "الإعدادات",
+			"help": "مساعدة",
+			"about": "حول"
+		}
+	},
+	"common": {
+		"error": "خطأ",
+		"success": "تم بنجاح",
+		"browse": "استعراض…"
+	}
 }

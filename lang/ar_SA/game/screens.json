@@ -1,10 +1,11 @@
 {
   "misc": {
     "intro_choose_resolution": "تشغيل اللعبة - اختيار الدقة",
-    "bonus_movie_awarded": "تم فتح الفيلم الإضافي",
-    "boss_defeated": "تم هزيمة الزعيم",
-    "congrats_50tokens": "تم الحصول على 50 رمزًا",
+    "bonus_movie_awarded": "تم فتح المشهد الإضافي",
+    "boss_defeated": "تمت هزيمة الزعيم",
+    "congrats_50tokens": "تم الحصول على 50 قطعة تذكارية",
     "game_won": "تم إنهاء اللعبة",
-    "loading": "جاري التحميل"
-  }
+    "loading": "جارٍ التحميل"
+  },
+  "loading_levels_label": "{level}"
 }
