@@ -1,0 +1,11 @@
+{
+	"misc": {
+		"intro_choose_resolution": "Game launch - Resolution selection",
+		"bonus_movie_awarded": "Bonus movie awarded",
+		"boss_defeated": "Boss defeated",
+		"congrats_50tokens": "Congratulations on 50 tokens",
+		"game_won": "Game won",
+		"loading": "Loading"
+	},
+	"loading_levels_label": "{level}"
+}

@@ -1,0 +1,150 @@
+{
+    "_name": "Characters",
+    "buzz": {
+        "_name": "Buzz Lightyear",
+        "BuzstpL": "Buzz's footsteps",
+        "buzjmp1": "Buzz jumps",
+        "buzfall1": "Buzz falls",
+        "Splat": "Buzz falls into mud/sand",
+        "WetStepL": "Buzz walks in mud/sand",
+        "buzpush1": "Buzz pushes something",
+        "DragHevy": "Friction sound of the object pushed by Buzz",
+        "BuzClimb": "Buzz climbs a rope",
+        "Buzshake": "Buzz loses his balance",
+        "Buzskid": "Buzz runs and quickly changes direction",
+        "Buzwing": "Buzz deploys his wings",
+        "BuzSpin": "Buzz spins when blown into the air",
+        "BuzTSpin": "Buzz spins once",
+        "BuzWhirl": "Buzz's spin attack",
+        "BuzDizzy": "Buzz is all dizzy",
+        "BuzStomp": "Buzz jumps and stomps the ground",
+        "SprngJmp": "Buzz is catapulted",
+        "BuzLaser": "Buzz fires a regular red laser",
+        "LasrRic1": "Buzz's laser misses and ricochets",
+        "BuzPwrUp": "Buzz charges his shot",
+        "BuzYLasr": "Buzz fires a charged yellow laser",
+        "buzjmp3": "Buzz takes damage",
+        "buzdie1": "Buzz dies",
+        "Bootlnch": "Buzz is propelled by a Rocket Boot",
+        "bootloop": "Continuous Rocket Boot sound",
+        "BuzPole": "Buzz rides a zip line",
+        "CosShld": "Cosmic Shield sound",
+        "DiscFire": "Buzz fires a disc",
+        "GrapHook": "Grappling hook latches onto a target",
+        "GrapLoop": "Grappling hook pulls Buzz toward the target",
+        "GravBoot": "Hover Boots sound",
+        "UndrWatr": "Underwater ambient sound",
+        "BUZZINF": "To infinity and beyond!",
+        "Usbuz01": "Yaaaaah!",
+        "Usbuz04": "Greetings, Earthling!",
+        "Usbuz20": "There seems to be no sign of intelligent life anywhere.",
+        "Usbuz25": "Not today, Zurg!",
+        "Usbuz43": "Buzz Lightyear to Star Command. Come in, Star Command.",
+        "Usbuz47": "I am Buzz Lightyear, Space Ranger!",
+        "Usbuz49": "I am Buzz Lightyear. I come in peace.",
+        "Usbuz50": "I protect the galaxy from the threat of invasion from the evil Emperor Zurg, sworn enemy of the Galactic Alliance!",
+        "Usbuz51": "Don't stand in the way when I fire my laser.",
+        "Usbuz53": "To infinity and beyond!",
+        "Usbuz55": "You're mocking me, aren't you?",
+        "Usbuz57": "Be careful with that! It's extremely dangerous!",
+        "Usbuz64": "You are a sad, strange little man, and you have my pity.",
+        "Usbuz66": "Mayday, mayday! Come in, Star Command! Send reinforcements! Star Command, do you copy?",
+        "Usbuz79": "I've got a laser and I'll use it!",
+        "Usbuz80": "An agent of Zurg. That's for sure...",
+        "Usbuz81": "There's no time to lose!",
+        "Usbuz87": "It's Zurg!",
+        "Usbuzz01": "To infinity and beyond! (short version, weird pitch)"
+    },
+    "rex": {
+        "_name": "Rex",
+        "usrex01": "Hey, Buzz! Over here!",
+        "usrex04": "I know what you need to do!",
+        "usrex05": "Here's what you need to do!",
+        "usrex12": "Buzz! BUZZ!!!",
+        "usrex13": "Over here!!!",
+        "usrex14": "BUZZ!!!",
+        "usrex15": "Listen to this!",
+        "usrex20": "I know how to get the next token, Buzz!",
+        "usrex21": "Hey, Buzz! Want a hint?",
+        "Usrex22": "Whoa?! You got all the tokens!"
+    },
+    "hamm": {
+        "_name": "Hamm",
+        "USHAMM01": "Hey, hi Buzz!",
+        "USHAMM02": "Bu-uuzz!",
+        "USHAMM03": "Hey Buzz!",
+        "USHAMM04": "Buzz! Over here!",
+        "USHAMM05": "I could use some coins, Buzz!",
+        "USHAMM06": "Hi Buzz!",
+        "USHAMM17": "Oh, nice job! Here you go, Buzz!",
+        "USHAMM18": "Nice work, Buzz!"
+    },
+    "bopeep": {
+        "_name": "Bo Peep",
+        "USBOP02": "Hi, Buzz!",
+        "USBOP04": "Could you find my sheep?",
+        "USBOP05": "Thanks, Buzz!"
+    },
+    "rc": {
+        "_name": "RC",
+        "CarEngin": "RC driving",
+        "CarSkid": "RC skidding or turning a corner"
+    },
+    "mrpotatohead": {
+        "_name": "Mr. Potato Head",
+        "USMRP01": "Hi, Buzz!",
+        "USMRP02": "Over here, Buzz!",
+        "USMRP06": "Buzz, come here!",
+        "USMRP09": "Okay Buzz! Looks like we got super-fast boots this time!",
+        "USMRP10": "Looks like we picked up some spring boots, huh?",
+        "USMRP11": "Every kid wants one, and I've got one: the Buzz Lightyear Disc Launcher!",
+        "USMRP12": "A belt with a built-in grappling hook!",
+        "USMRP22": "Thanks to you, I'm a whole potato again!",
+        "USMRP31": "Tell you what: you help me find my parts and we'll work something out!"
+    },
+    "sergeant": {
+        "_name": "Sarge",
+        "ussarg01": "Report in, Space Ranger!",
+        "USSarg02": "I need your help, Ranger!",
+        "ussarg05": "My troops are scattered across the battlefield.",
+        "ussarg07": "Excellent work, Ranger!",
+        "UsSarg09": "Got a problem, Ranger? Where are my men?!",
+        "UsSarg10": "You got a screw loose or something?!"
+    },
+    "slinky": {
+        "_name": "Slinky Dog",
+        "USLIN01": "Ha ha ha ha! Howdy folks!",
+        "USLIN13": "Hi, Buzz!",
+        "USLIN15": "Ready for the race?",
+        "USLIN16": "You did great, Buzz!",
+        "USLIN17": "Well done, Buzz!"
+    },
+    "mama_chicken": {
+        "_name": "Mama Hen",
+        "Chicken": "Mama Hen clucking when spoken to"
+    },
+    "papa_chicken": {
+        "_name": "Papa Rooster",
+        "Cockerel": "Papa Rooster crowing when spoken to"
+    },
+    "ufo": {
+        "_name": "Racing Alien",
+        "UfoLoop": "UFO sound during the race"
+    },
+    "bullseye": {
+        "_name": "Bullseye",
+        "HorsShoe": "Bullseye neighing when spoken to"
+    },
+    "jessie": {
+        "_name": "Jessie",
+        "USJESS01": "Howdy, Space Ranger!",
+        "USJESS03": "Yee-haw, way to go!",
+        "USJESS05": "And who's gonna save my critters?",
+        "USJESS06": "Hi, Buzz!",
+        "USJESS07": "Over here, Buzz!"
+    },
+    "tikes": {
+        "_name": "Toddle Tots",
+        "Yippee": "Little cheer from the Toddle Tots"
+    }
+}
