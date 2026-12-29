@@ -266,25 +266,43 @@
         "ussarg01": {
             "_path": "data/sfx/ussarg01.wav",
             "lang_hash_md5": {
+                "da_DK": "b1f28f82ad5abd41c34613e0f43c225f",
                 "fr_FR": "fceee0a7c409fa5a13ad9e4c6b8bd939",
                 "en_US": "19d161890e3663d4f3336d7256fc37f0",
-                "ru_RU": "7e8c076c81a051c1fafa2a6f9b710168"
+                "es_ES": "cfa713c62314612d2db3e7d650403bc2",
+                "it_IT": "55381a8c14ec1e415e1b167057676113",
+                "nb_NO": "2d60bb2c5dcd0388686f5266d87dcae6",
+                "nl_NL": "13fce5707d07770dc687832c684a4686",
+                "ru_RU": "7e8c076c81a051c1fafa2a6f9b710168",
+                "sv_SE": "33c727f05f9d3e9f15772af07128049e"
             }
         },
         "ussarg05": {
             "_path": "data/sfx/ussarg05.wav",
             "lang_hash_md5": {
+                "da_DK": "c8666893c320ae4b1909091a4fba572a",
                 "fr_FR": "5fd196ff9a661ed0ce23fbc9615418fd",
                 "en_US": "27fcde65c7e4e75a414a8f1ec1635d2f",
-                "ru_RU": "026c1454f68d03baed872424a1f6c4aa"
+                "es_ES": "84d183cdbf7f1b321bc2bb946e4f0ef5",
+                "it_IT": "049c5e38e6e4c84d21e425f8c8e77a41",
+                "nb_NO": "2d60bb2c5dcd0388686f5266d87dcae6",
+                "nl_NL": "54aa6399624acf3d62f78861b67f3415",
+                "ru_RU": "026c1454f68d03baed872424a1f6c4aa",
+                "sv_SE": "6c40cf632d90ddb613aaaad5a9c97659"
             }
         },
         "ussarg07": {
             "_path": "data/sfx/ussarg07.wav",
             "lang_hash_md5": {
+                "da_DK": "c77807401ad94927bf68deb8c1579b7c",
                 "fr_FR": "2fb7bf9eafbf88f16d6375089138ad44",
                 "en_US": "6a9f6720ef4e4433c25876910bf87222",
-                "ru_RU": "981b5a3e4934aa02dd2e60c904c7baf7"
+                "es_ES": "fd43ece8fe359e877ed955863972c113",
+                "it_IT": "aa5e8a1d5bab9a5ff1dd72ef02210c36",
+                "nb_NO": "43e144ffad422419b790dc36c8f415d3",
+                "nl_NL": "178a75beee8c63bf60a28119bd28a710",
+                "ru_RU": "981b5a3e4934aa02dd2e60c904c7baf7",
+                "sv_SE": "49e7b8860b2cdddbe6aa205b60855644"
             }
         }
     },
