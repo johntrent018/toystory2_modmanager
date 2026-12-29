@@ -5,6 +5,7 @@ from pathlib import Path
 
 from app.event_bus import EventBus, Events
 from app.models.game_executable import EXE_NAME, detect_exe_language
+from app.models.resource_table import set_game_language
 from app.preferences import Preferences
 
 
@@ -14,8 +15,8 @@ class GamePath_Manager:
 
     Le dossier attendu est le PARENT DIRECT du sous-dossier « data » (toy2.exe est dedans).
     La langue de l'exécutable (« fr_FR », « en_US »…) est mémorisée dans les préférences : elle détermine quel
-    fichier de textes du jeu (assets/game/texts/<langue>.json) s'applique. Elle est revérifiée au lancement,
-    car l'exécutable a pu être remplacé depuis.
+    fichier de textes du jeu (assets/game/texts/<langue>.json) s'applique, et le nom de certains fichiers du jeu
+    (voir `lang_path` dans assets/game/). Elle est revérifiée au lancement, car l'exécutable a pu être remplacé.
     """
 
     PREF_KEY = "game_path"
@@ -69,11 +70,14 @@ class GamePath_Manager:
         return str(self._prefs.get(self.EXE_LANGUAGE_KEY, "")) or None
 
     def _refresh_exe_language(self) -> None:
-        """Relit la langue de toy2.exe et la mémorise dans les préférences (chaîne vide = non reconnue)."""
+        """Relit la langue de toy2.exe, la mémorise dans les préférences (chaîne vide = non reconnue) et la
+        transmet à la table des ressources (certains fichiers du jeu portent un autre nom selon l'édition).
+        """
         exe = self.exe_path()
         code = detect_exe_language(exe) if exe is not None else None
         if str(self._prefs.get(self.EXE_LANGUAGE_KEY, "")) != (code or ""):
             self._prefs.set(self.EXE_LANGUAGE_KEY, code or "")
+        set_game_language(code)
 
     def set_path(self, text: str) -> bool:
         """Enregistre un nouveau chemin s'il est valide. / Store a new path if valid.

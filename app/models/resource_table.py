@@ -76,6 +76,18 @@ def assemble_game_data(root: Path) -> dict[str, Any]:
         data["sfx"] = {name: _read_json_object(files[name]) for name in ordered}
     return data
 
+# Édition (langue) de l'exécutable du jeu actuellement utilisé, ex. "fr_FR" (None : inconnue). Elle est mise à jour par
+# GamePath_Manager dès que le dossier du jeu change. Elle sert à choisir le bon NOM de fichier pour chaque ressource.
+_game_language: str | None = None
+
+def set_game_language(code: str | None) -> None:
+    """Indique l'édition du jeu en cours : `Resource.game_path` en tient compte aussitôt. / Set the current game edition."""
+    global _game_language
+    _game_language = code
+
+def game_language() -> str | None:
+    """L'édition du jeu en cours (None si inconnue). / The current game edition (None if unknown)."""
+    return _game_language
 
 UPLOAD_EXTENSIONS = {"cutscenes": ".mpg", "screens/loading_levels": ".bmp"}
 
@@ -126,11 +138,23 @@ class ResourceId:
 class Resource:
     """Un fichier du jeu pouvant être remplacé par un mod. / A game file a mod can replace."""
 
-    category: tuple[str, ...]  # chemin de dossiers dans le JSON, ex. ("musics", "levels")
+    category: tuple[str, ...]  # chemin de dossiers dans le JSON, ex. ("bgm", "levels")
     key: str                   # nom de la ressource dans le JSON, ex. "3" ou "menus"
-    game_path: Path            # chemin du fichier, relatif à la racine du jeu
+    default_path: Path         # chemin du fichier du jeu (relatif à la racine du jeu) quand l'édition n'a pas de chemin propre
     icon: str | bool | None = None  # icône PROPRE à cette ressource (chemin) ; False = aucune ; None = celle du groupe
     lang_md5: tuple[tuple[str, str], ...] = ()  # (langue, empreinte MD5 du .wav dans cette langue), ex. (("fr_FR", "ab12…"),)
+    lang_paths: tuple[tuple[str, Path], ...] = ()  # (édition, chemin) : le fichier porte un autre nom dans cette édition
+
+    def path_for(self, language: str | None) -> Path:
+        """Chemin du fichier dans l'édition `language` : son chemin propre s'il y en a un, sinon le chemin par défaut.
+        File path in the `language` edition: its own path if any, otherwise the default path.
+        """
+        return next((path for code, path in self.lang_paths if code == language), self.default_path)
+
+    @property
+    def game_path(self) -> Path:
+        """Chemin du fichier du jeu pour l'édition en cours (voir set_game_language). / Game file path for the current edition."""
+        return self.path_for(_game_language)
 
     def languages_for_md5(self, digest: str) -> list[str]:
         """Langues dont l'empreinte MD5 est `digest` (plusieurs si le même .wav sert à plusieurs langues).
@@ -227,24 +251,34 @@ class ResourceTable:
                     self._icons[category] = value
                 continue
             if isinstance(value, dict) and isinstance(value.get("_path"), str):
-                self._add(category, key, value["_path"], value.get("_icon"), value.get("lang_hash_md5"))
+                self._add(category, key, value["_path"], value.get("_icon"), value.get("lang_hash_md5"), value.get("lang_path"))
             elif isinstance(value, dict):
                 self._walk(value, category + (key,))  # un sous-objet = un sous-dossier
             elif isinstance(value, str):
                 self._add(category, key, value, None)
 
-    def _add(self, category: tuple[str, ...], key: str, path_text: str, icon: object, lang_hashes: object = None) -> None:
-        """Enregistre une ressource après avoir vérifié son chemin. / Register a resource after checking its path.
+    @staticmethod
+    def _checked_path(path_text: str) -> Path:
+        """Chemin relatif sûr (jamais absolu, jamais « .. »). / A safe relative path."""
+        path = Path(path_text)
+        if path.is_absolute() or ".." in path.parts:
+            raise ValueError(f"Chemin de ressource non autorisé dans {GAME_DIR} : {path_text!r}")
+        return path
+
+    def _add(self, category: tuple[str, ...], key: str, path_text: str, icon: object,
+             lang_hashes: object = None, lang_paths: object = None) -> None:
+        """Enregistre une ressource après avoir vérifié ses chemins. / Register a resource after checking its paths.
 
         `lang_hashes` : l'objet "lang_hash_md5" du JSON ({"fr_FR": "<md5>", …}) ; les entrées invalides sont ignorées.
+        `lang_paths`  : l'objet "lang_path" du JSON ({"fr_FR": "audio/house.wav", …}) : le nom du fichier dans les
+                        éditions où il diffère du chemin par défaut ("_path").
         """
-        game_path = Path(path_text)
-        if game_path.is_absolute() or ".." in game_path.parts:
-            raise ValueError(f"Chemin de ressource non autorisé dans {GAME_DIR} : {path_text!r}")
         own_icon = icon if isinstance(icon, str) or icon is False else None  # texte = icône ; false = aucune ; sinon héritée
         hashes = tuple((str(language), digest.strip().lower()) for language, digest in lang_hashes.items()
                        if isinstance(digest, str) and digest.strip()) if isinstance(lang_hashes, dict) else ()
-        self._resources[(category, key)] = Resource(category, key, game_path, own_icon, hashes)
+        paths = tuple((str(language), self._checked_path(text)) for language, text in lang_paths.items()
+                      if isinstance(text, str) and text.strip()) if isinstance(lang_paths, dict) else ()
+        self._resources[(category, key)] = Resource(category, key, self._checked_path(path_text), own_icon, hashes, paths)
 
     @classmethod
     def load(cls) -> "ResourceTable":

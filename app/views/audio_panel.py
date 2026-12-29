@@ -42,6 +42,7 @@ BUILD_BUDGET = 0.03     # secondes de construction de groupes par « tour » pou
 COLUMNS = 4             # description | origine | modifiée | action
 FLAG_HEIGHT = 14        # hauteur du drapeau de langue affiché à gauche d'une réplique
 FLAG_SPACE = 26         # largeur réservée pour ce drapeau dans la description
+FLAG_ONLY_IF_FOREIGN = False   # False : drapeau sur toute voix reconnue ; True : seulement si elle n'est pas dans la langue du jeu
 
 # Largeurs des colonnes en pixels. Elles sont FIXES : ni le contenu affiché, ni les groupes dépliés ne les changent
 # (les textes trop longs passent à la ligne ou sont raccourcis). Seule la colonne « description » s'élargit avec la fenêtre.
@@ -531,9 +532,9 @@ class AudioPanel(ttk.Frame):
         self._update_spoken_language(item, path)
 
     def _update_spoken_language(self, item: _Row, wav_path: Path | None) -> None:
-        """Affiche la réplique dans la langue de la VOIX (celle du .wav), pas dans celle de l'interface. Si la voix n'est pas
-        dans la langue du jeu : drapeau de sa langue à gauche. Ne fait rien pour les sons sans empreintes MD5.
-        Show the line in the language of the VOICE (the .wav's), not the interface's; add a flag if it is not the game's.
+        """Affiche la réplique dans la langue de la VOIX (celle du .wav), pas dans celle de l'interface, avec le drapeau
+        de cette langue quand elle a été reconnue. Ne fait rien pour les sons sans empreintes MD5.
+        Show the line in the language of the VOICE (the .wav's), not the interface's, with that language's flag when recognised.
         """
         if not item.resource.lang_md5 or item.description is None:
             return
@@ -545,14 +546,13 @@ class AudioPanel(ttk.Frame):
             return
         key = ".".join(item.resource.category) + "." + item.resource.key
         text = self._lang.text_in(spoken.code, key) or item.default_text   # texte dans la langue de la voix (à défaut : le nôtre)
-        flag = flag_image(spoken.code, FLAG_HEIGHT) if spoken.foreign else None
-        if item.flag_label is not None and not (spoken.foreign and flag is not None):
+        wants_flag = spoken.identified and (spoken.foreign or not FLAG_ONLY_IF_FOREIGN)
+        flag = flag_image(spoken.code, FLAG_HEIGHT) if wants_flag else None
+        if item.flag_label is not None and flag is None:
             item.flag_label.pack_forget()
-        if not spoken.foreign:                                      # voix dans la langue du jeu : texte seul
-            item.description.configure(text=text)
-            return
-        if flag is None:                                            # voix étrangère sans drapeau disponible : on écrit le code
-            item.description.configure(text=f"[{spoken.code}] {text}")
+        if flag is None:
+            # voix étrangère sans drapeau disponible : on écrit le code de langue pour ne pas perdre l'information
+            item.description.configure(text=f"[{spoken.code}] {text}" if wants_flag and spoken.foreign else text)
             return
         tip = self._lang.t("audio_panel.spoken_in", language=self._lang.language_name(spoken.code))
         if item.flag_label is None:
