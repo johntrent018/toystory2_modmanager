@@ -313,10 +313,62 @@
     },
     "jessie": {
         "_icon": "assets/icons/characters/jessie.webp",
-        "USJESS01": "data/sfx/USJESS01.wav",
-        "USJESS03": "data/sfx/USJESS03.wav",
-        "USJESS06": "data/sfx/USJESS06.wav",
-        "USJESS07": "data/sfx/USJESS07.wav"
+        "USJESS01": {
+            "_path": "data/sfx/USJESS01.wav",
+            "lang_hash_md5": {
+                "da_DK": "8d07c2d0e09bc79bafdac25af79094d0",
+                "en_US": "d28970419976094cbdd8a1364ec3f604",
+                "es_ES": "b9ebd9f1b112fe1071746ed4dfaf729e",
+                "fr_FR": "6bf31ce21e587951c1b05706d1b4ec02",
+                "it_IT": "3eb0b7e04817a63b5416ba722aa860e0",
+                "nb_NO": "5f087059f529951efa5fc4a4611066cc",
+                "nl_NL": "cfd7f6983604952930daa286a2407fca",
+                "ru_RU": "d76ec31f9ee0126fba12cbbe90dafbbb",
+                "sv_SE": "ac800696d1e95e9a1d4a71d4bd0e21bc"
+            }
+        },
+        "USJESS03": {
+            "_path": "data/sfx/USJESS03.wav",
+            "lang_hash_md5": {
+                "da_DK": "0d450585c33d78f9e7e17a1f834456fa",
+                "en_US": "45f4593cb7ec2158dbc91f7fe6cc8a58",
+                "es_ES": "48490f17aa53e2bc518b2fc932609a21",
+                "fr_FR": "52936fc53f861cd1e158aaf0bde6cf87",
+                "it_IT": "95619986d45a57c6b095957ffc2313cf",
+                "nb_NO": "8fcfd9d2216d8a60ab4af39fe058d2bf",
+                "nl_NL": "f685691b3dac923f202674d5447856b0",
+                "ru_RU": "d4ffe51339b6f14ea891718dc3092f49",
+                "sv_SE": "eafa0b6baf84c95ae4812ba04663c486"
+            }
+        },
+        "USJESS06": {
+            "_path": "data/sfx/USJESS06.wav",
+            "lang_hash_md5": {
+                "da_DK": "bae0393bfb1e953c680a61c260b277fd",
+                "en_US": "b2b950d57798905d3958a57f94dee63d",
+                "es_ES": "59c2afea191ff95934ba65784227da94",
+                "fr_FR": "7492e4620de352a5107518fc2237bfbd",
+                "it_IT": "9a2fec1da9d3470a769fd61c4cd0f6c0",
+                "nb_NO": "0a9a0f9a09bf33761a6285efa5bb2657",
+                "nl_NL": "16c466de2cd287c9542e627a5098ae29",
+                "ru_RU": "37bd23283cbb75cf81aebdefca2489ba",
+                "sv_SE": "e5fcc7d8eecc7ce98da768252e29cac5"
+            }
+        },
+        "USJESS07": {
+            "_path": "data/sfx/USJESS07.wav",
+            "lang_hash_md5": {
+                "da_DK": "882e3661c1f1cf7ba5129903edd962a1",
+                "en_US": "70494724caec56ece577fa4d12667a48",
+                "es_ES": "87eea3ad4b45b78325b8bd31712c1dc1",
+                "fr_FR": "b40f6e2e04323734dc9a4b8e64ec32fd",
+                "it_IT": "156f77d5b680653496bcab68a6a91c46",
+                "nb_NO": "c13a7d4ab94deecacbb2779b16e12bbe",
+                "nl_NL": "4ef5144001ad18467e94256824e52b40",
+                "ru_RU": "8af7d13b4c9629e105557bdd3546c796",
+                "sv_SE": "b98dd0aed6c4a22619752cc2612caeeb"
+            }
+        }
     },
     "tikes": {
         "_icon": "assets/icons/characters/luggage_tike.webp",
