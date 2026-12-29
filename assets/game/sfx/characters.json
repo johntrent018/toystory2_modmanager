@@ -8,11 +8,11 @@
         "Splat": "data/sfx/Splat.wav",
         "WetStepL": "data/sfx/WetStepL.wav",
         "buzpush1": {
-            "_icon": "assets/icons/others/push.ico",
+            "_icon": "assets/icons/characters/buzz_push.ico",
             "_path": "data/sfx/buzpush1.wav"
         },
         "DragHevy": {
-            "_icon": "assets/icons/others/push.ico",
+            "_icon": "assets/icons/characters/buzz_push.ico",
             "_path": "data/sfx/DragHevy.wav"
         },
         "BuzClimb": "data/sfx/BuzClimb.wav",
@@ -24,11 +24,11 @@
         "BuzWhirl": "data/sfx/BuzWhirl.wav",
         "BuzDizzy": "data/sfx/BuzDizzy.wav",
         "BuzStomp": {
-            "_icon": "assets/icons/others/stomp.ico",
+            "_icon": "assets/icons/characters/buzz_stomp.ico",
             "_path": "data/sfx/BuzStomp.wav"
         },
         "SprngJmp": {
-            "_icon": "assets/icons/others/stomp.ico",
+            "_icon": "assets/icons/characters/buzz_stomp.ico",
             "_path": "data/sfx/SprngJmp.wav"
         },
         "BuzLaser": "data/sfx/BuzLaser.wav",
@@ -37,14 +37,35 @@
         "BuzYLasr": "data/sfx/BuzYLasr.wav",
         "buzjmp3": "data/sfx/buzjmp3.wav",
         "buzdie1": "data/sfx/buzdie1.wav",
-        "Bootlnch": "data/sfx/Bootlnch.wav",
-        "bootloop": "data/sfx/bootloop.wav",
+        "Bootlnch": {
+            "_icon": "assets/icons/characters/buzz_rocketboot.webp",
+            "_path": "data/sfx/Bootlnch.wav"
+        },
+        "bootloop": {
+            "_icon": "assets/icons/characters/buzz_rocketboot.webp",
+            "_path": "data/sfx/bootloop.wav"
+        },
 		"BuzPole": "data/sfx/BuzPole.wav",
-        "CosShld": "data/sfx/CosShld.wav",
-        "DiscFire": "data/sfx/DiscFire.wav",
-        "GrapHook": "data/sfx/GrapHook.wav",
-        "GrapLoop": "data/sfx/GrapLoop.wav",
-        "GravBoot": "data/sfx/GravBoot.wav",
+        "CosShld": {
+            "_icon": "assets/icons/characters/buzz_shield.webp",
+            "_path": "data/sfx/CosShld.wav"
+        },
+        "DiscFire": {
+            "_icon": "assets/icons/characters/buzz_disk.webp",
+            "_path": "data/sfx/DiscFire.wav"
+        },
+        "GrapHook": {
+            "_icon": "assets/icons/characters/buzz_hook.webp",
+            "_path": "data/sfx/GrapHook.wav"
+        },
+        "GrapLoop": {
+            "_icon": "assets/icons/characters/buzz_hook.webp",
+            "_path": "data/sfx/GrapLoop.wav"
+        },
+        "GravBoot": {
+            "_icon": "assets/icons/characters/buzz_hoverboot.webp",
+            "_path": "data/sfx/GravBoot.wav"
+        },
         "UndrWatr": "data/sfx/UndrWatr.wav",
         "BUZZINF": {
             "_path": "data/sfx/BUZZINF.wav",
