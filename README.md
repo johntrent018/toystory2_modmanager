@@ -1,10 +1,8 @@
 <h1>
-  <img src="/assets/ts2_manager.png" alt="Icône" width="32" height="32" style="vertical-align: middle; margin-right: 10px;">
-  Toy Story 2 PC - Mod Manager
+  <img src="/assets/icons/ts2_modmanager_githubbanner.webp" alt="Banner of the Mod Manager project depicting the Mod Manager's logo in the Toy Story 2 style in front of Andy's bedroom wallpaper (white clouds on skyblue background) from the movies">
 </h1>
 
 <img src="https://img.shields.io/badge/Version-1.7.0-blue" height="25"> <img src="https://img.shields.io/badge/License-GNU GPL v3-c00002?logo=gplv3&logoColor=ffffff" height="25"> <img src="https://img.shields.io/badge/Special thanks-Toy Story 2 Speedrunning and Modding Community-5865f2?logo=discord&logoColor=fff" href="https://discord.gg/qfUHgT73FS" height="25">
-
 
 ## About
 
