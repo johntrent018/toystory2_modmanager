@@ -308,10 +308,62 @@
     },
     "slinky": {
         "_icon": "assets/icons/characters/slinky.webp",
-        "USLIN01": "data/sfx/USSLIN01.wav",
-        "USLIN13": "data/sfx/USSLIN13.wav",
-        "USLIN15": "data/sfx/USSLIN15.wav",
-        "USLIN17": "data/sfx/USSLIN17.wav"
+        "USLIN01": {
+            "_path": "data/sfx/USLIN01.wav",
+            "lang_hash_md5": {
+                "da_DK": "90603036fe5bacf51787b481e32d6b1a",
+                "fr_FR": "fa017633497482c94c3420a41428ac06",
+                "en_US": "ee3b542529d84572a4114e5c11a4c9d4",
+                "es_ES": "ede06d8ac5df0a4110d0cd8bef2409ab",
+                "it_IT": "14d2fc3bd285ce3d6c24ed8a4d8f65c5",
+                "nb_NO": "8db9af10dd0a5951586ce7b5aa0820fe",
+                "nl_NL": "cf6ab74785295a530fd85a9434f33adc",
+                "ru_RU": "9b0cec164cbe84c8462f6ad1ef032c1b",
+                "sv_SE": "b985410eccf875a6e6a622093de0ea0d"
+            }
+        },
+        "USLIN13": {
+            "_path": "data/sfx/USLIN13.wav",
+            "lang_hash_md5": {
+                "da_DK": "e059ae02ea4786f7173db9c32f7d62e3",
+                "fr_FR": "a92cfbcb8aa6830d611e2821c539d13b",
+                "en_US": "90468c667e237130ceb1814a6f1e4609",
+                "es_ES": "9c662bd7181c288613a0ce3869a76394",
+                "it_IT": "e964b73cd9ae4be5a14f6019f369ad20",
+                "nb_NO": "62aa807860a0a541f4c7dcf62c09a90f",
+                "nl_NL": "feff717325f72c0544591d7f25826b4f",
+                "ru_RU": "50d28485dc6485f1f923ad40a18e62d8",
+                "sv_SE": "8170886db9e34ec0b450be7e2f4298db"
+            }
+        },
+        "USLIN15": {
+            "_path": "data/sfx/USLIN15.wav",
+            "lang_hash_md5": {
+                "da_DK": "ec6542817b0728075b6886a41c17f470",
+                "fr_FR": "e21e1a94631edcbc15a0313f864f3598",
+                "en_US": "c322958f27cb095a8faf670308cf79b7",
+                "es_ES": "92c46be0ead2f7f942c8803620979c85",
+                "it_IT": "d09fa8fac0e59bbde1100d7797f5049d",
+                "nb_NO": "d50abe6d735c689a184c05db4a362b6a",
+                "nl_NL": "aea00a3a12f36ee77f16f0f818b1e932",
+                "ru_RU": "1b9acbb965d556c472191e68efb3fa45",
+                "sv_SE": "67dccf3aca393e1edb45976192f61eba"
+            }
+        },
+        "USLIN17": {
+            "_path": "data/sfx/USLIN17.wav",
+            "lang_hash_md5": {
+                "da_DK": "13b4c10b54cf63004e5aa12c007bdffa",
+                "fr_FR": "50c4c91ac2d3729d47c85f78aeec7ec1",
+                "en_US": "776eebc2fa4b321005372d936b9bd078",
+                "es_ES": "30b2ec02c32a50fa98ad267bd955fb7e",
+                "it_IT": "8a19201ecfaabd27e38bc3c0736c3a7a",
+                "nb_NO": "03a47b6533ce29b1792298cceba0e1f6",
+                "nl_NL": "19492617e33f20f72a000dc797557450",
+                "ru_RU": "6c2debd30e046a632ff68792196d763a",
+                "sv_SE": "fd2e565740371296a49d7d6a2bc2e908"
+            }
+        }
     },
     "mama_chicken": {
         "_icon": "assets/icons/characters/mama_chicken.webp",
