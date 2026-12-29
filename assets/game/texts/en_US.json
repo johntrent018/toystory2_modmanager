@@ -32,7 +32,7 @@
         },
         "6": {
             "offset_start": "000F5BD4",
-            "offset_end": "000F5BDC",
+            "offset_end": "000F5BDD",
             "ansi_content": "slime time",
             "binary_content": "73 6C 69 6D 65 20 74 69 6D 65"
         },
@@ -279,9 +279,9 @@
             },
             "rex_hint_pool": {
                 "offset_start": "000F1358",
-                "offset_end": "000F13A5",
+                "offset_end": "000F13A6",
                 "ansi_content": "you can inflate the ^rubber duck^ to get to the token over the ^swimming pool^.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 69 6E 66 6C 61 74 65 20 74 68 65 20 5E 72 75 62 62 65 72 20 64 75 63 6B 5E 20 74 6F 20 67 65 74 20 74 6F 20 74 68 65 20 74 6F 6B 65 6E 20 6F 76 65 72 20 74 68 65 20 5E 73 77 69 6D 6D 69 6E 67 20 70 6F 6F 6C 5E"
+                "binary_content": "79 6F 75 20 63 61 6E 20 69 6E 66 6C 61 74 65 20 74 68 65 20 5E 72 75 62 62 65 72 20 64 75 63 6B 5E 20 74 6F 20 67 65 74 20 74 6F 20 74 68 65 20 74 6F 6B 65 6E 20 6F 76 65 72 20 74 68 65 20 5E 73 77 69 6D 6D 69 6E 67 20 70 6F 6F 6C 5E 2E"
             },
             "rex_hint_boss_rope": {
                 "offset_start": "000F13A8",
@@ -301,7 +301,7 @@
                 "offset_start": "000F1570",
                 "offset_end": "000F15D0",
                 "ansi_content": "if you can mix the the paint to match the colors on the wall you will get a pizza planet ^token^.",
-                "binary_content": "69 66 20 79 6F 75 20 63 61 6E 20 6D 69 78 20 74 68 65 20 74 68 65 20 70 61 69 6E 74 20 74 6F 20 6D 61 74 63 68 20 74 68 65 20 63 6F 6C 6F 72 73 20 6F 6E 20 74 68 65 20 77 61 6C 6C 20 79 6F 75 20 77 69 6C 6C 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E"
+                "binary_content": "69 66 20 79 6F 75 20 63 61 6E 20 6D 69 78 20 74 68 65 20 74 68 65 20 70 61 69 6E 74 20 74 6F 20 6D 61 74 63 68 20 74 68 65 20 63 6F 6C 6F 72 73 20 6F 6E 20 74 68 65 20 77 61 6C 6C 20 79 6F 75 20 77 69 6C 6C 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
             },
             "foreman_asks_collectibles": {
                 "offset_start": "000F15D4",
@@ -317,7 +317,7 @@
             },
             "boss": {
                 "offset_start": "000F169C",
-                "offset_end": "000F",
+                "offset_end": "000F170B",
                 "ansi_content": "ha ha ha ha ... defeat the ^jackhammer^ boss to get a pizza planet ^token^! i hope you have the ^disk launcher^!",
                 "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 20 74 6F 20 67 65 74 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21 20 69 20 68 6F 70 65 20 79 6F 75 20 68 61 76 65 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 21"
             },
@@ -335,13 +335,13 @@
             },
             "slinky_race_end": {
                 "offset_start": "000F17C0",
-                "offset_end": "000F1813",
+                "offset_end": "000F1814",
                 "ansi_content": "well done buzz! you have found all the ^wrenches^! here is your pizza planet ^token^!",
-                "binary_content": "77 65 6C 6C 20 64 6F 6E 65 20 62 75 7A 7A 21 20 79 6F 75 20 68 61 76 65 20 66 6F 75 6E 64 20 61 6C 6C 20 74 68 65 20 5E 77 72 65 6E 63 68 65 73 5E 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E"
+                "binary_content": "77 65 6C 6C 20 64 6F 6E 65 20 62 75 7A 7A 21 20 79 6F 75 20 68 61 76 65 20 66 6F 75 6E 64 20 61 6C 6C 20 74 68 65 20 5E 77 72 65 6E 63 68 65 73 5E 21 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 21"
             },
             "potatohead_asks_eye": {
                 "offset_start": "000F1818",
-                "offset_end": "000F1890D",
+                "offset_end": "000F189D",
                 "ansi_content": "hi buzz! you need a ^disk launcher^ to defeat the angry ^jackhammer^ boss. find my missing ^eye^, i will give you the ^disk launcher^!",
                 "binary_content": "68 69 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 61 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 20 74 6F 20 64 65 66 65 61 74 20 74 68 65 20 61 6E 67 72 79 20 5E 6A 61 63 6B 68 61 6D 6D 65 72 5E 20 62 6F 73 73 2E 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 65 79 65 5E 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 74 68 65 20 5E 64 69 73 6B 20 6C 61 75 6E 63 68 65 72 5E 21"
             },
@@ -470,8 +470,8 @@
                 "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 74 68 61 6E 6B 73 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 61 72 6D 5E 20 6E 6F 77 20 79 6F 75 20 63 61 6E 20 75 73 65 20 74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 2E 20 74 68 65 79 20 67 69 76 65 20 79 6F 75 20 67 72 65 61 74 20 73 70 65 65 64 20 66 6F 72 20 61 20 73 68 6F 72 74 20 61 6D 6F 75 6E 74 20 6F 66 20 74 69 6D 65 2E 20 74 68 65 79 27 72 65 20 67 72 65 61 74 20 66 6F 72 20 72 61 63 69 6E 67 20 61 72 6F 75 6E 64 20 77 69 74 68 21"
             },
             "potatohead_rocketboots_tuto": {
-                "offset_start": "000F223C",
-                "offset_end": "000F22E8",
+                "offset_start": "000F22EC",
+                "offset_end": "000F2354",
                 "ansi_content": "the ^rocket boots^ give you great speed for a short amount of time. they're great for racing around with!",
                 "binary_content": "74 68 65 20 5E 72 6F 63 6B 65 74 20 62 6F 6F 74 73 5E 20 67 69 76 65 20 79 6F 75 20 67 72 65 61 74 20 73 70 65 65 64 20 66 6F 72 20 61 20 73 68 6F 72 74 20 61 6D 6F 75 6E 74 20 6F 66 20 74 69 6D 65 2E 20 74 68 65 79 27 72 65 20 67 72 65 61 74 20 66 6F 72 20 72 61 63 69 6E 67 20 61 72 6F 75 6E 64 20 77 69 74 68 21"
             },
@@ -501,7 +501,7 @@
             },
             "rooster_both_race_during": {
                 "offset_start": "000F24F0",
-                "offset_end": "000F251A",
+                "offset_end": "000F251B",
                 "ansi_content": "hurry up, buzz! the ^egg^ is still hatching!",
                 "binary_content": "68 75 72 72 79 20 75 70 2C 20 62 75 7A 7A 21 20 74 68 65 20 5E 65 67 67 5E 20 69 73 20 73 74 69 6C 6C 20 68 61 74 63 68 69 6E 67 21"
             },
@@ -593,7 +593,7 @@
             },
             "rex_hint_puzzle": {
                 "offset_start": "000F2D0C",
-                "offset_end": "000F2D65",
+                "offset_end": "000F2D64",
                 "ansi_content": "there is a ^token^ in the claw machine next to you. stomp the button to grab the ^token^.",
                 "binary_content": "74 68 65 72 65 20 69 73 20 61 20 5E 74 6F 6B 65 6E 5E 20 69 6E 20 74 68 65 20 63 6C 61 77 20 6D 61 63 68 69 6E 65 20 6E 65 78 74 20 74 6F 20 79 6F 75 2E 20 73 74 6F 6D 70 20 74 68 65 20 62 75 74 74 6F 6E 20 74 6F 20 67 72 61 62 20 74 68 65 20 5E 74 6F 6B 65 6E 5E 2E"
             },
