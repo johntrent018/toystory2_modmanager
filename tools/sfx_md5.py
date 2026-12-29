@@ -18,14 +18,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from app.models.file_hash import file_md5  # noqa: E402
-from app.models.resource_table import get_resources  # noqa: E402
-
+from app.models.resource_table import get_resources, set_game_language  # noqa: E402
 
 def main() -> int:
     if len(sys.argv) < 3:
         print(__doc__)
         return 1
     game, language = Path(sys.argv[1]), sys.argv[2]
+    set_game_language(language)  # certains fichiers portent un autre nom selon l'édition (lang_path) : on cherche les bons
     wanted = sys.argv[3].lower() if len(sys.argv) > 3 else ""
     found = missing = 0
     for resource in get_resources().in_group("sfx"):
