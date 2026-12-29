@@ -87,14 +87,118 @@
     },
     "hamm": {
         "_icon": "assets/icons/characters/hamm.webp",
-        "USHAMM01": "data/sfx/USHAMM01.wav",
-        "USHAMM02": "data/sfx/USHAMM02.wav",
-        "USHAMM03": "data/sfx/USHAMM03.wav",
-        "USHAMM04": "data/sfx/USHAMM04.wav",
-        "USHAMM05": "data/sfx/USHAMM05.wav",
-        "USHAMM06": "data/sfx/USHAMM06.wav",
-        "USHAMM17": "data/sfx/USHAMM17.wav",
-        "USHAMM18": "data/sfx/USHAMM18.wav"
+        "USHAMM01": {
+            "_path": "data/sfx/USHAMM01.wav",
+            "lang_hash_md5": {
+                "da_DK": "c2a14b4f6f212e796bf5a88c0546deb1",
+                "en_US": "2f885f504a398d69bdb2417cc99ac804",
+                "es_ES": "3577c884b9bc804ab52ab8ec6a811143",
+                "fr_FR": "c9ead5eb5db49058ece05d7036230566",
+                "it_IT": "5f7159e88db217c055ec870c6ed4846f",
+                "nb_NO": "aa233c1b9f4029565898670b07411d18",
+                "nl_NL": "8cd11575e65c650125711a57fca284f8",
+                "ru_RU": "c3d3ab3dc25fcf621788060591acc049",
+                "sv_SE": "e4e6698d81db730e3ee4cd7a11603326"
+            }
+        },
+        "USHAMM02": {
+            "_path": "data/sfx/USHAMM02.wav",
+            "lang_hash_md5": {
+                "da_DK": "c53dfe701190d11dfb77e686f5f1c85f",
+                "en_US": "8df0e9f8268a22a2c37c46fc1b8a84d8",
+                "es_ES": "8bfed1c56fed44473f58fcbd653146c4",
+                "fr_FR": "b17a7898177af16fece905fc6c6be3f9",
+                "it_IT": "e105e08e86e7b35cf21b0bdb855e8056",
+                "nb_NO": "0f2f3f155247069d59e0931253c490b7",
+                "nl_NL": "14feb2af3c4b88a91b20f87ea8780254",
+                "ru_RU": "79107adc0a7e67c544e8e4d970b2e04d",
+                "sv_SE": "f765526837f77a9eb13de44f4d3867d5"
+            }
+        },
+        "USHAMM03": {
+            "_path": "data/sfx/USHAMM03.wav",
+            "lang_hash_md5": {
+                "da_DK": "9405434b8e9d69d493bcc4f61a1fada2",
+                "en_US": "19cbc64a3d5d8d6e653795b9e9c29f5d",
+                "es_ES": "89ad5c4df0df34e2d6542b55074a08c9",
+                "fr_FR": "b82c39d4e9f2302eb63cf5eaae326880",
+                "it_IT": "e1018f5ccefdd9ef66b037c8d0ca0e33",
+                "nb_NO": "550d3a8660b32df34f6b44b15ab20761",
+                "nl_NL": "c5140f34be13c6bfaa804f4ff3f66cc0",
+                "ru_RU": "473331e81b132f05e9a88d5b11a5c2d7",
+                "sv_SE": "8537e2c940f91cf90facc8f9cefef673"
+            }
+        },
+        "USHAMM04": {
+            "_path": "data/sfx/USHAMM04.wav",
+            "lang_hash_md5": {
+                "da_DK": "41e1c3bd3794f7d7f06a34fb4ecb749b",
+                "en_US": "581fb0a23a9a70dde50159d6259e2f02",
+                "es_ES": "71651f9b5382d5d0ffe949cdc26bcf7c",
+                "fr_FR": "7d1c30c1648da7470ea2cab0a9451c50",
+                "it_IT": "81ddcc53f59e92b3d8aed0a537eef002",
+                "nb_NO": "3805f056c41889d72a168f3d319278e9",
+                "nl_NL": "e40d481faf6f8997925e180919ed5fc6",
+                "ru_RU": "013a86b24fdf2583e91fc01662230d02",
+                "sv_SE": "81a36406326bdfcdfe659891b875a5b8"
+            }
+        },
+        "USHAMM05": {
+            "_path": "data/sfx/USHAMM05.wav",
+            "lang_hash_md5": {
+                "da_DK": "8a7f34d7bf6a64a67fcb92c9815c9166",
+                "en_US": "7c6c7a029bba44adf88aec6dbfe6c206",
+                "es_ES": "9470b56f64340bfb37722a13361d4e21",
+                "fr_FR": "007ee2f690316cb74cf6f8c04b2f38d5",
+                "it_IT": "f8c9017aee95a52c036a324ebe9963f8",
+                "nb_NO": "0dcdf1f814c4fe40a3204e1e879804f5",
+                "nl_NL": "8c6ccde7c9c257e3bd9a3c103b4d9419",
+                "ru_RU": "043d574e3c0fd2be3bebbef1ecb30022",
+                "sv_SE": "cd5abd18c043b4497075431884bfb3c2"
+            }
+        },
+        "USHAMM06": {
+            "_path": "data/sfx/USHAMM06.wav",
+            "lang_hash_md5": {
+                "da_DK": "78c12bb61637226feba5c93f9d2aed77",
+                "en_US": "98a367c16a6003dba1e0c107454540f5",
+                "es_ES": "57fd8f26591c5f540362e0ee8ebc0451",
+                "fr_FR": "b33f0506cbfe2e7d46c5e563cdd54950",
+                "it_IT": "9cf00b04f2e3a44f3963716ea0a8d384",
+                "nb_NO": "9c5e59bb788868e84ffd5de62862ad40",
+                "nl_NL": "1e3a334c922261ca8e5cfa45b84cc495",
+                "ru_RU": "cbb0e2c275e5c1369f9df9f313f8b9e8",
+                "sv_SE": "eba634b6f6375508f65eefe791b57ef3"
+            }
+        },
+        "USHAMM017": {
+            "_path": "data/sfx/USHAMM017.wav",
+            "lang_hash_md5": {
+                "da_DK": "a3e1e58210cc68db6a397fa3250ddf9e",
+                "en_US": "4b27e8f617d359068af22f1f9e963aee",
+                "es_ES": "9c6b9abcdf65c50f6a85facb219b7f33",
+                "fr_FR": "1176a1d94f949b05c2405bab6568ebea",
+                "it_IT": "424bc83c1c4363186fbd9f10aaae6c33",
+                "nb_NO": "52ac64a68391d6bb9a865a78511995bf",
+                "nl_NL": "ecc5cb330cbca0430db367a7403b87f8",
+                "ru_RU": "d737aaa87b370e87b25673db2e4c88db",
+                "sv_SE": "f9c758203d61ad7348fc21e68e4e2f0c"
+            }
+        },
+        "USHAMM018": {
+            "_path": "data/sfx/USHAMM018.wav",
+            "lang_hash_md5": {
+                "da_DK": "bd181951a4a63ef4c4ad79e7aae7bea4",
+                "en_US": "4be8697b27bb32176ae93b54a0cb1153",
+                "es_ES": "68a10403485f260c660132bf9c552780",
+                "fr_FR": "143b2285bcac6b2d9001785c28af548a",
+                "it_IT": "5892106205839e1103ba22817b12445f",
+                "nb_NO": "e1c905fbb68cd71b66b2d12e07094013",
+                "nl_NL": "c9f46a0a0d4c54770bb07238818d2605",
+                "ru_RU": "f6a45a31a72e32a5037043dca9cf8de9",
+                "sv_SE": "5410ec017fc0c3a29a6651506fc7411a"
+            }
+        }
     },
     "bopeep": {
         "_icon": "assets/icons/characters/bopeep.webp",
