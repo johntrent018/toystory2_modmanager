@@ -1,7 +1,7 @@
 {
-    "_name": "Personnages",
+    "_name": "Characters",
     "buzz": {
-        "_name": "Buzz l'éclair",
+        "_name": "Buzz Lightyear",
         "BuzstpL": "Bruit de pas de Buzz",
         "buzjmp1": "Buzz saute",
         "buzfall1": "Buzz chute",
@@ -69,7 +69,7 @@
         "Usrex22": "Ça alors ?! T'as récupéré tous les jetons !"
     },
     "hamm": {
-        "_name": "Bayonne le cochon-tirelire",
+        "_name": "Hamm",
         "USHAMM01": "Hé, salut Buzz !",
         "USHAMM02": "Bu-uuzz !",
         "USHAMM03": "Hé le Buzz !",
@@ -86,12 +86,12 @@
         "USBOP05": "Thanks Buzz !"
     },
     "rc": {
-        "_name": "Karting la voiture de course",
+        "_name": "RC",
         "CarEngin": "Karting qui roule",
         "CarSkid": "Karting qui dérape ou prend un virage"
     },
     "mrpotatohead": {
-        "_name": "Mr. Patate",
+        "_name": "Mr. Potatohead",
         "USMRP01": "Salut, Buzz !",
         "USMRP02": "Par ici, Buzz !",
         "USMRP06": "Buzz, viens ici !",
@@ -103,7 +103,7 @@
         "USMRP31": "Voilà ce qu'on va faire : tu m'aides à trouver mes pièces et on s'arrangera !"
     },
     "sergeant": {
-        "_name": "Sergent",
+        "_name": "Sarge",
         "ussarg01": "Au rapport, ranger de l'espace !",
         "USSarg02": "J'ai besoin de votre aide, ranger !",
         "ussarg05": "Mes troupes sont dispersées sur le champ de bataille.",
@@ -112,7 +112,7 @@
         "UsSarg10": "Vous avez perdu un boulon ou quoi ?!"
     },
     "slinky": {
-        "_name": "Zig-Zag",
+        "_name": "Slinky",
         "USLIN01": "Ha ha ha ha ! Salut la compagnie !",
         "USLIN13": "Salut, Buzz !",
         "USLIN15": "Prêt pour la course ?",
@@ -120,23 +120,23 @@
         "USLIN17": "Bien joué, Buzz !"
     },
     "mama_chicken": {
-        "_name": "Maman Poule",
+        "_name": "Chicken Mom",
         "Chicken": "Maman Poule qui fait côt-côt quand on lui parle"
     },
     "papa_chicken": {
-        "_name": "Papa Coq",
+        "_name": "Chicken Dad",
         "Cockerel": "Papa Coq qui chante quand on lui parle"
     },
     "ufo": {
-        "_name": "L'alien qui fait la course",
+        "_name": "UFO",
         "UfoLoop": "Bruit de l'ovni durant la course"
     },
     "bullseye": {
-        "_name": "Pile-Poil",
+        "_name": "Bullseye",
         "HorsShoe": "Pile-Poil qui hennit quand on lui parle"
     },
     "jessie": {
-        "_name": "Jessie la cow-girl",
+        "_name": "Jessie",
         "USJESS01": "Salut, ranger de l'espace !",
         "USJESS03": "Yee-haw, bravo !",
         "USJESS05": "Et qui va sauver mes bebettes ?",
@@ -144,7 +144,7 @@
         "USJESS07": "Par ici, Buzz !"
     },
     "tikes": {
-        "_name": "Mini-bonhommes",
+        "_name": "Little tikes",
         "Yippee": "Petit cri de joie des mini-bonhommes"
     }
 }
