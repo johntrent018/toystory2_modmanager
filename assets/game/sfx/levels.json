@@ -67,8 +67,28 @@
     "8": {
         "_icon": false,
         "Level08": "data/sfx/Level08.wav",
-        "USALI01": "data/sfx/USALI01.wav",
-        "USALI02": "data/sfx/USALI02.wav",
+        "USALI01": {
+            "_path": "data/sfx/USALI01.wav",
+            "_icon": "assets/icons/others/USALIEN.png",
+            "lang_hash_md5": {
+                "da_DK": "0976a04d82eefc6d06944df7eb2e5cc9",
+                "en_US": "2fd07444648af8b8e16e1120f6e8173e",
+                "fr_FR": "58d85c455e9f5f6d6a59b2e5a0230b07",
+                "it_IT": "72ac23c5ff8901c7bd552a9da8a38aa0",
+                "nl_NL": "484ba78c2890114d6b1690acdbe355b7"
+            }
+        },
+        "USALI02": {
+            "_path": "data/sfx/USALI02.wav",
+            "_icon": "assets/icons/others/USALIEN.png",
+            "lang_hash_md5": {
+                "da_DK": "4bff58b36bfe499ca33d79cbc70dc218",
+                "en_US": "4787f0f82da6e5f1fb589e3ffdf469c9",
+                "fr_FR": "059d955e13e655a9ea200b9a30f04b70",
+                "it_IT": "51120ff2f3b8f643dcfabbc74f2dddb3",
+                "nl_NL": "72b41b4e7d4e95519ff2fac86d4d7f63"
+            }
+        },
         "Vidgame1": "data/sfx/Vidgame1.wav",
         "Vidgame2": "data/sfx/Vidgame2.wav",
         "Vidgame3": "data/sfx/Vidgame3.wav"

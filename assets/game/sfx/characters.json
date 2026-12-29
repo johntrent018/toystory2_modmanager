@@ -101,27 +101,43 @@
         "USBOP02": {
             "_path": "data/sfx/USBOP02.wav",
             "lang_hash_md5": {
-                "fr_FR": "8480ca5743027e7df445cb19fecc3e24",
-                "en_GB": "b4d04830ff5e2d494df7bc7f38afd752",
+                "da_DK": "d426f99ff4b203ffaa7760938b5228c6",
                 "en_US": "b4d04830ff5e2d494df7bc7f38afd752",
-                "ru_RU": "1bf1eca5a607665fb78cff1460ff2b45"
+                "es_ES": "bbf9344c4b1980df5603d5afb3b0ed1e",
+                "fr_FR": "56bf06c32bfceb74dd5f3c17fab90136",
+                "it_IT": "27fe2053d28470c556fc5605952581bd",
+                "nb_NO": "96c0f7b21a509c091a17bef09e63c86a",
+                "nl_NL": "955ddef1232a0f041da220fc6fca9724",
+                "ru_RU": "1bf1eca5a607665fb78cff1460ff2b45",
+                "sv_SE": "45581d17c925a2c742a8836c27de6d22"
             }
         },
         "USBOP04": {
             "_path": "data/sfx/USBOP04.wav",
             "lang_hash_md5": {
-                "fr_FR": "ad31a5239b5decfeb2bc51654b977280",
-                "en_GB": "6dd4088669c18221e932545b224d8cce",
+                "da_DK": "83f03bb8727c0b3e74242cf5a586ae0e",
                 "en_US": "6dd4088669c18221e932545b224d8cce",
-                "ru_RU": "2184d80013c92a713784a69c7877c16e"
+                "es_ES": "172d65e1ec4d31ed4f8eb48cca5e2e1e",
+                "fr_FR": "ad31a5239b5decfeb2bc51654b977280",
+                "it_IT": "35f8ec160a8283b9ae79544aa43c731e",
+                "nb_NO": "b416e250a38c78383c5939d7cf6b830e",
+                "nl_NL": "e76bb0e0c75cdce5969bd76933684e99",
+                "ru_RU": "2184d80013c92a713784a69c7877c16e",
+                "sv_SE": "c8e5398067518da9956deb132d0ff0a1"
             }
         },
         "USBOP05": {
             "_path": "data/sfx/USBOP05.wav",
             "lang_hash_md5": {
-                "fr_FR": "f11b5cec682f70ff00ae1168f8fc00fb",
+                "da_DK": "7b87b8fa2ab436896c7f903a1c5e6fdc",
                 "en_US": "49bc325a95e99eb4edd1c5aa9baa0f13",
-                "ru_RU": "9e13602a2da8dab33e1be8c91cefb137"
+                "es_ES": "306444a88a69a5bd5dc73df3a8555b16",
+                "fr_FR": "f11b5cec682f70ff00ae1168f8fc00fb",
+                "it_IT": "2533cf9a886291a3538ff4a862b25fb1",
+                "nb_NO": "76a7755cdfe701da53301983be807157",
+                "nl_NL": "a6229ab4dac3d20a1c4db067a0cecaa9",
+                "ru_RU": "9e13602a2da8dab33e1be8c91cefb137",
+                "sv_SE": "c0b689e292f83bc017275806d3e31cf2"
             }
         }
     },
