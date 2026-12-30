@@ -37,7 +37,6 @@ class SettingsTab(ttk.Frame):
         game.pack(fill="x", pady=(0, 12))
         game.columnconfigure(0, weight=1)
         ttk.Label(game, text=t("settings.game_path.help"), wraplength=800, justify="left").grid(row=0, column=0, columnspan=3, sticky="w", pady=(0, 8))
-        ttk.Entry(game, textvariable=self._path_var, state="readonly").grid(row=1, column=0, sticky="ew", padx=(0, 8))
         # Liste déroulante : favoris (★) puis récents ; choisir une ligne change de dossier de jeu tout de suite.
         self._path_combo = ttk.Combobox(game, state="readonly")
         self._path_combo.grid(row=1, column=0, sticky="ew", padx=(0, 8))
