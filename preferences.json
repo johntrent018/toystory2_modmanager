@@ -1,5 +1,11 @@
 {
-  "language": "fr_FR",
+  "language": "en_GB",
   "game_path": "",
-  "game_exe_language": ""
+  "game_exe_language": "",
+  "favorite_game_paths": [
+
+  ],
+  "recent_game_paths": [
+    
+  ]
 }
