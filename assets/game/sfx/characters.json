@@ -18,10 +18,22 @@
         "BuzClimb": "data/sfx/BuzClimb.wav",
         "Buzshake": "data/sfx/Buzshake.wav",
         "Buzskid": "data/sfx/Buzskid.wav",
-        "Buzwing": "data/sfx/Buzwing.wav",
-        "BuzSpin": "data/sfx/BuzSpin.wav",
-        "BuzTSpin": "data/sfx/BuzTSpin.wav",
-        "BuzWhirl": "data/sfx/BuzWhirl.wav",
+        "Buzwing": {
+            "_icon": "assets/icons/characters/buzz_wings.webp",
+            "_path": "data/sfx/Buzwing.wav"
+        },
+        "BuzSpin": {
+            "_icon": "assets/icons/characters/buzz_wings.webp",
+            "_path": "data/sfx/BuzSpin.wav"
+        },
+        "BuzTSpin": {
+            "_icon": "assets/icons/characters/buzz_wings.webp",
+            "_path": "data/sfx/BuzTSpin.wav"
+        },
+        "BuzWhirl": {
+            "_icon": "assets/icons/characters/buzz_wings.webp",
+            "_path": "data/sfx/BuzWhirl.wav"
+        },
         "BuzDizzy": "data/sfx/BuzDizzy.wav",
         "BuzStomp": {
             "_icon": "assets/icons/characters/buzz_stomp.ico",
@@ -31,10 +43,22 @@
             "_icon": "assets/icons/characters/buzz_stomp.ico",
             "_path": "data/sfx/SprngJmp.wav"
         },
-        "BuzLaser": "data/sfx/BuzLaser.wav",
-        "LasrRic1": "data/sfx/LasrRic1.wav",
-        "BuzPwrUp": "data/sfx/BuzPwrUp.wav",
-        "BuzYLasr": "data/sfx/BuzYLasr.wav",
+        "BuzLaser": {
+            "_icon": "assets/icons/characters/buzz_laser.webp",
+            "_path": "data/sfx/BuzLaser.wav"
+        },
+        "LasrRic1": {
+            "_icon": "assets/icons/characters/buzz_laser.webp",
+            "_path": "data/sfx/LasrRic1.wav"
+        },
+        "BuzPwrUp": {
+            "_icon": "assets/icons/characters/buzz_laser.webp",
+            "_path": "data/sfx/BuzPwrUp.wav"
+        },
+        "BuzYLasr": {
+            "_icon": "assets/icons/characters/buzz_laser.webp",
+            "_path": "data/sfx/BuzYLasr.wav"
+        },
         "buzjmp3": "data/sfx/buzjmp3.wav",
         "buzdie1": "data/sfx/buzdie1.wav",
         "Bootlnch": {
