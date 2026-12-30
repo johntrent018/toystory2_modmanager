@@ -10,7 +10,7 @@ from app.models.errors import ModError
 from app.models.file_source import FileSource
 from app.models.resource_table import Resource, ResourceId, get_resources
 from app.models.logo import LOGO_NAME, build_logo_png, load_image
-from app.models.mod import IMAGE_EXTENSIONS, Mod, ModTexts, slugify
+from app.models.mod import IMAGE_EXTENSIONS, Mod, ModTexts, make_mod_id, slugify
 from app.models.mod_activator import ModActivator
 from app.models.mod_repository import MAX_MEMBER_SIZE, ModRepository
 from app.models.file_checks import bmp_problem, has_expected_signature
@@ -381,6 +381,13 @@ class CreateModController:
         # Doublon vérifié AVANT de toucher à quoi que ce soit.
         if self._repo.is_taken(default_name, author, self._editing):
             return None, t("errors.duplicate_mod", name=default_name, author=author)
+
+        # Changer le nom ou l'auteur change l'identifiant du mod : un mod actif sur une AUTRE installation du jeu y deviendrait
+        # introuvable alors que ses fichiers y sont installés. On refuse jusqu'à ce qu'il y soit désactivé.
+        if self._editing is not None and make_mod_id(default_name, author) != self._editing.mod_id:
+            elsewhere = self._activator.installs_where_active(self._editing.mod_id)
+            if elsewhere:
+                return None, t("errors.mod_active_elsewhere", installs="\n".join(elsewhere))
 
         old_mod = self._editing
         was_active = self.editing_is_active()

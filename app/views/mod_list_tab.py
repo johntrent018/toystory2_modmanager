@@ -625,4 +625,6 @@ class ModListTab(ttk.Frame):
         self._refresh_toggle()
 
     def _on_game_path_changed(self, **_: object) -> None:
+        """Un autre dossier de jeu : chaque installation a ses propres mods actifs, on recolore les voyants."""
+        self._paint_rows()
         self._refresh_toggle()

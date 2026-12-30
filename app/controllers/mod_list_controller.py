@@ -170,12 +170,16 @@ class ModListController:
         return None
 
     def delete_mod(self, mod: Mod) -> str | None:
-        """Supprime un mod (le désactive d'abord s'il est actif).
-        Delete a mod (disabling it first if it is active).
+        """Supprime un mod (le désactive d'abord s'il est actif sur l'installation courante).
+        Delete a mod (disabling it first if it is active on the current installation).
 
-        Si la désactivation échoue (ex. dossier du jeu introuvable), rien n'est supprimé :
-        on ne laisse jamais un mod "actif" dont l'archive a disparu.
+        Si le mod est encore actif sur une AUTRE installation du jeu, rien n'est supprimé : ses fichiers y sont installés et
+        on ne saurait plus les restaurer. Si la désactivation échoue, rien n'est supprimé non plus : on ne laisse jamais
+        un mod "actif" dont l'archive a disparu.
         """
+        elsewhere = self._activator.installs_where_active(mod.mod_id)
+        if elsewhere:
+            return self._lang.t("errors.mod_active_elsewhere", installs="\n".join(elsewhere))
         try:
             if self._activator.is_active(mod.mod_id):
                 self._activator.deactivate(mod)

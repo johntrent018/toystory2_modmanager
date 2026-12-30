@@ -11,7 +11,11 @@
             "cz_CZ": "Czech", "pl_PL": "Polish", "ru_RU": "Russian", "en_US": "USA", "en_GB": "UK",
             "fr_FR": "French", "de_DE": "German", "se_SV": "Swedish", "no_NO": "Norwegian", "es_ES": "Spanish",
             "nl_NL": "Dutch", "da_DK": "Danish", "it_IT": "Italian", "fi_FI": "Finnish"
-        }
+        },
+        "favorite_add": "Add to favourites",
+        "favorite_remove": "Remove from favourites",
+        "missing": "folder not found",
+        "forget_question": "This folder no longer exists:\n{path}\n\nRemove it from the favourites and recents?"
     },
     "language": {
         "title": "Preferred language",

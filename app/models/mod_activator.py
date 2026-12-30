@@ -18,6 +18,8 @@ from app.models.mod_repository import ModRepository
 from app.models.ngn import NgnError, apply_texture_patches
 from app.models.resource_table import Resource, ResourceId, get_resources
 
+INSTALLS_DIR = "_installs"        # mods/_installs/<installation>/ : état propre à chaque dossier d'installation du jeu
+INSTALL_INFO = "install.json"     # dans ce dossier : {"path": chemin du jeu}, pour savoir à quelle installation il correspond
 
 @dataclass
 class _Task:
@@ -53,22 +55,78 @@ class ModActivator:
         self._game_path_manager = game_path_manager
         self._bus = bus
         self._table = get_resources()
-        self._state_file = repository.mods_dir / "active_mods.json"
-
+        self._known_installs: set[str] = set()  # installations dont le dossier d'état est déjà prêt (évite de le revérifier)
+    
     # ------------------------------------------------------- état (mods actifs)
 
-    def _load_active_ids(self) -> list[str]:
+    def _install_dir(self) -> Path | None:
+        """Dossier d'état de l'installation COURANTE du jeu (mods actifs + sauvegardes d'originaux), ou None si le
+        dossier du jeu n'est pas valide. State folder of the CURRENT game installation, or None.
+
+        Chaque dossier d'installation du jeu a le sien : mods/_installs/<installation>/. On peut ainsi garder des mods actifs
+        sur un jeu français, passer à un jeu russe où ils sont inactifs, puis retrouver l'état du jeu français.
+        """
+        install_id = self._game_path_manager.install_id()
+        game_path = self._game_path_manager.get_path()
+        if install_id is None or game_path is None:
+            return None
+        folder = self._repo.mods_dir / INSTALLS_DIR / install_id
+        if install_id not in self._known_installs:
+            if not folder.is_dir():
+                folder.mkdir(parents=True, exist_ok=True)
+                self._adopt_legacy_state(folder)
+            try:
+                (folder / INSTALL_INFO).write_text(json.dumps({"path": str(game_path)}, indent=2), encoding="utf-8")
+            except OSError:
+                pass  # simple information : son absence n'empêche rien
+            self._known_installs.add(install_id)
+        return folder
+
+    def _adopt_legacy_state(self, folder: Path) -> None:
+        """Anciennes versions : mods actifs et sauvegardes étaient communs à tout. La PREMIÈRE installation rencontrée
+        les reprend (on suppose qu'ils viennent du jeu configuré). / Old versions kept one shared state: the first
+        installation met adopts it.
+        """
+        legacy_state = self._repo.mods_dir / "active_mods.json"
+        legacy_vanilla = self._repo.vanilla_dir
         try:
-            data = json.loads(self._state_file.read_text(encoding="utf-8"))
+            if legacy_state.is_file():
+                os.replace(legacy_state, folder / "active_mods.json")
+            if legacy_vanilla.is_dir() and any(legacy_vanilla.iterdir()):
+                shutil.move(str(legacy_vanilla), str(folder / "_vanilla"))
+        except OSError:
+            pass  # reprise impossible : cette installation repart de zéro (les anciennes données restent en place)
+
+    def _state_path(self) -> Path | None:
+        """Fichier des mods actifs de l'installation courante. / Active-mods file of the current installation."""
+        folder = self._install_dir()
+        return folder / "active_mods.json" if folder is not None else None
+
+    def _vanilla_root(self) -> Path:
+        """Dossier des sauvegardes d'originaux de l'installation courante. / Backups folder of the current installation."""
+        folder = self._install_dir()
+        if folder is None:
+            raise ModError("errors.game_path_missing")
+        return folder / "_vanilla"
+
+    def _load_active_ids(self) -> list[str]:
+        path = self._state_path()
+        if path is None:
+            return []  # pas de dossier de jeu valide : aucun mod actif
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
             return [str(mod_id) for mod_id in data.get("active", [])]
         except (OSError, json.JSONDecodeError, AttributeError):
             return []  # fichier absent ou illisible : aucun mod actif
 
     def _save_active_ids(self, ids: list[str]) -> None:
+        path = self._state_path()
+        if path is None:
+            raise ModError("errors.game_path_missing")
         try:
-            self._state_file.write_text(json.dumps({"active": ids}, indent=2), encoding="utf-8")
+            path.write_text(json.dumps({"active": ids}, indent=2), encoding="utf-8")
         except OSError as err:
-            raise ModError("errors.write_failed", path=str(self._state_file), reason=str(err)) from err
+            raise ModError("errors.write_failed", path=str(path), reason=str(err)) from err
 
     def _set_active(self, mod_id: str, active: bool) -> None:
         """Met à jour active_mods.json puis prévient les vues. / Update state, notify views."""
@@ -81,6 +139,31 @@ class ModActivator:
     def is_active(self, mod_id: str) -> bool:
         """Ce mod est-il actif ? / Is this mod active?"""
         return mod_id in self._load_active_ids()
+
+    def installs_where_active(self, mod_id: str) -> list[str]:
+        """Chemins des AUTRES installations du jeu où ce mod est actif (l'installation courante est exclue).
+        Paths of the OTHER game installations where this mod is active (the current one excluded).
+
+        Sert à refuser de supprimer ou de renommer un mod dont les fichiers sont encore installés ailleurs.
+        """
+        current = self._install_dir()
+        found: list[str] = []
+        root = self._repo.mods_dir / INSTALLS_DIR
+        try:
+            folders = sorted(path for path in root.iterdir() if path.is_dir() and path != current)
+        except OSError:
+            return found
+        for folder in folders:
+            try:
+                active = json.loads((folder / "active_mods.json").read_text(encoding="utf-8")).get("active", [])
+            except (OSError, json.JSONDecodeError, AttributeError):
+                continue
+            if mod_id in active:
+                try:
+                    found.append(str(json.loads((folder / INSTALL_INFO).read_text(encoding="utf-8")).get("path", folder.name)))
+                except (OSError, json.JSONDecodeError, AttributeError):
+                    found.append(folder.name)
+        return found
 
     def _active_mods(self) -> list[Mod]:
         """Les mods actifs, dans l'ordre d'activation (les archives disparues sont ignorées)."""
@@ -112,16 +195,17 @@ class ModActivator:
         return self._game_path_manager.exe_language
 
     def original_file(self, resource: Resource) -> Path | None:
-        """Fichier ORIGINAL d'une ressource : la sauvegarde de mods/_vanilla si elle existe, sinon le fichier du jeu.
+        """Fichier ORIGINAL d'une ressource : la sauvegarde de cette installation si elle existe, sinon le fichier du jeu.
         None si aucun des deux n'est disponible. Sert à écouter le son d'origine avant de le remplacer.
         """
-        backup = self._repo.vanilla_dir / resource.vanilla_path
+        game_path = self._game_path_manager.get_path()
+        if game_path is None:
+            return None
+        backup = self._vanilla_root() / resource.vanilla_path
         if backup.is_file():
             return backup
-        game_path = self._game_path_manager.get_path()
-        if game_path is not None and (game_path / resource.game_path).is_file():
-            return game_path / resource.game_path
-        return None
+        target = game_path / resource.game_path
+        return target if target.is_file() else None
 
     # -------------------------------------------------------------- opérations
 
@@ -187,7 +271,7 @@ class ModActivator:
         return owners
 
     def _vanilla_file(self, owner: Resource) -> Path:
-        return self._repo.vanilla_dir / owner.vanilla_path
+        return self._vanilla_root() / owner.vanilla_path
 
     def _plan(self, game_path: Path, owners: set[ResourceId], active_after: list[Mod]) -> list[_Task]:
         """Pour chaque fichier concerné : que doit-il contenir une fois `active_after` actifs ?"""
@@ -214,7 +298,7 @@ class ModActivator:
                 raise ModError("errors.level_folder_missing", folder=str(task.target.parent))
             vanilla = self._vanilla_file(task.owner)
             if task.mode == "vanilla" and not vanilla.is_file():  # restaurer exige une sauvegarde
-                raise ModError("errors.vanilla_missing", file=vanilla.relative_to(self._repo.vanilla_dir).as_posix())
+                raise ModError("errors.vanilla_missing", file=vanilla.relative_to(self._vanilla_root()).as_posix())
             if task.mode != "vanilla" and not vanilla.is_file() and not task.target.is_file():
                 # modifier exige de pouvoir sauvegarder l'original (ou d'en avoir déjà une)
                 raise ModError("errors.game_file_missing", file=task.owner.game_path.as_posix())

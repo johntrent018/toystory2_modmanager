@@ -1,9 +1,20 @@
 """Contrôleur de l'onglet « Paramètres ». / Controller for the settings tab."""
 from __future__ import annotations
 
+from dataclasses import dataclass
+from pathlib import Path
+from app.game_path_manager import GamePath_Manager, same_path
 from app.game_path_manager import GamePath_Manager
 from app.language_manager import LanguageManager
 
+@dataclass(frozen=True)
+class PathChoice:
+    """Un chemin proposé dans la liste des dossiers de jeu (favori ou récent). / A path offered in the folders list."""
+
+    text: str                # le chemin
+    favorite: bool           # est-il dans les favoris ?
+    exists: bool             # le dossier existe-t-il encore (et contient-il « data ») ?
+    edition: str | None      # édition de son toy2.exe (« fr_FR »…), None si inconnue ou introuvable
 
 class SettingsController:
     """Expose les réglages à la vue. / Exposes the settings to the view."""
@@ -33,6 +44,42 @@ class SettingsController:
         if self._game_path_manager.set_path(folder):
             return None
         return self._lang.t("settings.game_path.invalid_selection")
+
+    # ----------------------------------------------------- favoris et récents
+
+    def path_choices(self) -> list[PathChoice]:
+        """Les chemins proposés : d'abord les favoris, puis les récents qui n'en font pas partie. / Favourites, then recents."""
+        manager = self._game_path_manager
+        favorites = manager.favorites()
+        recents = [path for path in manager.recents() if not manager.is_favorite(path)]
+        return [self._choice(path, True) for path in favorites] + [self._choice(path, False) for path in recents]
+
+    def _choice(self, text: str, favorite: bool) -> PathChoice:
+        exists = GamePath_Manager.is_valid_game_folder(Path(text))
+        return PathChoice(text, favorite, exists, self._game_path_manager.exe_language_of(text) if exists else None)
+
+    def current_choice_index(self, choices: list[PathChoice]) -> int:
+        """Position du chemin du jeu actuel dans `choices` (-1 s'il n'y est pas). / Index of the current path in `choices`."""
+        current = self.game_path_text()
+        return next((i for i, choice in enumerate(choices) if same_path(choice.text, current)), -1)
+
+    def is_current_favorite(self) -> bool:
+        """Le chemin du jeu actuel est-il un favori ? / Is the current game path a favourite?"""
+        return self._game_path_manager.is_favorite(self.game_path_text())
+
+    def toggle_current_favorite(self) -> None:
+        """Ajoute le chemin du jeu actuel aux favoris, ou l'en retire. / Add or remove the current path from the favourites."""
+        text = self.game_path_text()
+        if not text:
+            return
+        if self._game_path_manager.is_favorite(text):
+            self._game_path_manager.remove_favorite(text)
+        else:
+            self._game_path_manager.add_favorite(text)
+
+    def forget_path(self, text: str) -> None:
+        """Retire un chemin des favoris et des récents (ex. un dossier qui n'existe plus). / Remove from both lists."""
+        self._game_path_manager.forget_path(text)
 
     # ------------------------------------------------------------------ langue
 

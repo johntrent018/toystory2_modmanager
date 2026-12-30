@@ -33,5 +33,6 @@
     "file_too_large": "« {file} » est trop volumineux (maximum {max} Mo).",
     "bmp_wrong_format": "« {file} » doit être un BMP de {width}×{height} pixels, {bits} bits, non compressé (trouvé : {found}).",
     "ngn_invalid": "Le fichier NGN « {file} » du jeu n'a pas pu être modifié : {reason}",
-    "audio_too_long": "« {file} » dure {duration} : la durée maximale est de {max}."
+    "audio_too_long": "« {file} » dure {duration} : la durée maximale est de {max}.",
+    "mod_active_elsewhere": "Ce mod est actif sur d'autres installations du jeu :\n{installs}\n\nDésactive-le d'abord sur chacune d'elles (change de dossier du jeu dans les Paramètres)."
 }

@@ -27,16 +27,15 @@ class ModRepository:
 
     Arborescence gérée :
         mods/
-        ├── _vanilla/        sauvegardes des fichiers d'origine, créées à l'activation d'un mod
-        │   └── levels/3.ngn, musics/others/menus.wav…  (dossiers = catégories de game_resources.json)
-        ├── active_mods.json (géré par ModActivator)
+        ├── _installs/       un sous-dossier par installation du jeu (géré par ModActivator) :
+        │   └── <installation>/active_mods.json + _vanilla/levels/3.ngn, bgm/others/menus.wav…
         └── <mod_id>.zip     un mod = une archive
     """
 
     def __init__(self, mods_dir: Path) -> None:
         self.mods_dir = mods_dir
-        self.vanilla_dir = mods_dir / "_vanilla"
-        self.vanilla_dir.mkdir(parents=True, exist_ok=True)  # crée aussi mods/
+        self.vanilla_dir = mods_dir / "_vanilla"  # ANCIENNE sauvegarde commune : reprise par la 1re installation (ModActivator)
+        self.mods_dir.mkdir(parents=True, exist_ok=True)
         self._migrate_legacy_vanilla()
 
     def _migrate_legacy_vanilla(self) -> None:

@@ -5,7 +5,7 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 
-from app.controllers.settings_controller import SettingsController
+from app.controllers.settings_controller import PathChoice, SettingsController
 from app.event_bus import EventBus, Events
 from app.language_manager import LanguageManager
 from app.views.exe_info import flag_image, recognized_text
@@ -23,7 +23,7 @@ class SettingsTab(ttk.Frame):
         super().__init__(parent, padding=12)
         self._controller = controller
         self._lang = lang
-        self._path_var = tk.StringVar()
+        self._choices: list[PathChoice] = []  # chemins proposés dans la liste déroulante (favoris puis récents)
         self._language_codes: list[str] = []
         self._build_ui()
         bus.subscribe(Events.GAME_PATH_CHANGED, self._on_game_path_changed, owner=self)
@@ -36,16 +36,21 @@ class SettingsTab(ttk.Frame):
         game = ttk.LabelFrame(self, text=t("settings.game_path.title"), padding=12)
         game.pack(fill="x", pady=(0, 12))
         game.columnconfigure(0, weight=1)
-        ttk.Label(game, text=t("settings.game_path.help"), wraplength=800, justify="left").grid(
-            row=0, column=0, columnspan=2, sticky="w", pady=(0, 8))
+        ttk.Label(game, text=t("settings.game_path.help"), wraplength=800, justify="left").grid(row=0, column=0, columnspan=3, sticky="w", pady=(0, 8))
         ttk.Entry(game, textvariable=self._path_var, state="readonly").grid(row=1, column=0, sticky="ew", padx=(0, 8))
-        ttk.Button(game, text=t("common.browse"), command=self._on_browse).grid(row=1, column=1)
+        # Liste déroulante : favoris (★) puis récents ; choisir une ligne change de dossier de jeu tout de suite.
+        self._path_combo = ttk.Combobox(game, state="readonly")
+        self._path_combo.grid(row=1, column=0, sticky="ew", padx=(0, 8))
+        self._path_combo.bind("<<ComboboxSelected>>", self._on_path_selected)
+        ttk.Button(game, text=t("common.browse"), command=self._on_browse).grid(row=1, column=1, padx=(0, 8))
+        self._favorite_button = ttk.Button(game, command=self._on_favorite_clicked)
+        self._favorite_button.grid(row=1, column=2)
         self._status = ttk.Label(game)
-        self._status.grid(row=2, column=0, columnspan=2, sticky="w", pady=(8, 0))
+        self._status.grid(row=2, column=0, columnspan=3, sticky="w", pady=(8, 0))
         # Édition (langue) de toy2.exe : drapeau + phrase, affichés seulement si elle est reconnue.
         self._exe_flag: object = None  # référence à l'image du drapeau (sinon Tkinter la perd)
         self._exe_label = ttk.Label(game, compound="left")
-        self._exe_label.grid(row=3, column=0, columnspan=2, sticky="w", pady=(4, 0))
+        self._exe_label.grid(row=3, column=0, columnspan=3, sticky="w", pady=(4, 0))
         self._exe_label.grid_remove()
 
         # --- Langue préférée
@@ -83,16 +88,55 @@ class SettingsTab(ttk.Frame):
     def _on_game_path_changed(self, **_: object) -> None:
         self._refresh()
 
+    def _choice_label(self, choice: PathChoice) -> str:
+        """Texte d'une ligne de la liste : ★ si favori, le chemin, puis l'édition du jeu (ou « dossier introuvable »)."""
+        t = self._lang.t
+        star = "★ " if choice.favorite else ""
+        if not choice.exists:
+            return f"{star}{choice.text}  ({t('settings.game_path.missing')})"
+        if choice.edition:
+            return f"{star}{choice.text}  ({t(f'settings.game_path.exe_versions.{choice.edition}')})"
+        return f"{star}{choice.text}"
+
+    def _on_path_selected(self, _event: tk.Event) -> None:
+        """Un chemin de la liste a été choisi : on l'utilise (ou on propose de l'oublier s'il n'existe plus)."""
+        t = self._lang.t
+        index = self._path_combo.current()
+        if 0 <= index < len(self._choices):
+            choice = self._choices[index]
+            if not choice.exists:
+                if messagebox.askyesno(t("common.error"), t("settings.game_path.forget_question", path=choice.text), parent=self):
+                    self._controller.forget_path(choice.text)
+            elif self._controller.current_choice_index([choice]) != 0:  # déjà le dossier actuel : rien à faire
+                error = self._controller.set_game_path(choice.text)
+                if error:
+                    messagebox.showerror(t("common.error"), error, parent=self)
+        self._refresh()
+
+    def _on_favorite_clicked(self) -> None:
+        self._controller.toggle_current_favorite()
+        self._refresh()
+
     def _refresh(self) -> None:
-        """Affiche le chemin, son état (valide ou non) et l'édition reconnue de l'exécutable.
-        Show the path, its status and the recognised edition of the executable.
+        """Affiche la liste des chemins, le chemin actuel, son état (valide ou non) et l'édition reconnue de l'exécutable.
+        Show the paths list, the current path, its status and the recognised edition of the executable.
         """
-        self._path_var.set(self._controller.game_path_text())
-        valid = self._controller.is_game_path_valid()
-        if valid:
-            self._status.configure(text=self._lang.t("settings.game_path.status_valid"), foreground=GREEN)
+        t = self._lang.t
+        self._choices = self._controller.path_choices()
+        self._path_combo.configure(values=[self._choice_label(choice) for choice in self._choices])
+        index = self._controller.current_choice_index(self._choices)
+        if index >= 0:
+            self._path_combo.current(index)
         else:
-            self._status.configure(text=self._lang.t("settings.game_path.status_invalid"), foreground=RED)
+            self._path_combo.set(self._controller.game_path_text())
+        valid = self._controller.is_game_path_valid()
+        self._favorite_button.configure(
+            text=t("settings.game_path.favorite_remove" if self._controller.is_current_favorite() else "settings.game_path.favorite_add"),
+            state="normal" if valid else "disabled")
+        if valid:
+            self._status.configure(text=t("settings.game_path.status_valid"), foreground=GREEN)
+        else:
+            self._status.configure(text=t("settings.game_path.status_invalid"), foreground=RED)
         code = self._controller.game_exe_language() if valid else None
         if code is None:
             self._exe_flag = None

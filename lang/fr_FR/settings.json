@@ -22,7 +22,11 @@
             "da_DK": "danoise",
             "it_IT": "italienne",
             "fi_FI": "finlandaise"
-        }
+        },
+        "favorite_add": "Ajouter aux favoris",
+        "favorite_remove": "Retirer des favoris",
+        "missing": "dossier introuvable",
+        "forget_question": "Ce dossier n'existe plus :\n{path}\n\nLe retirer des favoris et des récents ?"
     },
     "language": {
         "title": "Langue préférée",
