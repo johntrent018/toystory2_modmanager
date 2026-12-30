@@ -113,11 +113,11 @@
     },
     "slinky": {
         "_name": "Slinky Dog",
-        "USLIN01": "Ha ha ha ha! Howdy folks!",
-        "USLIN13": "Hi, Buzz!",
-        "USLIN15": "Ready for the race?",
-        "USLIN16": "You did great, Buzz!",
-        "USLIN17": "Well done, Buzz!"
+        "USSLIN01": "Ha ha ha ha! Howdy folks!",
+        "USSLIN13": "Hi, Buzz!",
+        "USSLIN15": "Ready for the race?",
+        "USSLIN16": "You did great, Buzz!",
+        "USSLIN17": "Well done, Buzz!"
     },
     "mama_chicken": {
         "_name": "Mama Hen",

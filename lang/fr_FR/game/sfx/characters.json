@@ -113,11 +113,11 @@
     },
     "slinky": {
         "_name": "Zig-Zag",
-        "USLIN01": "Ha ha ha ha ! Salut la compagnie !",
-        "USLIN13": "Salut, Buzz !",
-        "USLIN15": "Prêt pour la course ?",
-        "USLIN16": "Tu t'es bien débrouillé, Buzz !",
-        "USLIN17": "Bien joué, Buzz !"
+        "USSLIN01": "Ha ha ha ha ! Salut la compagnie !",
+        "USSLIN13": "Salut, Buzz !",
+        "USSLIN15": "Prêt pour la course ?",
+        "USSLIN16": "Tu t'es bien débrouillé, Buzz !",
+        "USSLIN17": "Bien joué, Buzz !"
     },
     "mama_chicken": {
         "_name": "Maman Poule",
