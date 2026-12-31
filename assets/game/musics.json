@@ -1,11 +1,6 @@
 {
     "levels": {
-        "1": {
-            "_path": "audio/fullhouse.wav",
-            "lang_path": {
-                "fr_FR": "audio/house.wav"
-            }
-        },
+        "1": "audio/house.wav",
         "2": "audio/neighbou.wav",
         "3": "audio/buzvred.wav",
         "4": "audio/constr.wav",

@@ -5,7 +5,7 @@ Les fichiers JSON de assets/game/ sont LA source de vérité : ils relient chaqu
 la musique du menu…) au fichier du jeu à remplacer. Rangement (même structure que lang/<langue>/game/) :
 
     assets/game/levels.json       →  {"3": "data/level06/level.ngn", ...}
-    assets/game/musics.json        →  {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}
+    assets/game/musics.json       →  {"levels": {"1": "audio/house.wav"}, "others": {…}}
     assets/game/screens.json      →  {"misc": {…}, "loading_levels": {…}}
     assets/game/cutscenes.json    →  {"intro": {…}, "movie_bits": {…}}
     assets/game/sfx/<groupe>.json →  un fichier par grand groupe d'effets sonores
@@ -15,7 +15,7 @@ Ces fichiers sont réassemblés en UN SEUL arbre, dont les clés de premier nive
 (levels, musics, screens, cutscenes, sfx) :
 
     "levels": {"3": "data/level06/level.ngn", ...}                  → catégorie ("levels",), clé "3"
-    "musics": {"levels": {"1": "audio/fullhouse.wav"}, "others": {…}}  → catégorie ("musics", "levels"), clé "1"
+    "musics": {"levels": {"1": "audio/house.wav"}, "others": {…}}  → catégorie ("musics", "levels"), clé "1"
 
 Les dictionnaires imbriqués forment les dossiers (catégories) ; les textes sont les ressources.
 (Le dossier assets/game/texts/ n'est pas encore utilisé.)
