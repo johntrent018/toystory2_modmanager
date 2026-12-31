@@ -108,6 +108,22 @@ def _draw_chevron_down(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
     """Chevron « v » (groupe déplié). / Down chevron (expanded group)."""
     _round_line(draw, [(5 * u, 9 * u), (12 * u, 16 * u), (19 * u, 9 * u)], 2.6 * u, color)
 
+def _star_points(u: float) -> list[tuple[float, float]]:
+    """Les 10 sommets d'une étoile à cinq branches (pointes et creux en alternance). / The ten vertices of a five-pointed star."""
+    cx, cy, outer, inner = 12 * u, 12.8 * u, 10.2 * u, 4.4 * u
+    return [(cx + (outer if i % 2 == 0 else inner) * math.cos(math.radians(-90 + i * 36)),
+             cy + (outer if i % 2 == 0 else inner) * math.sin(math.radians(-90 + i * 36))) for i in range(10)]
+
+
+def _draw_star(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Étoile creuse (contour seul), de la couleur demandée. / Hollow star (outline only)."""
+    points = _star_points(u)
+    _round_line(draw, points + [points[0], points[1]], 2.0 * u, color)
+
+
+def _draw_star_filled(draw: ImageDraw.ImageDraw, u: float, color: str) -> None:
+    """Étoile pleine, toujours dorée quelle que soit la couleur demandée (c'est le signe d'un favori). / Filled star, always gold."""
+    draw.polygon(_star_points(u), fill="#f2b01e")
 
 DRAWERS: dict[str, Callable[[ImageDraw.ImageDraw, float, str], None]] = {
     "refresh": _draw_refresh,
@@ -120,6 +136,8 @@ DRAWERS: dict[str, Callable[[ImageDraw.ImageDraw, float, str], None]] = {
     "arrow_down": _draw_arrow_down,
     "chevron_right": _draw_chevron_right,
     "chevron_down": _draw_chevron_down,
+    "star": _draw_star,
+    "star_filled": _draw_star_filled,
 }
 
 
