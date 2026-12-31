@@ -59,8 +59,11 @@
     },
     "bomberplane": {
         "_name": "Bombardier",
-        "FlyBy1": "Boss qui vole tout près de Buzz (1)",
-        "FlyBy2": "Boss qui vole tout près de Buzz (2)"
+        "BiPlane": "Avion qui vole normalement",
+        "FlyBy1": "Avion qui fonce sur Buzz (1)",
+        "FlyBy2": "Avion qui fonce sur Buzz (2)",
+        "PlaneGun": "Avion qui mitraille",
+        "Sputter": "L'avion prend des dégâts"
     },
     "jackhammer": {
         "_name": "Marteau-piqueur",

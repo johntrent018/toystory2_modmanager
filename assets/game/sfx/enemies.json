@@ -59,8 +59,11 @@
     },
     "bomberplane": {
         "_icon": "assets/icons/enemies/bomberplane.webp",
+        "BiPlane": "data/sfx/BiPlane.wav",
         "FlyBy1": "data/sfx/FlyBy1.wav",
-        "FlyBy2": "data/sfx/FlyBy2.wav"
+        "FlyBy2": "data/sfx/FlyBy2.wav",
+        "PlaneGun": "data/sfx/PlaneGun.wav",
+        "Sputter": "data/sfx/Sputter.wav"
     },
     "jackhammer": {
         "_icon": "assets/icons/enemies/jackhammer.webp",

@@ -7,6 +7,7 @@
         "buzfall1": "data/sfx/buzfall1.wav",
         "Splat": "data/sfx/Splat.wav",
         "WetStepL": "data/sfx/WetStepL.wav",
+        "Splash": "data/sfx/Splash.wav",
         "buzpush1": {
             "_icon": "assets/icons/characters/buzz_push.ico",
             "_path": "data/sfx/buzpush1.wav"
@@ -92,7 +93,7 @@
         },
         "UndrWatr": "data/sfx/UndrWatr.wav",
         "BUZZINF": {
-            "_path": "data/sfx/BUZZINF.wav",
+            "_path": "data/sfx/.wav",
             "lang_hash_md5": {
                 "da_DK": "f1d394b44b627fc717fe025ad618a45a",
                 "en_US": "50a6317743318226f91a955b1947c159",

@@ -21,19 +21,23 @@
     "1": {
         "Level01": "Bruitages sur l'écran de choix du niveau",
         "SheepBaa": "Bêlement des moutons",
+        "CotLatch": "Les verrous du berceau cèdent",
         "ElecDril": "Perceuses dans le garage",
-        "ElecSaw": "Scies dans le garage"
+        "ElecSaw": "Scies dans le garage",
+        "SpadeFal": "Pelle qui tombe dans le garage",
+        "HotSplsh": "Projections d'eau bouillante de la casserole dans la cuisine"
     },
     "2": {
         "Level02": "Bruitages sur l'écran de choix du niveau",
         "SoldrHuh": "Cri d'un petit soldat",
         "SoldrYes": "Petit soldat récolté",
+        "Flare": "Fusée de détresse des petits soldats",
         "Inflate": "Gonflement de la bouée canard (ballons niv.5 aussi ?)",
         "Mower": "Tondeuse à gazon"
     },
     "3": {
         "Level03": "Bruitages sur l'écran de choix du niveau",
-        "BiPlane": "Avion qui vole normalement"
+        "grndwind": "Bruits d'ambiance avant le début du combat"
     },
     "4": {
         "Level04": "Bruitages sur l'écran de choix du niveau",
@@ -47,7 +51,7 @@
     },
     "6": {
         "Level06": "Bruitages sur l'écran de choix du niveau",
-        "BigWind": "Bruits du vent (dans le niveau)"
+        "BigWind": "Bruits d'ambiance avant le début du combat"
     },
     "7": {
         "Level07": "Bruitages sur l'écran de choix du niveau",
@@ -86,7 +90,8 @@
     },
     "13": {
         "Level13": "Bruitages sur l'écran de choix du niveau",
-        "PickAxe": "Pioche de Papy Pépite"
+        "PickAxe": "Pioche de Papy Pépite",
+        "ConvBelt": "Bruit des tapis roulants"
     },
     "14": {
         "Level14": "Bruitages sur l'écran de choix du niveau",
@@ -95,6 +100,7 @@
         "Thunder": "Bruit de la foudre"
     },
     "15": {
-        "Level15": "Bruitages sur l'écran de choix du niveau"
+        "Level15": "Bruitages sur l'écran de choix du niveau",
+        "Explobig": "Valise qui s'ouvre"
     }
 }

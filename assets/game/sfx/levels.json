@@ -22,21 +22,25 @@
         "_icon": false,
         "Level01": "data/sfx/Level01.wav",
         "SheepBaa": "data/sfx/SheepBaa.wav",
+        "CotLatch": "data/sfx/CotLatch.wav",
         "ElecDril": "data/sfx/ElecDril.wav",
-        "ElecSaw": "data/sfx/ElecSaw.wav"
+        "ElecSaw": "data/sfx/ElecSaw.wav",
+        "SpadeFal": "data/sfx/SpadeFal.wav",
+        "HotSplsh": "data/sfx/HotSplsh.wav"
     },
     "2": {
         "_icon": false,
         "Level02": "data/sfx/Level02.wav",
         "SoldrHuh": "data/sfx/SoldrHuh.wav",
         "SoldrYes": "data/sfx/SoldrYes.wav",
+        "Flare": "data/sfx/Flare.wav",
         "Inflate": "data/sfx/Inflate.wav",
         "Mower": "data/sfx/Mower.wav"
     },
     "3": {
         "_icon": false,
         "Level03": "data/sfx/Level03.wav",
-        "BiPlane": "data/sfx/BiPlane.wav"
+        "grndwind": "data/sfx/grndwind.wav"
     },
     "4": {
         "_icon": false,
@@ -118,7 +122,8 @@
     },
     "13": {
         "_icon": false,
-        "Level13": "data/sfx/Level13.wav"
+        "Level13": "data/sfx/Level13.wav",
+        "ConvBelt": "data/sfx/ConvBelt.wav"
     },
     "14": {
         "_icon": false,
@@ -129,6 +134,7 @@
     },
     "15": {
         "_icon": false,
-        "Level15": "data/sfx/Level15.wav"
+        "Level15": "data/sfx/Level15.wav",
+        "Explobig": "data/sfx/Explobig.wav"
     }
 }
