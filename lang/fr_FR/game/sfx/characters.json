@@ -146,6 +146,7 @@
     },
     "tikes": {
         "_name": "Mini-bonhommes",
+        "Overhere": "Appel à l'aide des mini-bonhommes",
         "Yippee": "Petit cri de joie des mini-bonhommes"
     }
 }

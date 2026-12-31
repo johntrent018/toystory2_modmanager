@@ -5,5 +5,7 @@
     "BoxFall": "data/sfx/BoxFall.wav",
     "Cancel": "data/sfx/Cancel.wav",
     "Pickup1": "data/sfx/Pickup1.wav",
-    "Pickup5": "data/sfx/Pickup5.wav"
+    "Pickup5": "data/sfx/Pickup5.wav",
+    "GenBeep2": "data/sfx/GenBeep2.wav",
+    "GenBeep7": "data/sfx/GenBeep7.wav"
 }

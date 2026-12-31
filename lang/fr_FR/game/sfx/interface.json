@@ -5,5 +5,7 @@
 	"BoxFall": "Sélection d'une option dans le menu principal ou le menu des options, scroll dans le menu des options, etc.",
 	"Cancel": "Annulation et retour au menu précédent (hors niveaux)",
 	"Pickup1": "Sélection d'une option dans le menu Pause",
-	"Pickup5": "Objet de course ou jeton Pizza Planet récupéré / Fermeture d'une fenêtre de dialogue"
+	"Pickup5": "Objet de course ou jeton Pizza Planet récupéré / Fermeture d'une fenêtre de dialogue",
+    "GenBeep2": "??? (GenBeep2.wav)",
+    "GenBeep7": "??? (GenBeep7.wav)"
 }

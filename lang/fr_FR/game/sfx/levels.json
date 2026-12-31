@@ -42,12 +42,16 @@
     "4": {
         "Level04": "Bruitages sur l'écran de choix du niveau",
         "PistonUp": "Pistons qui remontent",
-        "PistonDn": "Pistons qui écrasent"
+        "PistonDn": "Pistons qui écrasent",
+        "Rivets": "Vis qui tombent"
     },
     "5": {
         "Level05": "Bruitages sur l'écran de choix du niveau",
+        "RainLoop": "Bruit d'ambiance de la pluie",
         "DuckQuak": "Canard (Maman + bébés)",
-        "Ballon": "Ballons de baudruche qui se gonflent"
+        "ElecFan": "Bruit du ventilateur sous le vélum du marché",
+        "Ballon": "Ballons de baudruche qui se gonflent",
+        "ElecShok": "Étincelles du générateur électrique sur le toit (zone du boss)"
     },
     "6": {
         "Level06": "Bruitages sur l'écran de choix du niveau",
@@ -70,7 +74,8 @@
         "Vidgame3": "Bruit n°3 dees bornes d'arcade"
     },
     "9": {
-        "Level09": "Bruitages sur l'écran de choix du niveau"
+        "Level09": "Bruitages sur l'écran de choix du niveau",
+        "Earthqke": "??? (Earthqke.wav)"
     },
     "10": {
         "Level10": "Bruitages sur l'écran de choix du niveau",
@@ -102,6 +107,7 @@
     },
     "15": {
         "Level15": "Bruitages sur l'écran de choix du niveau",
-        "Explobig": "Valise qui s'ouvre"
+        "Explobig": "Valise qui s'ouvre",
+        "PlaneTxi": "Bruit d'ambiance en fond de l'avion prêt à décoller"
     }
 }

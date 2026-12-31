@@ -46,13 +46,17 @@
         "_icon": false,
         "Level04": "data/sfx/Level04.wav",
         "PistonDn": "data/sfx/PistonDn.wav",
-        "PistonUp": "data/sfx/PistonUp.wav"
+        "PistonUp": "data/sfx/PistonUp.wav",
+        "Rivets": "data/sfx/Rivets.wav"
     },
     "5": {
         "_icon": false,
         "Level05": "data/sfx/Level05.wav",
+        "RainLoop": "data/sfx/RainLoop.wav",
         "DuckQuak": "data/sfx/DuckQuak.wav",
-        "Ballon": "data/sfx/Ballon.wav"
+        "ElecFan": "data/sfx/ElecFan.wav",
+        "Ballon": "data/sfx/Ballon.wav",
+        "ElecShok": "data/sfx/ElecShok.wav"
     },
     "6": {
         "_icon": false,
@@ -99,7 +103,8 @@
     },
     "9": {
         "_icon": false,
-        "Level09": "data/sfx/Level09.wav"
+        "Level09": "data/sfx/Level09.wav",
+        "Earthqke": "data/sfx/Earthqke.wav"
     },
     "10": {
         "_icon": false,
@@ -136,6 +141,7 @@
     "15": {
         "_icon": false,
         "Level15": "data/sfx/Level15.wav",
-        "Explobig": "data/sfx/Explobig.wav"
+        "Explobig": "data/sfx/Explobig.wav",
+        "PlaneTxi": "data/sfx/PlaneTxi.wav"
     }
 }
