@@ -77,8 +77,8 @@
         "USHAMM04": "Buzz ! Par ici !",
         "USHAMM05": "Il me faudrait des pièces, Buzz !",
         "USHAMM06": "Salut Buzz !",
-        "USHAMM17": "Oh, bien joué ! Tiens, le Buzz !",
-        "USHAMM18": "Beau boulot, Buzz !"
+        "USHAMM017": "Oh, bien joué ! Tiens, le Buzz !",
+        "USHAMM018": "Beau boulot, Buzz !"
     },
     "bopeep": {
         "_name": "Bo la bergère",

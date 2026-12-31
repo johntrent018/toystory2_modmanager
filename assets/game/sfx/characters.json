@@ -563,6 +563,9 @@
         },
         "USHAMM017": {
             "_path": "data/sfx/USHAMM017.wav",
+            "lang_path": {
+                "fr_FR": "data/sfx/USHAMM17.wav"
+            },
             "lang_hash_md5": {
                 "da_DK": "a3e1e58210cc68db6a397fa3250ddf9e",
                 "en_US": "4b27e8f617d359068af22f1f9e963aee",
@@ -577,6 +580,9 @@
         },
         "USHAMM018": {
             "_path": "data/sfx/USHAMM018.wav",
+            "lang_path": {
+                "fr_FR": "data/sfx/USHAMM18.wav"
+            },
             "lang_hash_md5": {
                 "da_DK": "bd181951a4a63ef4c4ad79e7aae7bea4",
                 "en_US": "4be8697b27bb32176ae93b54a0cb1153",
