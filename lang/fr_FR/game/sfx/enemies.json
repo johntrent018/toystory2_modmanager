@@ -117,7 +117,9 @@
         "USZURG10": "Aaaaah !!!",
         "USZURG12": "Je me vengerais !!!",
         "USZURG13": "Ooo-aah !!!",
-        "USZURG16": "Attrapez-moi ce Buzz l'éclair !"
+        "USZURG16": "Attrapez-moi ce Buzz l'éclair !",
+        "JediExpl": "Zurg qui explose dans les profondeurs de la cage d'ascenseur",
+        "JediWind": "Bruit du souffle de l'explosion"
     },
     "stinkypete": {
         "_name": "Papy Pépite",

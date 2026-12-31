@@ -86,7 +86,8 @@
         "BathWatr": "Le niveau de l'eau change dans la salle de bain"
     },
     "12": {
-        "Level12": "Bruitages sur l'écran de choix du niveau"
+        "Level12": "Bruitages sur l'écran de choix du niveau",
+        "Ventwind": "Bruit d'ambiance en fond pendant le combat"
     },
     "13": {
         "Level13": "Bruitages sur l'écran de choix du niveau",

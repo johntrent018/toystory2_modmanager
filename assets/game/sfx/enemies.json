@@ -221,7 +221,9 @@
                 "ru_RU": "4c072cf91b42f5804bcdfa2ada36e734",
                 "sv_SE": "6f5af78ff2a0212955d071f56d8118f7"
             }
-        }
+        },
+        "JediExpl": "data/sfx/JediExpl",
+        "JediWind": "data/sfx/JediWind"
     },
     "stinkypete": {
         "_icon": "assets/icons/enemies/stinkypete.webp",

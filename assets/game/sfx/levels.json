@@ -118,7 +118,8 @@
     },
     "12": {
         "_icon": false,
-        "Level12": "data/sfx/Level12.wav"
+        "Level12": "data/sfx/Level12.wav",
+        "Ventwind": "data/sfx/Ventwind.wav"
     },
     "13": {
         "_icon": false,
