@@ -114,106 +114,112 @@
         },
         "1": {
             "boss": {
-                "offset_start": "000F0330",
-                "offset_end": "000F0367",
-                "ansi_content": "ha ha ha ha ... defeat the ^tin robot^ to get a ^token^!",
-                "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 74 69 6E 20 72 6F 62 6F 74 5E 20 74 6F 20 67 65 74 20 61 20 5E 74 6F 6B 65 6E 5E 21"
+                "offset_start": "001233D3",
+                "offset_end": "00123419",
+                "ansi_content": "ha ha ha ha ... musíš porazit ^plechového robota^, abys získal ^kupón^!",
+                "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 6D 75 73 ED 9A 20 70 6F 72 61 7A 69 74 20 5E 70 6C 65 63 68 6F 76 E9 68 6F 20 72 6F 62 6F 74 61 5E 2C 20 61 62 79 73 20 7A ED 73 6B 61 6C 20 5E 6B 75 70 F3 6E 5E 21"
             },
             "bopeep_asks_collectibles": {
-                "offset_start": "000F036C",
-                "offset_end": "000F03DE",
-                "ansi_content": "hi buzz! please find my ^five^ missing ^sheep^. when you find them come back and see me for a pizza planet ^token^.",
-                "binary_content": "68 69 20 62 75 7A 7A 21 20 70 6C 65 61 73 65 20 66 69 6E 64 20 6D 79 20 5E 66 69 76 65 5E 20 6D 69 73 73 69 6E 67 20 5E 73 68 65 65 70 5E 2E 20 77 68 65 6E 20 79 6F 75 20 66 69 6E 64 20 74 68 65 6D 20 63 6F 6D 65 20 62 61 63 6B 20 61 6E 64 20 73 65 65 20 6D 65 20 66 6F 72 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                "offset_start": "0012341B",
+                "offset_end": "001234EB",
+                "ansi_content": "ahoj, buzzi! prosím, najdi mi mých ^pìt^ zatoulaných ^ovcí^. až je budeš mít pohromadì, stav se u mì znovu a já ti dám ^kupón^ pizza planet.",
+                "binary_content": "61 68 6F 6A 2C 20 62 75 7A 7A 69 21 20 70 72 6F 73 ED 6D 2C 20 6E 61 6A 64 69 20 6D 69 20 6D FD 63 68 20 5E 70 EC 74 5E 20 7A 61 74 6F 75 6C 61 6E FD 63 68 20 5E 6F 76 63 ED 5E 2E 20 61 9E 20 6A 65 20 62 75 64 65 9A 20 6D ED 74 20 70 6F 68 72 6F 6D 61 64 EC 2C 20 73 74 61 76 20 73 65 20 75 20 6D EC 20 7A 6E 6F 76 75 20 61 20 6A E1 20 74 69 20 64 E1 6D 20 5E 6B 75 70 F3 6E 5E 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 2E"
             },
             "bopeep_thanks": {
-                "offset_start": "000F03E0",
-                "offset_end": "000F0427",
-                "ansi_content": "you found my ^sheep^ buzz! thank you, here is your pizza planet ^token^.",
-                "binary_content": "79 6F 75 20 66 6F 75 6E 64 20 6D 79 20 5E 73 68 65 65 70 5E 20 62 75 7A 7A 21 20 74 68 61 6E 6B 20 79 6F 75 2C 20 68 65 72 65 20 69 73 20 79 6F 75 72 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 5E 2E"
+                "offset_start": "001234A8",
+                "offset_end": "001234EB",
+                "ansi_content": "našel jsi mé ^ovce^, buzzi! díky, tady máš ten ^kupón^ pizza planet.",
+                "binary_content": "6E 61 9A 65 6C 20 6A 73 69 20 6D E9 20 5E 6F 76 63 65 5E 2C 20 62 75 7A 7A 69 21 20 64 ED 6B 79 2C 20 74 61 64 79 20 6D E1 9A 20 74 65 6E 20 5E 6B 75 70 F3 6E 5E 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 2E"
             },
             "rc_race": {
-                "offset_start": "000F042C",
-                "offset_end": "000F04CD",
-                "ansi_content": "hi buzz! i challenge you to a race! we will race ^3^ laps around the car. if you beat me, i will give you a pizza planet ^token.^ get ready to race 3... 2... 1...",
-                "binary_content": "68 69 20 62 75 7A 7A 21 20 69 20 63 68 61 6C 6C 65 6E 67 65 20 79 6F 75 20 74 6F 20 61 20 72 61 63 65 21 20 77 65 20 77 69 6C 6C 20 72 61 63 65 20 5E 33 5E 20 6C 61 70 73 20 61 72 6F 75 6E 64 20 74 68 65 20 63 61 72 2E 20 69 66 20 79 6F 75 20 62 65 61 74 20 6D 65 2C 20 69 20 77 69 6C 6C 20 67 69 76 65 20 79 6F 75 20 61 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 20 5E 74 6F 6B 65 6E 2E 5E 20 67 65 74 20 72 65 61 64 79 20 74 6F 20 72 61 63 65 20 33 2E 2E 2E 20 32 2E 2E 2E 20 31 2E 2E 2E"
+                "offset_start": "001234ED",
+                "offset_end": "00123570",
+                "ansi_content": "ahoj, buzzi! zazávodíme si! dáme si ^3^ koleèka kolem auta. když mì porazíš, dám ti ^kupón^ pizza planet. pøiprav se, 3... 2... 1...",
+                "binary_content": "61 68 6F 6A 2C 20 62 75 7A 7A 69 21 20 7A 61 7A E1 76 6F 64 ED 6D 65 20 73 69 21 20 64 E1 6D 65 20 73 69 20 5E 33 5E 20 6B 6F 6C 65 E8 6B 61 20 6B 6F 6C 65 6D 20 61 75 74 61 2E 20 6B 64 79 9E 20 6D EC 20 70 6F 72 61 7A ED 9A 2C 20 64 E1 6D 20 74 69 20 5E 6B 75 70 F3 6E 5E 20 70 69 7A 7A 61 20 70 6C 61 6E 65 74 2E 20 70 F8 69 70 72 61 76 20 73 65 2C 20 33 2E 2E 2E 20 32 2E 2E 2E 20 31 2E 2E 2E"
             },
             "hint_cube_shoot_spin": {
-                "offset_start": "000F04D0",
-                "offset_end": "000F05B8",
-                "ansi_content": "if you press the fire button you can attack with your laser. if you press the spin button you can attack with your spin attack. hold down the button to charge up the attack. your spin attack can deflect objects that are fired at you.",
-                "binary_content": "69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 66 69 72 65 20 62 75 74 74 6F 6E 20 79 6F 75 20 63 61 6E 20 61 74 74 61 63 6B 20 77 69 74 68 20 79 6F 75 72 20 6C 61 73 65 72 2E 20 69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 73 70 69 6E 20 62 75 74 74 6F 6E 20 79 6F 75 20 63 61 6E 20 61 74 74 61 63 6B 20 77 69 74 68 20 79 6F 75 72 20 73 70 69 6E 20 61 74 74 61 63 6B 2E 20 68 6F 6C 64 20 64 6F 77 6E 20 74 68 65 20 62 75 74 74 6F 6E 20 74 6F 20 63 68 61 72 67 65 20 75 70 20 74 68 65 20 61 74 74 61 63 6B 2E 20 79 6F 75 72 20 73 70 69 6E 20 61 74 74 61 63 6B 20 63 61 6E 20 64 65 66 6C 65 63 74 20 6F 62 6A 65 63 74 73 20 74 68 61 74 20 61 72 65 20 66 69 72 65 64 20 61 74 20 79 6F 75 2E"
+                "offset_start": "00123572",
+                "offset_end": "0012366C",
+                "ansi_content": "pokud stiskneš klávesu pro palbu, mùžeš útoèit za pomoci svého laseru. pokud stiskneš klávesu pro útoènou rotaci, mùžeš protivníka napadnout otoèkou. pro nabití podrž klávesu stisknutou. útoènou rotací mùžeš vyvést z rovnováhy vše, co po tobì støílí. ",
+                "binary_content": "70 6F 6B 75 64 20 73 74 69 73 6B 6E 65 9A 20 6B 6C E1 76 65 73 75 20 70 72 6F 20 70 61 6C 62 75 2C 20 6D F9 9E 65 9A 20 FA 74 6F E8 69 74 20 7A 61 20 70 6F 6D 6F 63 69 20 73 76 E9 68 6F 20 6C 61 73 65 72 75 2E 20 70 6F 6B 75 64 20 73 74 69 73 6B 6E 65 9A 20 6B 6C E1 76 65 73 75 20 70 72 6F 20 FA 74 6F E8 6E 6F 75 20 72 6F 74 61 63 69 2C 20 6D F9 9E 65 9A 20 70 72 6F 74 69 76 6E ED 6B 61 20 6E 61 70 61 64 6E 6F 75 74 20 6F 74 6F E8 6B 6F 75 2E 20 70 72 6F 20 6E 61 62 69 74 ED 20 70 6F 64 72 9E 20 6B 6C E1 76 65 73 75 20 73 74 69 73 6B 6E 75 74 6F 75 2E 20 FA 74 6F E8 6E 6F 75 20 72 6F 74 61 63 ED 20 6D F9 9E 65 9A 20 76 79 76 E9 73 74 20 7A 20 72 6F 76 6E 6F 76 E1 68 79 20 76 9A 65 2C 20 63 6F 20 70 6F 20 74 6F 62 EC 20 73 74 F8 ED 6C ED 2E 20"
             },
             "hint_cube_monkey_bars": {
-                "offset_start": "000F05BC",
-                "offset_end": "000F0636",
-                "ansi_content": "if you jump at a horizontal bar you will swing around it. press jump when you have left the bar to jump farther and higher.",
-                "binary_content": "69 66 20 79 6F 75 20 6A 75 6D 70 20 61 74 20 61 20 68 6F 72 69 7A 6F 6E 74 61 6C 20 62 61 72 20 79 6F 75 20 77 69 6C 6C 20 73 77 69 6E 67 20 61 72 6F 75 6E 64 20 69 74 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 77 68 65 6E 20 79 6F 75 20 68 61 76 65 20 6C 65 66 74 20 74 68 65 20 62 61 72 20 74 6F 20 6A 75 6D 70 20 66 61 72 74 68 65 72 20 61 6E 64 20 68 69 67 68 65 72 2E"
+                "offset_start": "0012366E",
+                "offset_end": "00123700",
+                "ansi_content": "pokud vyskoèíš na nìjakou vodorovnì položenou tyè, zachytíš se na ní. až se budeš chtít pustit, použij skok. dostaneš se tak dál a navíc rychleji. ",
+                "binary_content": "70 6F 6B 75 64 20 76 79 73 6B 6F E8 ED 9A 20 6E 61 20 6E EC 6A 61 6B 6F 75 20 76 6F 64 6F 72 6F 76 6E EC 20 70 6F 6C 6F 9E 65 6E 6F 75 20 74 79 E8 2C 20 7A 61 63 68 79 74 ED 9A 20 73 65 20 6E 61 20 6E ED 2E 20 61 9E 20 73 65 20 62 75 64 65 9A 20 63 68 74 ED 74 20 70 75 73 74 69 74 2C 20 70 6F 75 9E 69 6A 20 73 6B 6F 6B 2E 20 64 6F 73 74 61 6E 65 9A 20 73 65 20 74 61 6B 20 64 E1 6C 20 61 20 6E 61 76 ED 63 20 72 79 63 68 6C 65 6A 69 2E 20"
             },
             "hint_cube_camera": {
-                "offset_start": "000F0638",
-                "offset_end": "000F072E",
-                "ansi_content": "you can change camera mode using the pause menu. active camera will always try and turn to view buzz from behind. passive camera will not turn. the camera left and right buttons turn the ^camera^ in ^passive^ mode and turn ^buzz^ in ^active^ mode.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 63 68 61 6E 67 65 20 63 61 6D 65 72 61 20 6D 6F 64 65 20 75 73 69 6E 67 20 74 68 65 20 70 61 75 73 65 20 6D 65 6E 75 2E 20 61 63 74 69 76 65 20 63 61 6D 65 72 61 20 77 69 6C 6C 20 61 6C 77 61 79 73 20 74 72 79 20 61 6E 64 20 74 75 72 6E 20 74 6F 20 76 69 65 77 20 62 75 7A 7A 20 66 72 6F 6D 20 62 65 68 69 6E 64 2E 20 70 61 73 73 69 76 65 20 63 61 6D 65 72 61 20 77 69 6C 6C 20 6E 6F 74 20 74 75 72 6E 2E 20 74 68 65 20 63 61 6D 65 72 61 20 6C 65 66 74 20 61 6E 64 20 72 69 67 68 74 20 62 75 74 74 6F 6E 73 20 74 75 72 6E 20 74 68 65 20 5E 63 61 6D 65 72 61 5E 20 69 6E 20 5E 70 61 73 73 69 76 65 5E 20 6D 6F 64 65 20 61 6E 64 20 74 75 72 6E 20 5E 62 75 7A 7A 5E 20 69 6E 20 5E 61 63 74 69 76 65 5E 20 6D 6F 64 65 2E"
+                "offset_start": "00123702",
+                "offset_end": "001237EF",
+                "ansi_content": "pokud hru pozastavíš, mùžeš v menu mìnit režim kamery. aktivní kamera se sama nastavuje tak, aby zabírala buzzova záda. pasivní kamera se nehýbe. klávesy pro pohyb kamery otáèejí ^náhledem^ v ^pasivním^ režimu a ^buzze^ v aktivním režimu.",
+                "binary_content": "70 6F 6B 75 64 20 68 72 75 20 70 6F 7A 61 73 74 61 76 ED 9A 2C 20 6D F9 9E 65 9A 20 76 20 6D 65 6E 75 20 6D EC 6E 69 74 20 72 65 9E 69 6D 20 6B 61 6D 65 72 79 2E 20 61 6B 74 69 76 6E ED 20 6B 61 6D 65 72 61 20 73 65 20 73 61 6D 61 20 6E 61 73 74 61 76 75 6A 65 20 74 61 6B 2C 20 61 62 79 20 7A 61 62 ED 72 61 6C 61 20 62 75 7A 7A 6F 76 61 20 7A E1 64 61 2E 20 70 61 73 69 76 6E ED 20 6B 61 6D 65 72 61 20 73 65 20 6E 65 68 FD 62 65 2E 20 6B 6C E1 76 65 73 79 20 70 72 6F 20 70 6F 68 79 62 20 6B 61 6D 65 72 79 20 6F 74 E1 E8 65 6A ED 20 5E 6E E1 68 6C 65 64 65 6D 5E 20 76 20 5E 70 61 73 69 76 6E ED 6D 5E 20 72 65 9E 69 6D 75 20 61 20 5E 62 75 7A 7A 65 5E 20 76 20 61 6B 74 69 76 6E ED 6D 20 72 65 9E 69 6D 75 2E"
             },
             "hint_cube_push": {
-                "offset_start": "000F0730",
-                "offset_end": "000F0781",
-                "ansi_content": "if you see the ^push^ icon you can run into the object and push it out of the way.",
-                "binary_content": "69 66 20 79 6F 75 20 73 65 65 20 74 68 65 20 5E 70 75 73 68 5E 20 69 63 6F 6E 20 79 6F 75 20 63 61 6E 20 72 75 6E 20 69 6E 74 6F 20 74 68 65 20 6F 62 6A 65 63 74 20 61 6E 64 20 70 75 73 68 20 69 74 20 6F 75 74 20 6F 66 20 74 68 65 20 77 61 79 2E"
+                "offset_start": "001237F1",
+                "offset_end": "0012382B",
+                "ansi_content": "pokud spatøíš ikonu ^tlaèit^, mùžeš objekt odsunout stranou",
+                "binary_content": "70 6F 6B 75 64 20 73 70 61 74 F8 ED 9A 20 69 6B 6F 6E 75 20 5E 74 6C 61 E8 69 74 5E 2C 20 6D F9 9E 65 9A 20 6F 62 6A 65 6B 74 20 6F 64 73 75 6E 6F 75 74 20 73 74 72 61 6E 6F 75"
             },
             "hint_cube_extended_jump": {
-                "offset_start": "000F0784",
-                "offset_end": "000F07FA",
-                "ansi_content": "if you press the jump button once and then press it again you can do an extended jump. try it to reach the open drawer.",
-                "binary_content": "69 66 20 79 6F 75 20 70 72 65 73 73 20 74 68 65 20 6A 75 6D 70 20 62 75 74 74 6F 6E 20 6F 6E 63 65 20 61 6E 64 20 74 68 65 6E 20 70 72 65 73 73 20 69 74 20 61 67 61 69 6E 20 79 6F 75 20 63 61 6E 20 64 6F 20 61 6E 20 65 78 74 65 6E 64 65 64 20 6A 75 6D 70 2E 20 74 72 79 20 69 74 20 74 6F 20 72 65 61 63 68 20 74 68 65 20 6F 70 65 6E 20 64 72 61 77 65 72 2E"
+                "offset_start": "0012382D",
+                "offset_end": "001238CE",
+                "ansi_content": "pokud stiskneš klávesu pro skok a pak ji ve vzduchu zmáèkneš ještì jednou, dosáhneš prodlouženého skoku. vyzkoušej si to a zkus se tak dostat do otevøené zásuvky.",
+                "binary_content": "70 6F 6B 75 64 20 73 74 69 73 6B 6E 65 9A 20 6B 6C E1 76 65 73 75 20 70 72 6F 20 73 6B 6F 6B 20 61 20 70 61 6B 20 6A 69 20 76 65 20 76 7A 64 75 63 68 75 20 7A 6D E1 E8 6B 6E 65 9A 20 6A 65 9A 74 EC 20 6A 65 64 6E 6F 75 2C 20 64 6F 73 E1 68 6E 65 9A 20 70 72 6F 64 6C 6F 75 9E 65 6E E9 68 6F 20 73 6B 6F 6B 75 2E 20 76 79 7A 6B 6F 75 9A 65 6A 20 73 69 20 74 6F 20 61 20 7A 6B 75 73 20 73 65 20 74 61 6B 20 64 6F 73 74 61 74 20 64 6F 20 6F 74 65 76 F8 65 6E E9 20 7A E1 73 75 76 6B 79 2E"
             },
             "hint_cube_climb_pole": {
-                "offset_start": "000F07FC",
-                "offset_end": "000F08B6",
-                "ansi_content": "you can grab onto poles. when you are holding on you can push up and down to move up and down the pole. you can press left and right to turn on the pole. press jump to let go of the pole.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 67 72 61 62 20 6F 6E 74 6F 20 70 6F 6C 65 73 2E 20 77 68 65 6E 20 79 6F 75 20 61 72 65 20 68 6F 6C 64 69 6E 67 20 6F 6E 20 79 6F 75 20 63 61 6E 20 70 75 73 68 20 75 70 20 61 6E 64 20 64 6F 77 6E 20 74 6F 20 6D 6F 76 65 20 75 70 20 61 6E 64 20 64 6F 77 6E 20 74 68 65 20 70 6F 6C 65 2E 20 79 6F 75 20 63 61 6E 20 70 72 65 73 73 20 6C 65 66 74 20 61 6E 64 20 72 69 67 68 74 20 74 6F 20 74 75 72 6E 20 6F 6E 20 74 68 65 20 70 6F 6C 65 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 74 6F 20 6C 65 74 20 67 6F 20 6F 66 20 74 68 65 20 70 6F 6C 65 2E"
+                "offset_start": "001238D0",
+                "offset_end": "00123981",
+                "ansi_content": "yna rostliny se dá vyšplhat. pokud se nìjaké chytíš, mùžeš za pomoci kurzorových kláves lézt nahoru a dolù. stejnì se mùžeš otáèet doleva a doprava. pomocí skoku rostlinu opustíš.",
+                "binary_content": "6E 61 20 72 6F 73 74 6C 69 6E 79 20 73 65 20 64 E1 20 76 79 9A 70 6C 68 61 74 2E 20 70 6F 6B 75 64 20 73 65 20 6E EC 6A 61 6B E9 20 63 68 79 74 ED 9A 2C 20 6D F9 9E 65 9A 20 7A 61 20 70 6F 6D 6F 63 69 20 6B 75 72 7A 6F 72 6F 76 FD 63 68 20 6B 6C E1 76 65 73 20 6C E9 7A 74 20 6E 61 68 6F 72 75 20 61 20 64 6F 6C F9 2E 20 73 74 65 6A 6E EC 20 73 65 20 6D F9 9E 65 9A 20 6F 74 E1 E8 65 74 20 64 6F 6C 65 76 61 20 61 20 64 6F 70 72 61 76 61 2E 20 70 6F 6D 6F 63 ED 20 73 6B 6F 6B 75 20 72 6F 73 74 6C 69 6E 75 20 6F 70 75 73 74 ED 9A 2E"
             },
             "hint_cube_zipline": {
-                "offset_start": "000F08B8",
-                "offset_end": "000F0908",
-                "ansi_content": "you can jump onto zip lines to slide down them. press jump to let go of the line.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 6A 75 6D 70 20 6F 6E 74 6F 20 7A 69 70 20 6C 69 6E 65 73 20 74 6F 20 73 6C 69 64 65 20 64 6F 77 6E 20 74 68 65 6D 2E 20 70 72 65 73 73 20 6A 75 6D 70 20 74 6F 20 6C 65 74 20 67 6F 20 6F 66 20 74 68 65 20 6C 69 6E 65 2E"
+                "offset_start": "00123983",
+                "offset_end": "001239C3",
+                "ansi_content": "mùžeš vyskoèit na zip a sjet po nìm dolù. pustíš se pomocí skoku.",
+                "binary_content": "6D F9 9E 65 9A 20 76 79 73 6B 6F E8 69 74 20 6E 61 20 7A 69 70 20 61 20 73 6A 65 74 20 70 6F 20 6E EC 6D 20 64 6F 6C F9 2E 20 70 75 73 74 ED 9A 20 73 65 20 70 6F 6D 6F 63 ED 20 73 6B 6F 6B 75 2E"
             },
             "hint_cube_fps_view": {
-                "offset_start": "000F090C",
-                "offset_end": "000F0A15",
-                "ansi_content": "you can target your laser by using your visor view. press the visor toggle button to activate the view. then press the target lock button to swap between visible targets, then press fire to use your laser. use it to shoot the catches holding up the side of the crib.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 74 61 72 67 65 74 20 79 6F 75 72 20 6C 61 73 65 72 20 62 79 20 75 73 69 6E 67 20 79 6F 75 72 20 76 69 73 6F 72 20 76 69 65 77 2E 20 70 72 65 73 73 20 74 68 65 20 76 69 73 6F 72 20 74 6F 67 67 6C 65 20 62 75 74 74 6F 6E 20 74 6F 20 61 63 74 69 76 61 74 65 20 74 68 65 20 76 69 65 77 2E 20 74 68 65 6E 20 70 72 65 73 73 20 74 68 65 20 74 61 72 67 65 74 20 6C 6F 63 6B 20 62 75 74 74 6F 6E 20 74 6F 20 73 77 61 70 20 62 65 74 77 65 65 6E 20 76 69 73 69 62 6C 65 20 74 61 72 67 65 74 73 2C 20 74 68 65 6E 20 70 72 65 73 73 20 66 69 72 65 20 74 6F 20 75 73 65 20 79 6F 75 72 20 6C 61 73 65 72 2E 20 75 73 65 20 69 74 20 74 6F 20 73 68 6F 6F 74 20 74 68 65 20 63 61 74 63 68 65 73 20 68 6F 6C 64 69 6E 67 20 75 70 20 74 68 65 20 73 69 64 65 20 6F 66 20 74 68 65 20 63 72 69 62 2E"
+                "offset_start": "001239C5",
+                "offset_end": "00123AEF",
+                "ansi_content": "pomocí režimu hledáèku mùžeš snáze zamíøit na cíl. tento režim aktivuješ stisknutím klávesy pro hledáèek. pak klepni na klávesu pro zamèení cíle a mùžeš pøeskakovat mezi jednotlivými nepøáteli v dohledu. nakonec stisknutím klávesy pro palbu použij svùj laser. takhle mùžeš sestøelit cíle v postýlce.",
+                "binary_content": "70 6F 6D 6F 63 ED 20 72 65 9E 69 6D 75 20 68 6C 65 64 E1 E8 6B 75 20 6D F9 9E 65 9A 20 73 6E E1 7A 65 20 7A 61 6D ED F8 69 74 20 6E 61 20 63 ED 6C 2E 20 74 65 6E 74 6F 20 72 65 9E 69 6D 20 61 6B 74 69 76 75 6A 65 9A 20 73 74 69 73 6B 6E 75 74 ED 6D 20 6B 6C E1 76 65 73 79 20 70 72 6F 20 68 6C 65 64 E1 E8 65 6B 2E 20 70 61 6B 20 6B 6C 65 70 6E 69 20 6E 61 20 6B 6C E1 76 65 73 75 20 70 72 6F 20 7A 61 6D E8 65 6E ED 20 63 ED 6C 65 20 61 20 6D F9 9E 65 9A 20 70 F8 65 73 6B 61 6B 6F 76 61 74 20 6D 65 7A 69 20 6A 65 64 6E 6F 74 6C 69 76 FD 6D 69 20 6E 65 70 F8 E1 74 65 6C 69 20 76 20 64 6F 68 6C 65 64 75 2E 20 6E 61 6B 6F 6E 65 63 20 73 74 69 73 6B 6E 75 74 ED 6D 20 6B 6C E1 76 65 73 79 20 70 72 6F 20 70 61 6C 62 75 20 70 6F 75 9E 69 6A 20 73 76 F9 6A 20 6C 61 73 65 72 2E 20 74 61 6B 68 6C 65 20 6D F9 9E 65 9A 20 73 65 73 74 F8 65 6C 69 74 20 63 ED 6C 65 20 76 20 70 6F 73 74 FD 6C 63 65 2E"
             },
             "hint_cube_stomp": {
-                "offset_start": "000F0A18",
-                "offset_end": "000F0AD8",
-                "ansi_content": "you can foot ^stomp^ where you see the ^stomp^ icon by pressing jump and then pressing ^spin^ while you are in the air. this will activate switches and catapults and will also act as an attack.",
-                "binary_content": "79 6F 75 20 63 61 6E 20 66 6F 6F 74 20 5E 73 74 6F 6D 70 5E 20 77 68 65 72 65 20 79 6F 75 20 73 65 65 20 74 68 65 20 5E 73 74 6F 6D 70 5E 20 69 63 6F 6E 20 62 79 20 70 72 65 73 73 69 6E 67 20 6A 75 6D 70 20 61 6E 64 20 74 68 65 6E 20 70 72 65 73 73 69 6E 67 20 5E 73 70 69 6E 5E 20 77 68 69 6C 65 20 79 6F 75 20 61 72 65 20 69 6E 20 74 68 65 20 61 69 72 2E 20 74 68 69 73 20 77 69 6C 6C 20 61 63 74 69 76 61 74 65 20 73 77 69 74 63 68 65 73 20 61 6E 64 20 63 61 74 61 70 75 6C 74 73 20 61 6E 64 20 77 69 6C 6C 20 61 6C 73 6F 20 61 63 74 20 61 73 20 61 6E 20 61 74 74 61 63 6B 2E"
+                "offset_start": "00123AF1",
+                "offset_end": "00123B99",
+                "ansi_content": "pokud uvidíš ikonu pro ^dupnutí^, mùžeš pomocí skoku a následnì klávesy pro ^otoèku^ ^dupnout^. to aktivuje spínaèe a katapulty. také to mùže fungovat jako útoèná zbraò.",
+                "binary_content": "70 6F 6B 75 64 20 75 76 69 64 ED 9A 20 69 6B 6F 6E 75 20 70 72 6F 20 5E 64 75 70 6E 75 74 ED 5E 2C 20 6D F9 9E 65 9A 20 70 6F 6D 6F 63 ED 20 73 6B 6F 6B 75 20 61 20 6E E1 73 6C 65 64 6E EC 20 6B 6C E1 76 65 73 79 20 70 72 6F 20 5E 6F 74 6F E8 6B 75 5E 20 5E 64 75 70 6E 6F 75 74 5E 2E 20 74 6F 20 61 6B 74 69 76 75 6A 65 20 73 70 ED 6E 61 E8 65 20 61 20 6B 61 74 61 70 75 6C 74 79 2E 20 74 61 6B E9 20 74 6F 20 6D F9 9E 65 20 66 75 6E 67 6F 76 61 74 20 6A 61 6B 6F 20 FA 74 6F E8 6E E1 20 7A 62 72 61 F2 2E"
             },
             "potatohead_asks_ear": {
-                "offset_start": "000F0ADC",
-                "offset_end": "000F0B5E",
-                "ansi_content": "hey buzz! you need a ^cosmic shield^ to cross the ^green sludge^. find my missing ^ear^ and i will let you use the ^cosmic shield^!",
-                "binary_content": "68 65 79 20 62 75 7A 7A 21 20 79 6F 75 20 6E 65 65 64 20 61 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 20 74 6F 20 63 72 6F 73 73 20 74 68 65 20 5E 67 72 65 65 6E 20 73 6C 75 64 67 65 5E 2E 20 66 69 6E 64 20 6D 79 20 6D 69 73 73 69 6E 67 20 5E 65 61 72 5E 20 61 6E 64 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 21"
+                "offset_start": "00123B9B",
+                "offset_end": "00123C2A",
+                "ansi_content": "hej, buzzi! aby ses dostal pøes ten ^zelený sliz^, potøebuješ ^kosmický štít^. najdi mi moje ztracené ^ucho^ a já ti ^kosmický štít^ zprovozním.",
+                "binary_content": "68 65 6A 2C 20 62 75 7A 7A 69 21 20 61 62 79 20 73 65 73 20 64 6F 73 74 61 6C 20 70 F8 65 73 20 74 65 6E 20 5E 7A 65 6C 65 6E FD 20 73 6C 69 7A 5E 2C 20 70 6F 74 F8 65 62 75 6A 65 9A 20 5E 6B 6F 73 6D 69 63 6B FD 20 9A 74 ED 74 5E 2E 20 6E 61 6A 64 69 20 6D 69 20 6D 6F 6A 65 20 7A 74 72 61 63 65 6E E9 20 5E 75 63 68 6F 5E 20 61 20 6A E1 20 74 69 20 5E 6B 6F 73 6D 69 63 6B FD 20 9A 74 ED 74 5E 20 7A 70 72 6F 76 6F 7A 6E ED 6D 2E"
             },
             "potatohead_thanks_ear": {
-                "offset_start": "000F0B60",
-                "offset_end": "000F0C0D",
-                "ansi_content": "wow! thanks buzz! in return for finding my ^ear^ i will let you use the ^cosmic shield^. it will only protect you from harm for a little while so make sure you use it wisely.",
-                "binary_content": "77 6F 77 21 20 74 68 61 6E 6B 73 20 62 75 7A 7A 21 20 69 6E 20 72 65 74 75 72 6E 20 66 6F 72 20 66 69 6E 64 69 6E 67 20 6D 79 20 5E 65 61 72 5E 20 69 20 77 69 6C 6C 20 6C 65 74 20 79 6F 75 20 75 73 65 20 74 68 65 20 5E 63 6F 73 6D 69 63 20 73 68 69 65 6C 64 5E 2E 20 69 74 20 77 69 6C 6C 20 6F 6E 6C 79 20 70 72 6F 74 65 63 74 20 79 6F 75 20 66 72 6F 6D 20 68 61 72 6D 20 66 6F 72 20 61 20 6C 69 74 74 6C 65 20 77 68 69 6C 65 20 73 6F 20 6D 61 6B 65 20 73 75 72 65 20 79 6F 75 20 75 73 65 20 69 74 20 77 69 73 65 6C 79 2E"
+                "offset_start": "00123C2C",
+                "offset_end": "00123CC4",
+                "ansi_content": "jù! díky, buzzi! za to, žes mi našel moje ^ucho^, ti aktivuji ^kosmický štít^. bude tì pøed zranìním chránit jen èásteènì, proto ho používej s rozvahou. ",
+                "binary_content": "6A F9 21 20 64 ED 6B 79 2C 20 62 75 7A 7A 69 21 20 7A 61 20 74 6F 2C 20 9E 65 73 20 6D 69 20 6E 61 9A 65 6C 20 6D 6F 6A 65 20 5E 75 63 68 6F 5E 2C 20 74 69 20 61 6B 74 69 76 75 6A 69 20 5E 6B 6F 73 6D 69 63 6B FD 20 9A 74 ED 74 5E 2E 20 62 75 64 65 20 74 EC 20 70 F8 65 64 20 7A 72 61 6E EC 6E ED 6D 20 63 68 72 E1 6E 69 74 20 6A 65 6E 20 E8 E1 73 74 65 E8 6E EC 2C 20 70 72 6F 74 6F 20 68 6F 20 70 6F 75 9E ED 76 65 6A 20 73 20 72 6F 7A 76 61 68 6F 75 2E 20"
+            },
+            "potatohead_shield_tutorial": {
+                "offset_start": "00123CC6",
+                "offset_end": "00123D1D",
+                "ansi_content": "^kosmický štít^ tì bude pøed zranìním chránit jen èásteènì, proto ho pužívej s rozvahou.",
+                "binary_content": "5E 6B 6F 73 6D 69 63 6B FD 20 9A 74 ED 74 5E 20 74 EC 20 62 75 64 65 20 70 F8 65 64 20 7A 72 61 6E EC 6E ED 6D 20 63 68 72 E1 6E 69 74 20 6A 65 6E 20 E8 E1 73 74 65 E8 6E EC 2C 20 70 72 6F 74 6F 20 68 6F 20 70 75 9E ED 76 65 6A 20 73 20 72 6F 7A 76 61 68 6F 75 2E"
             },
             "rex_hint_hamm": {
-                "offset_start": "000F0C78",
-                "offset_end": "000F0CA8",
-                "ansi_content": "^hamm^ is sitting on the sofa in the living room.",
-                "binary_content": "5E 68 61 6D 6D 5E 20 69 73 20 73 69 74 74 69 6E 67 20 6F 6E 20 74 68 65 20 73 6F 66 61 20 69 6E 20 74 68 65 20 6C 69 76 69 6E 67 20 72 6F 6F 6D 2E"
+                "offset_start": "00123D1F",
+                "offset_end": "00123D3F",
+                "ansi_content": "^hamm^ sedí na pohovce v obýváku.",
+                "binary_content": "5E 68 61 6D 6D 5E 20 73 65 64 ED 20 6E 61 20 70 6F 68 6F 76 63 65 20 76 20 6F 62 FD 76 E1 6B 75 2E"
             },
             "rex_hint_bopeep": {
-                "offset_start": "000F0CAC",
-                "offset_end": "000F0CEE",
-                "ansi_content": "^bo peep^ has lost her sheep. she is on the table in the ^kitchen^.",
-                "binary_content": "5E 62 6F 20 70 65 65 70 5E 20 68 61 73 20 6C 6F 73 74 20 68 65 72 20 73 68 65 65 70 2E 20 73 68 65 20 69 73 20 6F 6E 20 74 68 65 20 74 61 62 6C 65 20 69 6E 20 74 68 65 20 5E 6B 69 74 63 68 65 6E 5E 2E"
+                "offset_start": "00123D41",
+                "offset_end": "00123D75",
+                "ansi_content": "^pastýøce^ se ztratily ovce. èeká na stole v kuchyni.",
+                "binary_content": "5E 70 61 73 74 FD F8 63 65 5E 20 73 65 20 7A 74 72 61 74 69 6C 79 20 6F 76 63 65 2E 20 E8 65 6B E1 20 6E 61 20 73 74 6F 6C 65 20 76 20 6B 75 63 68 79 6E 69 2E"
             },
             "rex_hint_rc_car": {
                 "offset_start": "000F0CF0",

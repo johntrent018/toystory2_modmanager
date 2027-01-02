@@ -114,10 +114,10 @@
         },
         "1": {
             "boss": {
-                "offset_start": "000F0330",
-                "offset_end": "000F0367",
-                "ansi_content": "ha ha ha ha ... defeat the ^tin robot^ to get a ^token^!",
-                "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 64 65 66 65 61 74 20 74 68 65 20 5E 74 69 6E 20 72 6F 62 6F 74 5E 20 74 6F 20 67 65 74 20 61 20 5E 74 6F 6B 65 6E 5E 21"
+                "offset_start": "000F29F0",
+                "offset_end": "000F2A29",
+                "ansi_content": "ha ha ha ha ... bekæmp ^tinrobotten^ for at få en ^polet^!",
+                "binary_content": "68 61 20 68 61 20 68 61 20 68 61 20 2E 2E 2E 20 62 65 6B E6 6D 70 20 5E 74 69 6E 72 6F 62 6F 74 74 65 6E 5E 20 66 6F 72 20 61 74 20 66 E5 20 65 6E 20 5E 70 6F 6C 65 74 5E 21"
             },
             "bopeep_asks_collectibles": {
                 "offset_start": "000F036C",
