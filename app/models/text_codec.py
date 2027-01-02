@@ -98,6 +98,23 @@ def caret_problem(text: str) -> bool:
     """
     return text.count("^") % 2 == 1
 
+DEFAULT_DIALOGUE_BUFFER = 0x0010A298   # adresse de l'édition américaine, utilisée si l'édition n'a pas la sienne
+
+
+def dialogue_buffer_address(edition: str | None) -> int:
+    """Adresse (relative à la base de toy2.exe) du buffer de dialogues de cette édition. / Dialogue buffer address of an edition.
+
+    Elle vient de l'objet « dialogues_buffer_addresses » de _info.json ({"en_US": "0010A298", …}) ; à défaut (édition pas encore
+    renseignée ou non reconnue), c'est celle de l'édition américaine.
+    """
+    addresses = _load_info().get("dialogues_buffer_addresses", {})
+    for code in (edition, "en_US"):
+        value = addresses.get(code) if isinstance(addresses, dict) and code else None
+        try:
+            return int(str(value), 16) if value else DEFAULT_DIALOGUE_BUFFER
+        except ValueError:
+            continue
+    return DEFAULT_DIALOGUE_BUFFER
 
 @lru_cache(maxsize=8)
 def _codec_for(edition: str | None) -> TextCodec:

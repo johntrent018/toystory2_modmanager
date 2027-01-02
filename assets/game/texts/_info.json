@@ -1,5 +1,21 @@
 {
     "strings_separator_binary_value": "00",
+    "dialogues_buffer_addresses": {
+        "cz_CZ": "0010A298",
+        "de_DE": "0010C958",
+        "en_GB": "0010B418",
+        "en_US": "0010A298",
+        "es_ES": "0010D5C8",
+        "fr_FR": "0010D2E8",
+        "fi_FI": "0010A298",
+        "it_IT": "0010A298",
+        "nl_NL": "0010A298",
+        "da_DK": "0010CD08",
+        "nb_NO": "0010C8E8",
+        "pl_PL": "0010A298",
+        "ru_RU": "0010A298",
+        "sv_SE": "0010C8A8"
+    },
     "special_characters_binary_value": {
         "¡": "a1",
         "ç": "e7",

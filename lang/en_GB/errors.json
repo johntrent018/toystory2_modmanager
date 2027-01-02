@@ -34,5 +34,10 @@
     "bmp_wrong_format": "“{file}” must be an uncompressed {width}×{height} pixel, {bits}-bit BMP (found: {found}).",
     "ngn_invalid": "The game's NGN file “{file}” could not be modified: {reason}",
     "audio_too_long": "“{file}” lasts {duration}: the maximum duration is {max}.",
-    "mod_active_elsewhere": "This mod is active on other game installations:\n{installs}\n\nDisable it on each of them first (switch the game folder in Settings)."
+    "mod_active_elsewhere": "This mod is active on other game installations:\n{installs}\n\nDisable it on each of them first (switch the game folder in Settings).","tcc_missing": "The TinyCC compiler was not found: {path}",
+    "asi_compile_failed": "Generating the text script failed:\n{detail}",
+    "asi_template_invalid": "The text script template is missing or invalid.",
+    "asi_no_patch": "No text was changed: there is nothing to generate.",
+    "asi_script_missing": "The script \"{name}\" was not found in the game folder.",
+    "loader_missing": "The ModManagerLoader.asi script shipped with the manager was not found: {path}"
 }

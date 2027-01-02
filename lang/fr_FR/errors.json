@@ -34,5 +34,11 @@
     "bmp_wrong_format": "« {file} » doit être un BMP de {width}×{height} pixels, {bits} bits, non compressé (trouvé : {found}).",
     "ngn_invalid": "Le fichier NGN « {file} » du jeu n'a pas pu être modifié : {reason}",
     "audio_too_long": "« {file} » dure {duration} : la durée maximale est de {max}.",
-    "mod_active_elsewhere": "Ce mod est actif sur d'autres installations du jeu :\n{installs}\n\nDésactive-le d'abord sur chacune d'elles (change de dossier du jeu dans les Paramètres)."
+    "mod_active_elsewhere": "Ce mod est actif sur d'autres installations du jeu :\n{installs}\n\nDésactive-le d'abord sur chacune d'elles (change de dossier du jeu dans les Paramètres).",
+    "tcc_missing": "Le compilateur TinyCC est introuvable : {path}",
+    "asi_compile_failed": "La génération du script de textes a échoué :\n{detail}",
+    "asi_template_invalid": "Le modèle de script de textes est introuvable ou invalide.",
+    "asi_no_patch": "Aucun texte n'a été modifié : il n'y a rien à générer.",
+    "asi_script_missing": "Le script « {name} » est introuvable dans le dossier du jeu.",
+    "loader_missing": "Le script ModManagerLoader.asi fourni avec le gestionnaire est introuvable : {path}"
 }
